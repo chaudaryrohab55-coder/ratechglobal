@@ -14,6 +14,16 @@ const REVIEWS = [
     role: "Client",
     text: "I am fully satisfied",
   },
+    {
+    name: "Ahammad",
+    role: "Client",
+    text: "Excellent service provider. professional, reliable, and committed to quality. highly recommended for outstanding service and customer satisfaction. Kamal hai yaar and rates bhi bohat monasab hai I am in Bahrain I have got work done from NY some other agencies before but their service and support is amazing.",
+  },
+    {
+    name: "Umer Ayyan",
+    role: "Client",
+    text: "I had a great experience with Ratech Global for Meta Ads services. Their team is professional, responsive, and supportive. I'm satisfied with their services and would recommend them to businesses looking to grow through digital advertising.",
+  },
 ];
 
 export default function ClientReviews() {

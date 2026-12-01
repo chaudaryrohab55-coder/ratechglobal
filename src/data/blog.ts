@@ -1,5 +1,105 @@
 export const BLOG_POSTS = [
     {
+    slug: "saudi-ecommerce-seo-rank-online-store",
+    title: "Saudi E-commerce SEO: How to Rank Your Online Store",
+    excerpt: "A practical SEO guide for online stores targeting Saudi Arabia: Arabic and English product pages, Salla, Zid and Shopify, schema, speed, trust and WhatsApp.",
+    category: "SEO",
+    author: "Ratech Global Team",
+    date: "Dec 1, 2026",
+    readTime: "9 min",
+    image: "/images/blog-saudi-ecommerce-seo-rank-online-store.png",
+    tags: ["Saudi Arabia","E-commerce SEO","Arabic SEO","Shopify","Online Store"],
+    content: `
+<p>Online shopping in Saudi Arabia keeps growing, and more store owners now compete for the same search results. If your store does not appear when customers search for your products on Google, you depend entirely on paid ads and social media. This guide explains how e-commerce SEO works for Saudi shoppers, step by step, with honest expectations. Nobody can promise a fixed ranking, but a well-built store gives you a much better chance of being found.</p>
+
+<h2>1. Understand how Saudi customers search</h2>
+<p>Many Saudi shoppers search in Arabic, many in English, and many switch between the two depending on the product. Fashion, perfume and home items are often searched in Arabic, while electronics may be searched with English brand names. Your first job is to find out which language your customers use for each product category. Type your products into Google, look at the autocomplete suggestions and "People also ask" boxes, and see which language the top results use. Our <a href="/blog/seo-in-saudi-arabia-arabic-english-guide">guide to SEO in Saudi Arabia</a> explains how to plan Arabic and English content together.</p>
+
+<h2>2. Choose a platform that supports SEO</h2>
+<ul>
+<li><strong>Shopify:</strong> widely used, strong SEO basics, many apps. See our <a href="/blog/shopify-seo-guide-pakistan-gulf-stores">Shopify SEO guide</a>.</li>
+<li><strong>Salla and Zid:</strong> popular Saudi e-commerce platforms with local payment, shipping and Arabic support built in.</li>
+<li><strong>WooCommerce (WordPress):</strong> flexible, but it needs good hosting and careful maintenance to stay fast.</li>
+</ul>
+<p>Whichever you choose, check that it allows editable page titles and descriptions, clean URLs, a sitemap, product schema and proper Arabic right-to-left (RTL) layout.</p>
+
+<h2>3. Set up your Arabic and English versions correctly</h2>
+<ul>
+<li>Give each language its own URL, for example /ar/ and /en/, instead of switching the language with a button that does not change the address.</li>
+<li>Use hreflang tags so Google knows which version is for which language and country (for example ar-SA and en-SA).</li>
+<li>Translate with care and localise: currency in SAR, local terms, sizes and examples that fit Saudi customers.</li>
+<li>Have a native Arabic speaker review the text. Machine translation alone often sounds unnatural and weakens trust.</li>
+</ul>
+<p>Our <a href="/blog/international-seo-services-guide-2026">international SEO guide</a> covers hreflang and URL structure in more detail.</p>
+
+<h2>4. Do keyword research for each product category</h2>
+<p>Map one main keyword to each category and product page. Include variations that shoppers really use: product type, material, size, brand, use case and city (for example "same-day delivery in Riyadh"). Do the research separately in Arabic and English, since they are not direct translations of each other.</p>
+
+<h2>5. Write strong product pages</h2>
+<p>Product pages are where sales happen, and they are also where many stores are weakest. Each page should have:</p>
+<ul>
+<li>A clear title with the product name and key detail</li>
+<li>A unique description. Do not copy supplier text, because hundreds of stores do the same</li>
+<li>Several real photos, ideally showing size and use</li>
+<li>Price in SAR, availability, delivery time and return policy</li>
+<li>Honest customer reviews, if you have them</li>
+<li>A short FAQ answering common questions</li>
+</ul>
+
+<h2>6. Add product schema</h2>
+<p>Structured data (schema) tells Google the product name, price, availability, ratings and more, which can make your listing eligible for richer results. Most platforms add basic product schema automatically, so check it with Google's Rich Results Test. Only mark up ratings and reviews that are real and visible on the page.</p>
+
+<h2>7. Connect Google Merchant Center</h2>
+<p>Google Merchant Center lets you submit your product feed so your products can appear in Google Shopping surfaces and free listings, where available for your country. It also forms a base if you later run Shopping ads. Keep your feed accurate: price, stock and shipping must match your website.</p>
+
+<h2>8. Make your store fast on mobile</h2>
+<p>Most online shopping in Saudi Arabia happens on phones. Slow stores lose customers before they see a product. Compress images, limit apps and scripts, and use good hosting or a CDN. Our guide to <a href="/blog/website-speed-seo-core-web-vitals-guide">website speed and Core Web Vitals</a> lists practical fixes.</p>
+
+<h2>9. Build trust signals Saudi shoppers look for</h2>
+<ul>
+<li>Clear contact details, a business address or registration information where applicable</li>
+<li>Familiar payment options. Many Saudi shoppers expect local cards such as mada, Apple Pay and buy-now-pay-later options, plus cash on delivery in some categories</li>
+<li>Clear delivery and return policy in Arabic and English</li>
+<li>Real reviews and photos</li>
+<li>A WhatsApp button for quick questions</li>
+</ul>
+<p>Rules for online stores in Saudi Arabia, including business registration and e-commerce requirements, can change, so check current requirements with the relevant Saudi authorities or a local adviser before you launch.</p>
+
+<h2>10. Use WhatsApp to turn visitors into orders</h2>
+<p>Many customers prefer to ask a question before ordering. A visible WhatsApp button and fast replies can increase conversions. If you run ads, Click-to-WhatsApp campaigns can work well for this. Read our guide to <a href="/blog/click-to-whatsapp-ads-guide-uae-pakistan">Click-to-WhatsApp ads</a>.</p>
+
+<h2>11. Create helpful content around your products</h2>
+<p>Buying guides, comparisons and how-to articles bring shoppers who are still deciding. For a perfume store, that might be "how to choose a perfume for the season". For a clothing store, it might be a size guide. Write useful content in the language your audience prefers and link it to the relevant category and product pages.</p>
+
+<h2>12. Fix the technical basics</h2>
+<ul>
+<li>Clean, short URLs and a sensible category structure</li>
+<li>XML sitemap submitted in Google Search Console</li>
+<li>Canonical tags to avoid duplicate product pages from filters and variants</li>
+<li>No broken links, and redirects when products are removed</li>
+<li>HTTPS and a secure checkout</li>
+<li>Out-of-stock pages handled thoughtfully rather than deleted without a redirect</li>
+</ul>
+
+<h2>13. Track results</h2>
+<p>Set up Google Search Console and Google Analytics 4, and track Saudi traffic separately. Watch impressions, clicks, average position and orders by country and language. Review monthly, improve the pages that already get impressions and give SEO months, not days, to show results.</p>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Copying supplier descriptions on every product</li>
+<li>Machine-translated Arabic with no review</li>
+<li>No separate URLs for Arabic and English</li>
+<li>Slow mobile pages with huge images</li>
+<li>Unclear shipping and returns</li>
+<li>Fake reviews or ratings</li>
+<li>Expecting SEO alone to deliver sales in a few weeks</li>
+</ul>
+
+<h2>Need help with your online store's SEO?</h2>
+<p>Ratech Global is a remote team based in Pakistan that helps businesses in Pakistan, the UAE, Saudi Arabia and Qatar with SEO, AEO, GEO, Meta Ads, Google Ads and websites. See our <a href="/services/seo">SEO service</a> or <a href="/consultation">book a free consultation</a>, and we will review your store and tell you what to fix first.</p>
+`,
+  },
+    {
     slug: "how-to-build-backlinks-safely-practical-guide",
     title: "How to Build Backlinks Safely: A Practical Guide",
     excerpt: "Backlinks help SEO, but bad ones can hurt. Learn 8 safe ways to earn quality backlinks for a small business website, and what to avoid.",

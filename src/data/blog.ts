@@ -1,5 +1,77 @@
 export const BLOG_POSTS = [
     {
+    slug: "restaurant-marketing-pakistan-ways-to-grow",
+    title: "Restaurant Marketing in Pakistan: 10 Ways to Grow",
+    excerpt: "Practical restaurant marketing ideas for Pakistan: Google Maps, Instagram, WhatsApp orders, reviews, Meta Ads and offers that bring more customers.",
+    category: "Local Marketing",
+    author: "Ratech Global Team",
+    date: "Dec 2, 2026",
+    readTime: "8 min",
+    image: "/images/blog-restaurant-marketing-pakistan-ways-to-grow.png",
+    tags: ["Restaurant Marketing","Local SEO","Instagram Marketing","Meta Ads","Pakistan"],
+    content: `
+<p>Pakistan has no shortage of restaurants, cafes and food brands, so customers have plenty of choice. The restaurants that grow are usually not the ones with the biggest budgets but the ones that are easy to find, easy to trust and easy to order from. This guide covers 10 practical marketing ideas for restaurant and food business owners in Pakistan, with honest expectations.</p>
+
+<h2>1. Get your Google Business Profile right</h2>
+<p>When someone searches "biryani near me" or "cafe in Johar Town", the map results appear first. Verify your profile, choose the correct category (for example "Restaurant" or "Fast food restaurant"), and add your address, phone number, opening hours, menu link, photos and WhatsApp number. Post updates about new dishes and offers. Our <a href="/blog/google-maps-seo-shops-pakistan-more-calls">Google Maps SEO guide for Pakistan</a> explains each step.</p>
+
+<h2>2. Collect real reviews and reply to every one</h2>
+<p>Diners check ratings before they choose a place. Ask happy customers politely for an honest review, using a link or QR code on the table or bill. Never buy reviews or offer rewards in exchange, because it breaks Google's rules. Reply to every review, and answer complaints calmly. See <a href="/blog/how-to-get-more-google-reviews-honestly">how to get more Google reviews the right way</a>.</p>
+
+<h2>3. Take good photos and short videos</h2>
+<p>Food is visual. You do not need a studio: natural light near a window, a clean plate and a steady phone are enough. Photograph your best-selling dishes, the interior and your team. Short videos of food being prepared (sizzling, pouring, cutting) work well on Instagram and Facebook Reels.</p>
+
+<h2>4. Make Instagram and Facebook work for you</h2>
+<ul>
+<li>Use a clear profile photo, a bio with your area, timings and ordering method.</li>
+<li>Save Highlights for Menu, Offers, Location and Reviews.</li>
+<li>Post consistently, a few times each week, mixing dishes, behind-the-scenes and customer moments.</li>
+<li>Reply to messages and comments quickly.</li>
+</ul>
+<p>Our guide to <a href="/blog/instagram-marketing-small-business-pakistan">Instagram marketing for small businesses in Pakistan</a> has a simple 30-day plan.</p>
+
+<h2>5. Make ordering easy with WhatsApp</h2>
+<p>Many customers prefer to message the restaurant directly. Add a WhatsApp button on your profiles and website, share a short menu in PDF or image form, and set a quick-reply greeting. Reply fast, because someone who is hungry will not wait. Read our guide on <a href="/blog/click-to-whatsapp-ads-guide-uae-pakistan">Click-to-WhatsApp ads</a> if you want to promote this.</p>
+
+<h2>6. Build a simple website with your menu</h2>
+<p>A small website with your menu, location, photos, timings and an order button helps people who search on Google. It also gives you something you fully control, unlike a social page or an app listing. Make sure it loads fast on mobile and works well on a slow connection.</p>
+
+<h2>7. Use delivery apps wisely</h2>
+<p>Delivery apps can bring new customers, but they usually charge commissions, so check that your margins still work. Use them to be discovered, then encourage repeat customers to order directly through your own WhatsApp or website where possible, for example by including a card with your number in each delivery. Make sure your prices and menu are consistent across all platforms.</p>
+
+<h2>8. Run local Meta Ads with a clear offer</h2>
+<p>Paid ads can help you reach people living near your restaurant. Set a small test budget, target a radius around your location, and promote one clear offer, such as a family deal or a new menu item. Use a strong photo, and send people to WhatsApp or a menu page. Track how many enquiries or orders you get. No one can guarantee results, so test, measure and improve. Read <a href="/blog/meta-ads-vs-google-ads-which-is-better">Meta Ads vs Google Ads</a> to decide where to spend.</p>
+
+<h2>9. Offer something that brings people back</h2>
+<p>Repeat customers are cheaper than new ones. Simple ideas include a loyalty card, a birthday treat, a weekday lunch deal or a small bonus for orders through your own channels. Keep offers realistic so you do not hurt your margin, and always honour what you advertise.</p>
+
+<h2>10. Collect customer contacts (with permission)</h2>
+<p>With their consent, keep a list of customers who want updates, and send an occasional message about new dishes or offers. Do not spam. A short message once or twice a month is enough, and people should be able to say no.</p>
+
+<h2>Common mistakes restaurants make</h2>
+<ul>
+<li>An unclaimed or incorrect Google listing (wrong timings or phone number)</li>
+<li>Dark, blurry photos</li>
+<li>Slow replies on WhatsApp and Instagram</li>
+<li>Posting only discounts and nothing else</li>
+<li>Ignoring negative reviews</li>
+<li>Paying for ads without a clear offer or tracking</li>
+<li>Different menus and prices on different platforms</li>
+</ul>
+
+<h2>A simple weekly routine</h2>
+<ol>
+<li><strong>Monday:</strong> check Google reviews and messages, reply to all.</li>
+<li><strong>Wednesday:</strong> post a dish photo or short video.</li>
+<li><strong>Friday:</strong> post an offer or weekend special and update your Google Business Profile.</li>
+<li><strong>Sunday:</strong> review what worked, such as which posts and offers got the most reactions or orders.</li>
+</ol>
+
+<h2>Want help with your restaurant's marketing?</h2>
+<p>Ratech Global is a remote team based in Pakistan helping businesses in Pakistan, the UAE, Saudi Arabia and Qatar with local SEO, Meta Ads, Google Ads and websites. See our <a href="/services/social-media">social media service</a> or <a href="/consultation">book a free consultation</a>, and we will review your profiles and suggest what to improve first.</p>
+`,
+  },
+    {
     slug: "saudi-ecommerce-seo-rank-online-store",
     title: "Saudi E-commerce SEO: How to Rank Your Online Store",
     excerpt: "A practical SEO guide for online stores targeting Saudi Arabia: Arabic and English product pages, Salla, Zid and Shopify, schema, speed, trust and WhatsApp.",

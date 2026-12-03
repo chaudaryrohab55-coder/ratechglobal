@@ -1,5 +1,97 @@
 export const BLOG_POSTS = [
     {
+    slug: "digital-marketing-cost-dubai-what-to-expect",
+    title: "Digital Marketing Cost in Dubai: What to Expect",
+    excerpt: "How much does digital marketing cost in Dubai? Learn what drives pricing, how agencies charge, what is included and the red flags to avoid before you hire.",
+    category: "Digital Marketing",
+    author: "Ratech Global Team",
+    date: "Dec 3, 2026",
+    readTime: "8 min",
+    image: "/images/blog-digital-marketing-cost-dubai-what-to-expect.png",
+    tags: ["Digital Marketing Cost","Dubai","UAE","Agency Pricing","SEO","Meta Ads"],
+    content: `
+<p>"How much does digital marketing cost in Dubai?" is one of the first questions business owners ask, and the honest answer is: it depends. Dubai has freelancers, small teams, mid-sized agencies and large international firms, and their prices differ a lot. Instead of giving a number that may be wrong for your business, this guide explains what drives the price, how agencies charge, what should be included and how to compare quotes fairly.</p>
+
+<h2>Why there is no single price</h2>
+<p>Two businesses can both say "we need marketing" and need completely different things. A small clinic that wants more local enquiries has different needs from an online store competing in a crowded market. The final cost depends on several factors:</p>
+<ul>
+<li><strong>Your goals:</strong> brand awareness, leads, online sales or app installs.</li>
+<li><strong>Services needed:</strong> SEO, social media, Meta Ads, Google Ads, content, website, email or a mix.</li>
+<li><strong>Your industry:</strong> competitive fields such as real estate, healthcare and e-commerce usually need more work and higher ad budgets.</li>
+<li><strong>Languages:</strong> English only, or Arabic and English together.</li>
+<li><strong>Who does the work:</strong> a freelancer, a small team or a large agency with account managers.</li>
+<li><strong>Scope and speed:</strong> how many channels, how much content, how many reports and how quickly you want results.</li>
+</ul>
+
+<h2>Two separate costs: agency fees and ad spend</h2>
+<p>This is the most common source of confusion. If you run paid ads, you pay two different things:</p>
+<ul>
+<li><strong>Management fee:</strong> what you pay the agency or freelancer to plan, run and report on your campaigns.</li>
+<li><strong>Ad spend:</strong> what you pay directly to Google, Meta or other platforms for the ads themselves.</li>
+</ul>
+<p>Always ask whether a quote includes ad spend or not. Ideally, the ad account should be in your own name so you can see exactly where the money goes.</p>
+
+<h2>How agencies usually charge</h2>
+<ul>
+<li><strong>Monthly retainer:</strong> a fixed monthly fee for an agreed set of services. Common for SEO, social media and ongoing ad management.</li>
+<li><strong>Project-based fee:</strong> a one-time fee for a defined job, such as a website, a brand package or an SEO audit.</li>
+<li><strong>Percentage of ad spend:</strong> a share of your monthly ad budget, sometimes used for ad management.</li>
+<li><strong>Hourly or consulting rates:</strong> for training, audits or short advisory work.</li>
+<li><strong>Performance-based:</strong> a fee tied to results. Treat this carefully and make sure how results are counted is clear and fair.</li>
+</ul>
+
+<h2>What different services usually involve</h2>
+<h3>SEO</h3>
+<p>Ongoing work: keyword research, technical fixes, content, local SEO and links. It builds visibility over months and does not stop working the day you pause it. See our guide to <a href="/blog/seo-digital-marketing-cost-uae-saudi">SEO and digital marketing costs in the UAE and Saudi Arabia</a> and the comparison in <a href="/blog/seo-or-google-ads-uae-which-first">SEO or Google Ads: which first</a>.</p>
+<h3>Paid ads (Meta and Google)</h3>
+<p>Campaign setup, creatives, audience and keyword work, testing and weekly optimisation. Costs depend on competition, so the same budget can give very different results in different industries. Read <a href="/blog/meta-ads-vs-google-ads-which-is-better">Meta Ads vs Google Ads</a> to choose where to start.</p>
+<h3>Social media management</h3>
+<p>Content planning, post design, short videos, community replies and reporting. Check how many posts and videos per month are included and who creates them.</p>
+<h3>Website and landing pages</h3>
+<p>Design, development, mobile version, speed and SEO setup. Compare the scope, not only the amount. See our <a href="/blog/bespoke-web-development-process-pakistan">web development process guide</a>.</p>
+
+<h2>What should be included in a fair quote</h2>
+<ul>
+<li>A clear list of services and deliverables, such as number of posts, campaigns, pages or reports</li>
+<li>Whether ad spend is included or separate</li>
+<li>Contract length and notice period</li>
+<li>How and how often you will receive reports, and what they will measure</li>
+<li>Who will work on your account and how you can contact them</li>
+<li>Who owns the ad accounts, analytics, website and creative files</li>
+<li>What happens if the scope changes</li>
+</ul>
+
+<h2>Red flags</h2>
+<ul>
+<li><strong>Guaranteed rankings, leads or sales.</strong> Nobody can honestly promise these.</li>
+<li><strong>A price with no breakdown.</strong> You should know what you are paying for.</li>
+<li><strong>The agency owns your ad account or website</strong> and will not give you access.</li>
+<li><strong>A quote far lower than every other</strong> without a clear reason, which often means corners will be cut.</li>
+<li><strong>No tracking plan.</strong> If calls, forms and WhatsApp enquiries are not tracked, results cannot be measured.</li>
+<li><strong>Long lock-in contracts</strong> with no way out if performance is poor.</li>
+<li><strong>Vague reports</strong> that show only likes and impressions and not enquiries or sales.</li>
+</ul>
+
+<h2>How to plan your budget</h2>
+<ol>
+<li><strong>Start from your goal.</strong> How many customers or enquiries do you need each month?</li>
+<li><strong>Know your numbers.</strong> What is a customer worth to you, and how much can you spend to get one?</li>
+<li><strong>Start focused.</strong> One or two channels done well beat five done badly.</li>
+<li><strong>Test for a few months.</strong> Digital marketing needs time to collect data, especially SEO.</li>
+<li><strong>Measure and adjust.</strong> Keep what works, cut what does not.</li>
+</ol>
+
+<h2>How to compare agencies</h2>
+<p>Ask at least three agencies or freelancers for a written proposal using the same brief, then compare scope, reports, ownership and communication, not just the total. Ask to see examples of similar work and, where possible, speak to past clients. Our guide on <a href="/blog/how-to-choose-digital-marketing-agency-pakistan">how to choose a digital marketing agency</a> has a full list of questions that also applies in Dubai.</p>
+
+<h2>Working with a remote team</h2>
+<p>Some Dubai businesses work with remote teams in other countries to reach a different price point. This can work well when communication, reporting and ownership are clear. Ratech Global is a remote team based in Pakistan. We do not have a Dubai office, and we work with clients in the UAE, Saudi Arabia, Qatar and Pakistan over video calls, phone and WhatsApp. If you prefer an in-person team in Dubai, a local agency may suit you better. It is your decision, so choose what fits your business.</p>
+
+<h2>Want a clear quote for your business?</h2>
+<p>We do not believe in one-size-fits-all pricing. <a href="/consultation">Book a free consultation</a> and we will ask about your goals, review your current marketing and give you a written proposal with exactly what is included. You can also explore our <a href="/services/seo">SEO</a> and <a href="/services/meta-ads">Meta Ads</a> services.</p>
+`,
+  },
+    {
     slug: "restaurant-marketing-pakistan-ways-to-grow",
     title: "Restaurant Marketing in Pakistan: 10 Ways to Grow",
     excerpt: "Practical restaurant marketing ideas for Pakistan: Google Maps, Instagram, WhatsApp orders, reviews, Meta Ads and offers that bring more customers.",

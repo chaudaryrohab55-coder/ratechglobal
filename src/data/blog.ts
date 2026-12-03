@@ -898,7 +898,22 @@ export const BLOG_POSTS = [
 <li>Do you work with businesses like mine?</li>
 <li>Do you promise results? (A good answer is no, with an explanation of what you will measure instead.)</li>
 </ul>
+<h2>Frequently asked questions</h2>
 
+<h3>How much does Google Ads management cost in Pakistan?</h3>
+<p>It depends on the number of campaigns, the services included and the agency or freelancer you choose. Management fees are separate from your ad spend, which you pay directly to Google. Ask for a written quote that shows both clearly.</p>
+
+<h3>How long does it take to see results from Google Ads?</h3>
+<p>Ads can start showing soon after approval, but the first weeks are usually for collecting data and removing wasted clicks. Results depend on your offer, price, website and competition, so be careful of anyone who promises fixed results in a fixed number of days.</p>
+<a href="/blog/digital-marketing-rawalpindi-guide-local-businesses">digital marketing in Rawalpindi</a>
+<h3>Do I need a website to run Google Ads?</h3>
+<p>Usually yes. Ads send people to a page, so you need a clear, fast landing page with a contact form, call button or WhatsApp link. Some local campaigns can also drive calls directly.</p>
+
+<h3>Should I run Google Ads or Meta Ads?</h3>
+<p>Google Ads suits businesses whose customers actively search for their service. Meta Ads suit visual products and brand discovery. Many businesses use both. Read our guide on <a href="/blog/meta-ads-vs-google-ads-which-is-better">Meta Ads vs Google Ads</a>.</p>
+<a href="/blog/boost-roas-meta-ads-2026-best-practices">improving ROAS on Meta Ads</a>
+<h3>Can I manage Google Ads myself?</h3>
+<p>You can, but it takes time to learn keywords, tracking and optimisation. Many small businesses start with a small test budget on their own, then hire help when spend grows.</p>
 <h2>Want help with Google Ads?</h2>
 <p>Ratech Global manages Google Ads and Meta Ads for businesses in Pakistan, the UAE, Saudi Arabia and Qatar, alongside SEO, AEO and websites. See our <a href="/services/google-ads">Google Ads management service</a> or <a href="/consultation">book a free consultation</a> and we will review your goals, budget and tracking, and tell you what to set up first.</p>
 `,

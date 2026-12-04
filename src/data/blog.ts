@@ -1,5 +1,133 @@
 export const BLOG_POSTS = [
     {
+    slug: "hiring-google-ads-expert-pakistan-7-checks",
+    title: "Hiring a Google Ads Expert in Pakistan: 7 Checks",
+    excerpt: "Before you hire a Google Ads freelancer or agency in Pakistan, run these 7 checks and a simple scorecard. Covers tracking, ownership, lead quality and a small paid test.",
+    category: "Google Ads",
+    author: "Ratech Global Team",
+    date: "Dec 4, 2026",
+    readTime: "9 min",
+    image: "/images/blog-hiring-google-ads-expert-pakistan-7-checks.png",
+    tags: ["Google Ads","Hiring","PPC","Pakistan","Lead Generation","Agency Selection"],
+    content: `
+<p>Most advice about hiring a Google Ads agency is a list of questions to ask. Questions help, but a smooth talker can answer every one of them well and still run a poor account. This guide takes a different approach: instead of only asking, you <strong>check</strong>. There are 7 checks you can verify yourself, a scoring system to compare candidates, and a small paid test to run before you commit. It is written for business owners in Pakistan, with local situations in mind.</p>
+
+<h2>First, decide who you are hiring</h2>
+<p>You usually have four options, and the right one depends on your size and budget:</p>
+<ul>
+<li><strong>Freelancer:</strong> often the most affordable and direct. Good for a single, simple account. Risk: one person, so availability and backup can be a problem.</li>
+<li><strong>Specialist Google Ads company:</strong> focused on ads, usually with a few people checking each other's work.</li>
+<li><strong>Full-service digital agency:</strong> ads plus SEO, social, websites and design under one roof. Useful when you want one team, but check that ads are not an afterthought.</li>
+<li><strong>In-house marketer:</strong> makes sense when your ad spend and workload are large enough to justify a salary.</li>
+</ul>
+<p>Whichever you pick, the 7 checks below apply equally.</p>
+
+<h2>Before you talk to anyone: know your three numbers</h2>
+<p>A good ad manager cannot set sensible targets without your numbers, so work these out first:</p>
+<ol>
+<li><strong>Profit per sale or customer:</strong> what you earn after costs, not the selling price.</li>
+<li><strong>Enquiry-to-customer rate:</strong> out of 10 enquiries, how many become paying customers?</li>
+<li><strong>Maximum cost per enquiry:</strong> the most you can pay for one enquiry and still make money. For example, if you earn 6,000 rupees profit per customer and one in five enquiries buys, you can afford to pay up to about 1,200 rupees per enquiry before you lose money. (6,000 divided by 5.)</li>
+</ol>
+<p>Anyone who recommends a budget or promises results before asking about these numbers is guessing.</p>
+
+<h2>The 7 checks</h2>
+
+<h3>Check 1: Who owns the ad account?</h3>
+<p><strong>What good looks like:</strong> the Google Ads account is created in your business's name, with your email as the owner and the agency added as a manager or user. You can log in and see everything at any time.</p>
+<p><strong>How to check:</strong> ask them to add you as an admin on day one. If an agency insists on running your ads from their own account, you may lose your history and data if you leave.</p>
+
+<h3>Check 2: Is tracking set up before ads go live?</h3>
+<p><strong>What good looks like:</strong> calls, form submissions and WhatsApp clicks are all tracked as separate conversions in Google Ads and Google Analytics 4, and tested before spending begins.</p>
+<p><strong>How to check:</strong> ask them to show you a test conversion appearing in the account. Remember that a WhatsApp button click tells you someone clicked, not that a real conversation or sale followed, so ask how they will measure lead quality too.</p>
+
+<h3>Check 3: Are they targeting people who want to buy?</h3>
+<p><strong>What good looks like:</strong> keywords match what a buyer would type, negative keywords block waste (such as "free", "jobs", "course", "pdf"), and the <em>search terms report</em> is reviewed regularly.</p>
+<p><strong>How to check:</strong> after a couple of weeks, open the search terms report and read the actual searches that triggered your ads. If you see many irrelevant searches, money is being wasted. Also check that your location settings match the cities you can serve, instead of the whole country by default.</p>
+
+<h3>Check 4: Is there a proper landing page?</h3>
+<p><strong>What good looks like:</strong> each main ad group sends people to a page that matches the ad, loads fast on mobile and makes the next step obvious (call, form or WhatsApp). Our guide on <a href="/blog/website-not-generating-leads-7-fixes">why websites fail to generate leads</a> explains common problems.</p>
+<p><strong>How to check:</strong> click your own ad on a phone and see how long it takes to understand what to do.</p>
+
+<h3>Check 5: What happens to the lead after the click?</h3>
+<p>Many businesses blame the ads when the real problem is slow follow-up. <strong>What good looks like:</strong> someone replies to enquiries within minutes, and you tell the ad manager which leads were good, so campaigns can improve. A simple sheet marking each lead as "good", "not interested" or "wrong number" is enough to start.</p>
+<p><strong>How to check:</strong> ask what they need from you after leads arrive. A manager who only talks about clicks and never asks about lead quality is looking at half the picture.</p>
+
+<h3>Check 6: Is reporting clear and honest?</h3>
+<p><strong>What good looks like:</strong> a short monthly report in plain language showing spend, enquiries, cost per enquiry, what changed and what will be tested next. Clicks and impressions appear as context, not as the main success measure.</p>
+<p><strong>How to check:</strong> ask for a sample report and a change log (a list of what was changed in the account and why).</p>
+
+<h3>Check 7: Are expectations realistic?</h3>
+<p><strong>What good looks like:</strong> they explain that the first weeks are for testing and learning, that results depend on your offer, price, website and market, and they never guarantee sales, rankings or a fixed cost per lead.</p>
+<p><strong>How to check:</strong> ask "What would you do if results are poor in month one?" A good answer involves diagnosing tracking, targeting, page and offer, not just asking for a bigger budget.</p>
+
+<h2>A simple scorecard</h2>
+<p>Give each candidate 0, 1 or 2 points for each check: <strong>0</strong> = fails or avoids the question, <strong>1</strong> = partly meets it, <strong>2</strong> = clearly meets it. The total is out of 14.</p>
+<ul>
+<li><strong>12 to 14:</strong> strong. Proceed to a paid test.</li>
+<li><strong>8 to 11:</strong> promising but unclear. Ask for the missing items in writing before deciding.</li>
+<li><strong>Below 8:</strong> walk away, however good the price.</li>
+</ul>
+<p>Any candidate who scores 0 on Check 1 (ownership) or Check 7 (expectations) should be rejected no matter the total.</p>
+
+<h2>Run a small paid test before a long contract</h2>
+<p>Instead of signing a long contract on day one, agree on a short, clearly defined test, for example 30 days with a modest ad budget and a written scope. Define in advance:</p>
+<ul>
+<li>The goal (for example, enquiries from three named cities)</li>
+<li>What will be tracked and how</li>
+<li>How much you will spend on ads, and the management fee separately</li>
+<li>What happens at the end: continue, adjust or stop, with all data and accounts handed back to you</li>
+</ul>
+<p>A good partner will welcome a test because it lets them prove the work. Be cautious about anyone who pushes a long lock-in before they have shown anything.</p>
+
+<h2>Pakistan-specific things to ask about</h2>
+<ul>
+<li><strong>Seasonality:</strong> demand changes around Ramadan, Eid, the wedding season and big sale periods. Ask how budgets and offers will be planned around them.</li>
+<li><strong>Language mix:</strong> customers search in English, Urdu and Roman Urdu. Ask how keywords and ads will cover the way your customers actually search.</li>
+<li><strong>City targeting:</strong> a Lahore clinic and a Karachi wholesaler need different settings. Avoid blanket targeting of the whole country unless you truly serve it.</li>
+<li><strong>Phone and WhatsApp:</strong> many leads arrive by call or WhatsApp rather than forms, so call and WhatsApp tracking matters more than in some other markets.</li>
+<li><strong>Payment of ad spend:</strong> ask who pays Google directly, how billing and any taxes work, and make sure the arrangement is written down and transparent.</li>
+</ul>
+
+<h2>Red flags</h2>
+<ul>
+<li>Guarantees of sales, leads or a fixed cost per lead</li>
+<li>Refusing to give you account access or admin rights</li>
+<li>No discussion of tracking before launch</li>
+<li>Recommending a large budget before you have tested anything</li>
+<li>Identical packages for every business</li>
+<li>Reports that only show clicks and impressions</li>
+<li>No explanation of how ad spend and fees are separated</li>
+<li>Pressure to sign immediately</li>
+</ul>
+
+<h2>Your first 30 days after hiring</h2>
+<ol>
+<li><strong>Week 1:</strong> account access, tracking setup and testing, landing page review.</li>
+<li><strong>Week 2:</strong> campaigns go live with a limited budget; check the search terms report for waste.</li>
+<li><strong>Week 3:</strong> add negative keywords, pause weak ads, test new ad text; start marking lead quality.</li>
+<li><strong>Week 4:</strong> first report: spend, enquiries, cost per enquiry, lessons and next steps.</li>
+</ol>
+
+<h2>Common questions</h2>
+<h3>Is Google Partner status enough?</h3>
+<p>It is a useful signal, but it does not replace the 7 checks. Always verify ownership, tracking and reporting yourself.</p>
+<h3>Should I choose the cheapest option?</h3>
+<p>Compare scope, not price. A low quote that excludes tracking, landing page review or reporting can cost far more in wasted ad spend. See our guide on <a href="/blog/digital-marketing-cost-pakistan">digital marketing costs in Pakistan</a>.</p>
+<h3>Google Ads or Meta Ads first?</h3>
+<p>If people already search for your service, start with Google. If your product is visual or new, Meta may be better. Read <a href="/blog/meta-ads-vs-google-ads-which-is-better">Meta Ads vs Google Ads</a>.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/google-ads-management-pakistan-guide">Google Ads Management in Pakistan: 2026 Guide</a></li>
+<li><a href="/blog/how-to-choose-digital-marketing-agency-pakistan">How to choose a digital marketing agency in Pakistan</a></li>
+</ul>
+
+<h2>Want a second opinion on your ads?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, helping businesses in Pakistan, the UAE, Saudi Arabia and Qatar with Google Ads, Meta Ads, SEO and websites. We do not guarantee results, but we are happy to explain exactly what we would check first. See our <a href="/services/google-ads">Google Ads service</a> or <a href="/consultation">book a free consultation</a>.</p>
+`,
+  },
+    {
     slug: "digital-marketing-cost-dubai-what-to-expect",
     title: "Digital Marketing Cost in Dubai: What to Expect",
     excerpt: "How much does digital marketing cost in Dubai? Learn what drives pricing, how agencies charge, what is included and the red flags to avoid before you hire.",

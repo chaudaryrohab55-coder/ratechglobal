@@ -1,5 +1,90 @@
 export const BLOG_POSTS = [
     {
+    slug: "digital-marketer-in-qatar-freelancer-or-agency",
+    title: "Digital Marketer in Qatar: Freelancer or Agency? (2026)",
+    excerpt: "Hiring a digital marketer in Qatar? See which option fits your budget and stage, 5 risks most owners miss, who should own your accounts, and a 30-day test before you commit.",
+    category: "Digital Marketing",
+    author: "Ratech Global Team",
+    date: "Dec 5, 2026",
+    readTime: "8 min",
+    image: "/images/blog-digital-marketer-in-qatar-freelancer-or-agency.png",
+    tags: ["Qatar","Digital Marketing","Freelancer vs Agency","Doha","Hiring","Small Business"],
+    content: `
+<p>Search for a digital marketer in Qatar and you mostly find hiring marketplaces and agency directories. They show you who exists, but not how to choose. This guide does the opposite: it starts with the answer for your situation, then covers what usually goes wrong in Qatar specifically, and ends with a simple 30-day test so you do not have to guess.</p>
+
+<h2>Start here: which option fits you?</h2>
+<p>Pick the line that sounds most like your business today:</p>
+<ul>
+<li><strong>New business, small budget, one clear need</strong> (for example, a Google Ads campaign or a Business Profile setup): a <strong>freelancer</strong> is usually the practical start.</li>
+<li><strong>You need several things working together</strong> (website, SEO, ads, social media, reporting): an <strong>agency</strong> is usually safer, because no single person has to cover every skill.</li>
+<li><strong>You already spend steadily on marketing and have daily work for one person</strong>: consider an <strong>in-house marketer</strong>, supported by a freelancer or agency for specialist tasks.</li>
+<li><strong>You are not sure yet</strong>: start with a short, paid, narrow project with either a freelancer or an agency, and judge the result (see the 30-day test below).</li>
+</ul>
+<p>None of these is always better. The mistake is choosing by price alone, or by who answered your message fastest.</p>
+
+<h2>5 things that go wrong in Qatar (and how to avoid them)</h2>
+
+<h3>1. You do not own your accounts</h3>
+<p>This is the most expensive problem in any country. If your ad account, Google Business Profile, Meta Business account or website hosting is created under the marketer's name, you can lose access the day the relationship ends. Insist that every account is created under <strong>your</strong> business email, with the marketer added as a user. Ask for admin access to everything, from day one.</p>
+
+<h3>2. The work ignores Arabic and local habits</h3>
+<p>Many people in Qatar search and buy in English, but not everyone. If your customers include Arabic speakers, ask how the marketer handles Arabic ads, landing pages and keywords. Direct translation often reads badly. Also ask whether they understand local timing, such as Ramadan, Eid, Qatar National Day on 18 December and the summer months when many residents travel.</p>
+
+<h3>3. The working week does not match</h3>
+<p>Qatar's working week runs Sunday to Thursday, with Friday and Saturday as the weekend. Someone based abroad may work a different week, and time zones differ (Qatar is UTC+3; Pakistan is UTC+5, a two-hour gap). A small gap is manageable, but agree in writing on working days, response times and who covers urgent issues.</p>
+
+<h3>4. Reports show activity, not business results</h3>
+<p>Impressions, likes and clicks are easy to report and easy to inflate. Ask for reports that show <strong>enquiries, calls, WhatsApp chats and sales</strong>, and ask how those are tracked. If the marketer cannot explain the tracking setup in simple words, treat that as a warning.</p>
+
+<h3>5. Payment and contract terms are vague</h3>
+<p>Before paying, put the basics in writing: what is included, what is not, how long the commitment is, how to stop, and who pays for ad spend. Keep ad spend <strong>separate</strong> from the marketer's fee and paid directly to the ad platform from your own card or account, so you can always see where the money goes.</p>
+
+<h2>The honest trade-offs</h2>
+<table>
+<thead><tr><th></th><th>Freelancer</th><th>Agency</th><th>In-house</th></tr></thead>
+<tbody>
+<tr><td>Speed to start</td><td>Often days</td><td>Often weeks</td><td>Often months</td></tr>
+<tr><td>Range of skills</td><td>Usually one or two</td><td>Usually a team</td><td>Usually general</td></tr>
+<tr><td>Backup if someone is ill or leaves</td><td>Weak</td><td>Stronger</td><td>Weak</td></tr>
+<tr><td>Direct access to the person doing the work</td><td>Yes</td><td>Sometimes</td><td>Yes</td></tr>
+<tr><td>Cost pattern</td><td>Often lowest for a single task</td><td>Monthly retainer</td><td>Salary plus extra costs</td></tr>
+</tbody>
+</table>
+<p>Rates in Qatar vary widely by experience and scope, so ask for quotes in writing and compare what is <em>included</em>, not only the number.</p>
+
+<h2>A 30-day test before you commit</h2>
+<ol>
+<li><strong>Week 1:</strong> set up tracking and access. Confirm you are the owner of every account.</li>
+<li><strong>Week 2:</strong> launch one small campaign with a modest budget and one clear goal, such as WhatsApp enquiries.</li>
+<li><strong>Week 3:</strong> review real results together: how many enquiries, from where, and how good they were.</li>
+<li><strong>Week 4:</strong> decide. Continue, change the plan, or stop. You have lost little if it did not work, and you know exactly why if it did.</li>
+</ol>
+<p>Use the same test with every candidate, whether freelancer or agency, so the comparison is fair.</p>
+
+<h2>Where a remote team fits</h2>
+<p>Some businesses in Qatar work with remote teams based elsewhere, which can offer good value. If you consider this, ask the same questions: Who exactly will do the work? How will we communicate? Can they handle Arabic content? Do I own all accounts? Reliable remote providers should answer clearly and agree to a short test.</p>
+
+<h2>Questions to ask any candidate</h2>
+<ul>
+<li>Can you show a similar project and explain what you did yourself?</li>
+<li>Who will manage my account day to day?</li>
+<li>How do you track enquiries and sales?</li>
+<li>What happens to my accounts if we stop working together?</li>
+<li>Can we start with a 30-day test?</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/digital-marketing-qatar-small-business-guide">Digital Marketing in Qatar: A Small Business Guide</a></li>
+<li><a href="/blog/how-to-choose-digital-marketing-agency-pakistan">How to choose a digital marketing agency</a></li>
+<li><a href="/blog/hiring-google-ads-expert-pakistan-7-checks">Hiring a Google Ads expert: 7 checks</a></li>
+</ul>
+
+<h2>Want to compare options with us?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, Google Ads, Meta Ads and websites. We do not have an office in Qatar, and we do not guarantee results, but we are happy to run a small 30-day test and show you the numbers. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+`,
+  },
+    {
     slug: "hiring-google-ads-expert-pakistan-7-checks",
     title: "Hiring a Google Ads Expert in Pakistan: 7 Checks",
     excerpt: "Before you hire a Google Ads freelancer or agency in Pakistan, run these 7 checks and a simple scorecard. Covers tracking, ownership, lead quality and a small paid test.",

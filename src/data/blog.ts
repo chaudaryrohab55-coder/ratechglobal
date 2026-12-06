@@ -1,5 +1,100 @@
 export const BLOG_POSTS = [
     {
+    slug: "google-reviews-pakistan-whatsapp-scripts-for-owners",
+    title: "How to Get More Google Reviews in Pakistan: Scripts",
+    excerpt: "Most Pakistani customers are happy but never review. Here is a simple 60-second system, ready WhatsApp scripts in English and Roman Urdu, and what Google does not allow.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 5, 2026",
+    readTime: "8 min",
+    image: "/images/blog-google-reviews-pakistan-whatsapp-scripts-for-owners.png",
+    tags: ["Google Reviews","Local SEO","Pakistan","Google Business Profile","WhatsApp","Reputation"],
+    content: `
+<p>Most advice on getting Google reviews is written for businesses abroad: send an email, use review software, add a pop-up. In Pakistan, customers live on WhatsApp, many pay in cash, and many have never written a Google review. So the problem is rarely that customers are unhappy. The problem is that <strong>leaving a review feels like effort</strong>. This guide removes that effort, step by step.</p>
+
+<h2>Why happy customers do not leave reviews</h2>
+<ul>
+<li>They do not know where to click.</li>
+<li>They think a review needs to be long or well written.</li>
+<li>They are not signed in to a Google account on their phone.</li>
+<li>Nobody asked them, at the right moment.</li>
+</ul>
+<p>Fix these four things and your review count usually rises on its own.</p>
+
+<h2>Step 1: Get your direct review link</h2>
+<p>Open your Google Business Profile and use the option to <strong>ask for reviews</strong> (you will see a short link you can copy or share). Open that link yourself on your phone and check that it shows the review box for <em>your</em> business. This one link replaces long instructions like "search our name, then scroll, then click".</p>
+<p>You can also turn the link into a <strong>QR code</strong> and print it for your counter, table, receipt or delivery packet. Google itself suggests sharing a link or QR code with customers.</p>
+
+<h2>Step 2: Ask at the right moment</h2>
+<p>The best time is right after the customer is clearly satisfied:</p>
+<ul>
+<li><strong>Restaurant or cafe:</strong> when the bill is paid and they are still at the table.</li>
+<li><strong>Clinic or salon:</strong> after the service, before they leave.</li>
+<li><strong>Shop:</strong> after a happy purchase, especially if they say "very nice".</li>
+<li><strong>Online store or delivery:</strong> one or two days after the order arrives.</li>
+<li><strong>Service business (repair, design, marketing):</strong> after the job is delivered and accepted.</li>
+</ul>
+<p>Do not ask at the start of the relationship, or while a problem is unresolved.</p>
+
+<h2>Step 3: Use a short WhatsApp message</h2>
+<p>Keep it short, personal and easy. Replace the name and link.</p>
+
+<h3>English</h3>
+<p><em>"Hi Ahmed, thank you for visiting us today. If you liked our service, would you mind leaving a short Google review? It takes under a minute and really helps a small business like ours. Here is the link: [your link]"</em></p>
+
+<h3>Roman Urdu</h3>
+<p><em>"Assalam o Alaikum Ahmed bhai, aaj humare paas aane ka shukriya. Agar aap ko humari service pasand aayi ho to Google par 1-2 line ka review de dein. Sirf 1 minute lagega aur humare liye bohat madadgar hoga. Link ye hai: [your link]"</em></p>
+
+<h3>Follow-up after 3 days (only once)</h3>
+<p><em>"Salam, bas yaad dihani thi. Agar waqt mile to review zaroor dein. Aap ki raye humare liye bohat ahmiyat rakhti hai. Shukriya."</em></p>
+<p>If they do not reply after one reminder, stop. Pushing again can annoy a good customer.</p>
+
+<h2>Step 4: Make it easier with a tiny guide</h2>
+<p>Many customers do not know what to write. Add one line: <em>"You can simply mention what you ordered or what we helped you with."</em> Do <strong>not</strong> give them the exact words to copy. Google can treat repeated identical reviews as suspicious, and real, different reviews are more useful to future customers.</p>
+
+<h2>What Google does not allow</h2>
+<ul>
+<li><strong>Incentives:</strong> Google says offering free or discounted goods or services in exchange for reviews is strictly prohibited. That includes a discount for a 5-star review.</li>
+<li><strong>Fake reviews:</strong> reviews from staff, family who never used the service, or paid review sellers put your profile at risk.</li>
+<li><strong>Only asking happy customers:</strong> asking everyone, not just those you expect to praise you, keeps your reviews honest and your rating believable.</li>
+</ul>
+<p>It is tempting to buy reviews quickly. A profile that loses its reviews, or gets restricted, costs far more than it gained.</p>
+
+<h2>Step 5: Reply to every review</h2>
+<p>Replies show future customers that you care, and Google recommends polite, short, relevant replies. Mention a real detail, avoid copying the same line every time, and do not use replies to advertise deals.</p>
+<ul>
+<li><strong>Positive review:</strong> <em>"Thank you Sara for choosing us. We are glad the delivery reached on time. Hope to see you again."</em></li>
+<li><strong>Negative review:</strong> stay calm. Apologise where it applies, do not argue or share private details, and invite them to contact you directly. Future readers judge you by how you respond.</li>
+</ul>
+
+<h2>Step 6: Track it weekly</h2>
+<p>Keep a simple tally on paper or in a sheet:</p>
+<ol>
+<li>How many customers you asked this week.</li>
+<li>How many reviews you received.</li>
+<li>Which method worked best: QR code, WhatsApp, or asking in person.</li>
+</ol>
+<p>Even 2 to 4 new genuine reviews a week, kept up for several months, can change how your profile looks. Results vary, and reviews are one of several factors in local search, so keep your profile details, photos and services updated too.</p>
+
+<h2>Common mistakes in Pakistan</h2>
+<ul>
+<li>Giving only the business name and expecting customers to find the review box.</li>
+<li>Sending the same message from a personal number to 200 contacts at once.</li>
+<li>Asking for a review before the customer has actually received the product.</li>
+<li>Ignoring negative reviews for weeks.</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/website-not-generating-leads-7-fixes">Website not generating leads? 7 fixes</a></li>
+<li><a href="/blog/digital-marketing-cost-pakistan">Digital marketing costs in Pakistan</a></li>
+</ul>
+
+<h2>Need help with your Google Business Profile?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, helping businesses in Pakistan, the UAE, Saudi Arabia and Qatar with local SEO, Google Business Profile, ads and websites. We do not guarantee rankings or review counts, but we can set up your profile properly and build a simple review system with you. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+`,
+  },
+    {
     slug: "digital-marketer-in-qatar-freelancer-or-agency",
     title: "Digital Marketer in Qatar: Freelancer or Agency? (2026)",
     excerpt: "Hiring a digital marketer in Qatar? See which option fits your budget and stage, 5 risks most owners miss, who should own your accounts, and a 30-day test before you commit.",

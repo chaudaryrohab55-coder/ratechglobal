@@ -1,5 +1,73 @@
 export const BLOG_POSTS = [
     {
+    slug: "digital-pakpattan-digital-dera-local-business-online",
+    title: "Digital Pakpattan: Digital Dera and Local Business",
+    excerpt: "What is Digital Dera in Pakpattan, and what does it mean for local shops, clinics and farm businesses? A simple 7-day plan to get your Pakpattan business online.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 7, 2026",
+    readTime: "7 min",
+    image: "/images/blog-digital-pakpattan-digital-dera-local-business-online.png",
+    tags: ["Pakpattan","Digital Dera","Local SEO","Small Business","Google Business Profile","Punjab"],
+    content: `
+<p>If you searched for "digital Pakpattan", you probably landed on news about <strong>Digital Dera</strong>. This guide explains what that project is, based on published reports, and then answers the question many local business owners really have: <strong>how can a shop, clinic, school or farm-related business in Pakpattan get found online?</strong> There is a simple 7-day plan at the end.</p>
+
+<h2>What is Digital Dera?</h2>
+<p>According to reports from October 2021 (including <a href="https://www.dawn.com/news/amp/1650149" rel="noopener" target="_blank">Dawn</a> and <a href="https://www.phoneworld.com.pk/pakistans-first-ever-digital-dera-set-up-at-pakkpattan-district/" rel="noopener" target="_blank">PhoneWorld</a>), Digital Dera was set up in Chak 26-SP, a village in Pakpattan district, as what was described as Pakistan's first digital dera. It was reported to be a joint effort of the think tank Agriculture Republic, the Internet Society and Hayat Farms.</p>
+<ul>
+<li><strong>Purpose:</strong> to give local farmers and youth access to fast internet and digital learning resources.</li>
+<li><strong>Aim:</strong> reports say it aimed to build the capacity of more than 15,000 farmers in the area.</li>
+<li><strong>Starting setup:</strong> the first phase was reported to include two desktop computers, three tablets, a fast internet connection and solar power.</li>
+<li><strong>Sessions:</strong> awareness and training for youth and small farmers on topics such as food security and climate policy.</li>
+</ul>
+<p>Details and status may have changed since those reports, so check current information with the organisations involved.</p>
+
+<h2>What it tells us about Pakpattan</h2>
+<p>The main message is simple: <strong>internet access and digital skills are arriving in smaller towns and villages</strong>, not only big cities. When customers can search on a phone, they look for local shops, clinics, tutors, suppliers and services the same way people in Lahore or Karachi do. The business that appears first with correct details often gets the call.</p>
+
+<h2>Who in Pakpattan can benefit?</h2>
+<ul>
+<li>General stores, garment and cosmetics shops</li>
+<li>Clinics, labs and pharmacies</li>
+<li>Schools, academies and tuition centres</li>
+<li>Restaurants, bakeries and sweet shops</li>
+<li>Farm suppliers, tractor and equipment dealers, mechanics</li>
+<li>Wedding, event and tailoring services</li>
+</ul>
+
+<h2>A 7-day plan to get your Pakpattan business online</h2>
+<ol>
+<li><strong>Day 1: Claim your Google Business Profile.</strong> Search your business name on Google Maps. If it appears, claim it. If not, create it. Use your exact name, correct category, phone number and address in Pakpattan.</li>
+<li><strong>Day 2: Add real photos and hours.</strong> Shop front, inside, products, and your opening hours. Real photos work better than designed graphics.</li>
+<li><strong>Day 3: List your services or products.</strong> Add 5 to 10 items with simple descriptions in clear English and Urdu words people actually search.</li>
+<li><strong>Day 4: Set up WhatsApp Business.</strong> Add your address, hours, a short greeting and a product or service catalogue.</li>
+<li><strong>Day 5: Ask for your first reviews.</strong> Send a direct review link to 10 happy customers. Do not offer discounts for reviews, as Google does not allow that. See our guide on <a href="/blog/google-reviews-pakistan-whatsapp-scripts-for-owners">getting Google reviews in Pakistan</a>.</li>
+<li><strong>Day 6: Post an update.</strong> A new product, a special service, or a simple notice on your Google profile.</li>
+<li><strong>Day 7: Check results.</strong> Look at how many people called, messaged or asked for directions this week, and repeat the best actions.</li>
+</ol>
+
+<h2>Do you need a website?</h2>
+<p>Not on day one. A well-filled Google profile and WhatsApp Business can bring your first enquiries. A website becomes useful when you want to show more services, rank for more searches, or run ads. If you already have one but it brings no enquiries, read <a href="/blog/website-not-generating-leads-7-fixes">7 fixes when your website is not generating leads</a>.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Different phone numbers or addresses on Facebook, Google and WhatsApp.</li>
+<li>Using a personal photo as the business logo.</li>
+<li>Leaving customer messages unanswered for hours.</li>
+<li>Paying a stranger for "guaranteed top ranking".</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/digital-marketing-cost-pakistan">Digital marketing costs in Pakistan</a></li>
+<li><a href="/blog/google-reviews-pakistan-whatsapp-scripts-for-owners">How to get more Google reviews in Pakistan</a></li>
+</ul>
+
+<h2>Need help getting started?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, a neighbouring district to Pakpattan. We help businesses in Pakistan and the Gulf with local SEO, Google Business Profile, ads and websites. We do not guarantee rankings, but we can set up your profile and a simple plan with you. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+`,
+  },
+    {
     slug: "google-reviews-pakistan-whatsapp-scripts-for-owners",
     title: "How to Get More Google Reviews in Pakistan: Scripts",
     excerpt: "Most Pakistani customers are happy but never review. Here is a simple 60-second system, ready WhatsApp scripts in English and Roman Urdu, and what Google does not allow.",

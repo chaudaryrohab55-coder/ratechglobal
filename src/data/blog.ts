@@ -1,5 +1,104 @@
 export const BLOG_POSTS = [
     {
+    slug: "local-seo-doha-google-maps-guide",
+    title: "Local SEO in Doha: How to Rank on Google Maps (2026)",
+    excerpt: "A practical Doha guide to Google Maps: a 10-minute self-test, how Google ranks local results, bilingual Arabic and English setup, reviews, and a 7-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 8, 2026",
+    readTime: "8 min",
+    image: "/images/blog-local-seo-doha-google-maps-guide.png",
+    tags: ["Local SEO","Doha","Qatar","Google Maps","Google Business Profile","Reviews"],
+    content: `
+<p>When someone in Doha searches "dentist near me", "perfume shop West Bay" or "AC repair Al Sadd", Google usually shows a map with three businesses first. Those three get most of the calls and visits. This guide shows how a Doha business can get closer to that spot, starting with a quick test you can do in 10 minutes.</p>
+
+<h2>Start with a 10-minute self-test</h2>
+<p>Before changing anything, find out where you stand. On your phone, with location on:</p>
+<ol>
+<li>Search your business name. Does your Google profile appear on the right, with correct phone, address and hours?</li>
+<li>Search your main service plus "near me" (for example, "barber near me"). Do you appear in the map results?</li>
+<li>Search the same service plus your area (for example, "barber The Pearl"). Do you appear?</li>
+<li>Note which three businesses appear first. Open their profiles and compare photos, reviews and categories with yours.</li>
+</ol>
+<p>Write down what you find. This is your starting point, and you will repeat the test after 30 days.</p>
+
+<h2>How Google decides who appears first</h2>
+<p>Google says local results are based mainly on three things:</p>
+<ul>
+<li><strong>Relevance:</strong> how well your profile matches what the person searched for.</li>
+<li><strong>Distance:</strong> how close your business is to the person, or to the area they named.</li>
+<li><strong>Prominence:</strong> how well known your business is, including reviews, mentions online and your website.</li>
+</ul>
+<p>You cannot change distance, but you can improve relevance and prominence. Most of this guide is about those two.</p>
+
+<h2>Set up your profile for Doha</h2>
+
+<h3>1. Use your real business name</h3>
+<p>Your name should match what is on your signboard and licence. Adding extra keywords, such as "Best Cheap Perfume Shop Doha", can get your profile suspended. Google's guidelines ask for your real-world name.</p>
+
+<h3>2. Choose the right main category</h3>
+<p>Your main category is one of the strongest signals. Choose the most specific one that fits (for example, "Perfume store" rather than just "Store"), then add a few secondary categories that truly apply.</p>
+
+<h3>3. Write the address and area clearly</h3>
+<p>Add your full address the way people in Qatar expect to see it, including building, street and zone details where they apply. Mention your area in your description in a natural way, such as West Bay, Al Sadd, The Pearl, Lusail or Al Wakrah, but only the areas you actually serve or are located in.</p>
+
+<h3>4. Add Arabic and English</h3>
+<p>Many customers in Qatar search in Arabic, and many in English. Where possible, write your description, services and posts in both languages. Keep the Arabic natural and not a word-for-word translation. If you are not confident in Arabic, ask a native speaker to check it.</p>
+
+<h3>5. Keep hours and contact details correct</h3>
+<p>Update hours for Ramadan, Eid and holidays. Make sure your phone number is one that you actually answer, and add a WhatsApp link if you take enquiries there.</p>
+
+<h3>6. Add real photos</h3>
+<p>Upload photos of your storefront, entrance, inside, products or team. Photos of the entrance help people find you. Use real photos taken at your location rather than stock images.</p>
+
+<h2>Reviews: the part many Doha businesses skip</h2>
+<ul>
+<li>Send customers a direct review link after a good experience. Google suggests sharing a link or QR code.</li>
+<li>Accept reviews in both Arabic and English.</li>
+<li>Reply to every review, in the language it was written in, with a short and specific answer.</li>
+<li>Do not offer discounts or gifts in exchange for reviews. Google prohibits this.</li>
+</ul>
+
+<h2>Help Google trust you more (prominence)</h2>
+<ul>
+<li><strong>Website:</strong> a simple page for each service, with your area, phone number and map. An Arabic version helps if your customers use Arabic.</li>
+<li><strong>Same details everywhere:</strong> use the same name, address and phone on your website, Facebook, Instagram and local directories.</li>
+<li><strong>Local directories:</strong> list yourself on a few relevant, genuine Qatar business directories. Quality matters more than quantity.</li>
+<li><strong>Posts and updates:</strong> add an offer, new product or announcement to your Google profile regularly.</li>
+</ul>
+
+<h2>Mistakes that hurt Doha listings</h2>
+<ul>
+<li>Stuffing keywords into the business name.</li>
+<li>Using a virtual office or someone else's address as your location.</li>
+<li>Creating duplicate profiles for the same shop.</li>
+<li>Different phone numbers on different platforms.</li>
+<li>Ignoring negative reviews.</li>
+</ul>
+
+<h2>A 7-day plan</h2>
+<ol>
+<li><strong>Day 1:</strong> run the self-test and claim or fix your profile.</li>
+<li><strong>Day 2:</strong> check name, category, address, phone and hours.</li>
+<li><strong>Day 3:</strong> write your description and services in English and Arabic.</li>
+<li><strong>Day 4:</strong> upload at least 10 real photos.</li>
+<li><strong>Day 5:</strong> send review requests to 10 happy customers.</li>
+<li><strong>Day 6:</strong> publish your first post and add a WhatsApp link.</li>
+<li><strong>Day 7:</strong> match your details across your website and social profiles.</li>
+</ol>
+<p>Repeat the self-test after 30 days. Local rankings can take time and vary by search and location, so judge progress on calls, direction requests and messages, not on one search.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/digital-marketing-qatar-small-business-guide">Digital Marketing in Qatar: A Small Business Guide</a></li>
+<li><a href="/blog/digital-marketer-in-qatar-freelancer-or-agency">Digital marketer in Qatar: freelancer or agency?</a></li>
+</ul>
+
+<h2>Want help with your Doha listing?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on local SEO, Google Business Profile, ads and websites. We do not have an office in Qatar and we do not guarantee rankings, but we can audit your profile and share what we would fix first. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+`,
+  },
+    {
     slug: "digital-pakpattan-digital-dera-local-business-online",
     title: "Digital Pakpattan: Digital Dera and Local Business",
     excerpt: "What is Digital Dera in Pakpattan, and what does it mean for local shops, clinics and farm businesses? A simple 7-day plan to get your Pakpattan business online.",

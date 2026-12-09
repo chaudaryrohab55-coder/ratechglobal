@@ -1,5 +1,113 @@
 export const BLOG_POSTS = [
     {
+    slug: "arabic-ai-search-gulf-businesses-chatgpt-gemini",
+    title: "Arabic AI Search: How Gulf Businesses Get Found (2026)",
+    excerpt: "More people ask AI tools for recommendations in Arabic. Test how ChatGPT and Gemini describe your business, fix the gaps, and track progress with a simple 30-day plan.",
+    category: "AEO & GEO",
+    author: "Ratech Global Team",
+    date: "Dec 9, 2026",
+    readTime: "9 min",
+    image: "/images/blog-arabic-ai-search-gulf-businesses-chatgpt-gemini.png",
+    tags: ["AI Search","Arabic SEO","GEO","AEO","UAE","Saudi Arabia","Qatar"],
+    content: `
+<p>Most articles about AI search tell you it is "coming" and that you should prepare. This guide starts with something you can do today: <strong>ask the AI tools about your business, in Arabic, and see what they say</strong>. Then it shows how to fix what you find. It is written for business owners in the UAE, Saudi Arabia and Qatar.</p>
+
+<h2>Step 1: The 5-question Arabic test (15 minutes)</h2>
+<p>Open ChatGPT, Gemini and, if you use it, Copilot or Perplexity. Ask each of these in Arabic, then repeat in English. Use a fresh chat each time, and write down the answers.</p>
+<ol>
+<li><strong>Do they know you?</strong> "What is [your business name] in [city]?"</li>
+<li><strong>Are the facts right?</strong> Ask for your services, location and phone or website. Check each fact.</li>
+<li><strong>Do they recommend you?</strong> "Recommend a [your service] in [your city]." Are you listed? Who is?</li>
+<li><strong>Do they compare you?</strong> "[Your name] vs [a competitor]: which is better?"</li>
+<li><strong>Where do they get information?</strong> Ask "what sources did you use?" or check any links shown.</li>
+</ol>
+<p>AI answers can vary between tools, between days and between phrasing, so treat this as a snapshot, not a verdict. Repeat it in a month.</p>
+
+<h2>Score what you found</h2>
+<p>Give yourself a simple score for each tool and language:</p>
+<ul>
+<li><strong>0:</strong> the tool does not know you or gives wrong details.</li>
+<li><strong>1:</strong> it knows you, but details are incomplete or outdated.</li>
+<li><strong>2:</strong> it describes you correctly, but does not recommend you for your service.</li>
+<li><strong>3:</strong> it describes you correctly and includes you in recommendations.</li>
+</ul>
+<p>Most businesses will find that the English score is higher than the Arabic score, or that both are low. That gap is your to-do list.</p>
+
+<h2>Why the Arabic gap often exists</h2>
+<ul>
+<li>The website exists only in English, or the Arabic pages are a short copy of the English ones.</li>
+<li>Arabic text is a word-for-word translation that does not match how people actually ask.</li>
+<li>Business details differ across Google, Facebook, directories and the website.</li>
+<li>There are few reviews, mentions or articles in Arabic about the business.</li>
+</ul>
+<p>AI tools build their answers from information they can find and understand. If the Arabic information about you is missing, thin or inconsistent, there is less for them to use.</p>
+
+<h2>Step 2: Fix the foundation (consistent facts)</h2>
+<p>Create one short "fact sheet" with your exact business name in Arabic and English, address, phone, website, working hours, services and a one-sentence description. Then make sure the same facts appear on:</p>
+<ul>
+<li>Your website, including the contact and about pages</li>
+<li>Your Google Business Profile</li>
+<li>Facebook, Instagram, LinkedIn and any directory listings</li>
+</ul>
+<p>Conflicting details are one of the simplest problems to fix, and one of the most common.</p>
+
+<h2>Step 3: Write Arabic content for Arabic questions</h2>
+<p>Do not just translate. Write pages that answer the questions your Arabic-speaking customers ask, in the words they use. Ask your sales and support team what customers say on WhatsApp and on calls, and base your content on that.</p>
+<ul>
+<li>Put a short, direct answer first, then the details below.</li>
+<li>Use clear headings that match real questions, such as costs, how long something takes, and what is included.</li>
+<li>Have a native Arabic speaker review the text before publishing.</li>
+</ul>
+
+<h2>Step 4: Make answers easy to find and read</h2>
+<ul>
+<li><strong>FAQ sections:</strong> add 5 to 8 real questions with short, clear answers to your main service pages, in both languages.</li>
+<li><strong>Structured data:</strong> ask your developer to add schema markup for your organisation, local business details and FAQs where appropriate. It helps search systems understand the page, but it does not guarantee appearing in AI answers.</li>
+<li><strong>Clear page structure:</strong> one topic per page, simple headings, and no important text hidden inside images.</li>
+</ul>
+<p>Our guide on <a href="/blog/geo-vs-aeo-vs-seo-difference">GEO vs AEO vs SEO</a> explains how these pieces fit together.</p>
+
+<h2>Step 5: Build trust outside your website</h2>
+<p>AI tools and search engines look beyond your own site. Genuine third-party signals help:</p>
+<ul>
+<li><strong>Reviews</strong> on Google, in Arabic and English, with replies from you.</li>
+<li><strong>Directory listings</strong> on relevant, reputable Gulf business directories.</li>
+<li><strong>Mentions</strong> in local news, industry blogs, partner websites or interviews.</li>
+<li><strong>Consistent social profiles</strong> that link back to your website.</li>
+</ul>
+<p>Avoid buying fake reviews or mass directory links. They can harm your reputation and your Google profile.</p>
+
+<h2>Step 6: Track it monthly</h2>
+<p>Keep a simple table with the date, tool, language, question, your score (0 to 3) and notes. Add two more numbers from your normal tools:</p>
+<ul>
+<li>Visits to your site from AI tools, where your analytics shows them (for example, referrals from chat tools).</li>
+<li>Enquiries that mention an AI tool or "I asked ChatGPT".</li>
+</ul>
+<p>Ask new customers how they found you. That one question often shows more than any report.</p>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Week 1:</strong> run the 5-question test, score it, and create your fact sheet.</li>
+<li><strong>Week 2:</strong> fix inconsistent details across your website, Google profile and social pages.</li>
+<li><strong>Week 3:</strong> write or improve one key Arabic page and add an FAQ section in both languages.</li>
+<li><strong>Week 4:</strong> ask happy customers for reviews, then repeat the test and compare scores.</li>
+</ol>
+
+<h2>What nobody can promise</h2>
+<p>No agency can guarantee that ChatGPT or Gemini will name your business. These tools change often, and answers vary. What you can control is how clear, consistent and trustworthy your information is. That also helps regular Google search, so the work is not wasted.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/geo-vs-aeo-vs-seo-difference">GEO vs AEO vs SEO: what is the difference?</a></li>
+<li><a href="/blog/seo-in-saudi-arabia-arabic-english-guide">SEO in Saudi Arabia: Arabic and English guide</a></li>
+<li><a href="/services/ai-search-optimization">AI search optimization service</a></li>
+</ul>
+
+<h2>Want us to run the test for you?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, AEO and GEO. We do not guarantee AI mentions or rankings, but we can run the test, share what we find and suggest what to fix first. <a href="/consultation">Book a free consultation</a>.</p>
+`,
+  },
+    {
     slug: "local-seo-doha-google-maps-guide",
     title: "Local SEO in Doha: How to Rank on Google Maps (2026)",
     excerpt: "A practical Doha guide to Google Maps: a 10-minute self-test, how Google ranks local results, bilingual Arabic and English setup, reviews, and a 7-day plan.",

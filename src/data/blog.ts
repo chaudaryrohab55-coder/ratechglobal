@@ -1,5 +1,103 @@
 export const BLOG_POSTS = [
     {
+    slug: "dental-clinic-marketing-dubai-where-to-start",
+    title: "Dental & Clinic Marketing in Dubai: Where to Start",
+    excerpt: "A practical guide for Dubai clinic and dental practice owners: the patient journey, Google Maps, WhatsApp booking, reviews without breaking privacy, and what to track.",
+    category: "Digital Marketing",
+    author: "Ratech Global Team",
+    date: "Dec 10, 2026",
+    readTime: "9 min",
+    image: "/images/blog-dental-clinic-marketing-dubai-where-to-start.png",
+    tags: ["Dubai","Dental Marketing","Clinic Marketing","Healthcare","Local SEO","UAE"],
+    content: `
+<p>Most pages about clinic marketing in Dubai are agency lists or sales pages. They tell you to hire a specialist, but not what a clinic owner should understand before spending money. This guide covers the basics in plain language: how patients find a clinic, what to fix first, how to ask for reviews safely, and what to measure.</p>
+<p><strong>Important:</strong> healthcare advertising in the UAE is regulated, and rules differ by emirate. In Dubai, the Dubai Health Authority (DHA) is the regulator to check; in Abu Dhabi it is the Department of Health. This article is not legal or regulatory advice. Confirm the current rules and any approvals needed with the authority before you run ads or publish claims.</p>
+
+<h2>How a patient chooses a clinic</h2>
+<p>Think about the steps from the patient's side:</p>
+<ol>
+<li><strong>Need:</strong> a toothache, a check-up, a cosmetic wish, or a family doctor search.</li>
+<li><strong>Search:</strong> "dentist near me", "dental clinic Jumeirah", or the same in Arabic. Many also ask friends or WhatsApp groups.</li>
+<li><strong>Compare:</strong> they look at the Google map results, ratings, photos, doctors and opening hours.</li>
+<li><strong>Contact:</strong> a call, a WhatsApp message or a booking form.</li>
+<li><strong>Visit and review:</strong> the experience decides whether they return and what they say online.</li>
+</ol>
+<p>Every step is a chance to lose or win the patient. Marketing is about making each one easy.</p>
+
+<h2>Fix first: your Google Business Profile</h2>
+<p>For most clinics, this is the highest-impact free step.</p>
+<ul>
+<li>Use your real clinic name, correct address and a phone number you actually answer.</li>
+<li>Choose the most specific main category (for example "Dental clinic"), then add true secondary categories.</li>
+<li>List services clearly: check-ups, cleaning, fillings, braces, and so on, in English and Arabic.</li>
+<li>Add real photos of the entrance, reception, treatment rooms and team (with permission). Do not use patient photos without written consent.</li>
+<li>Add a WhatsApp link and keep working hours updated, including Ramadan and holiday hours.</li>
+</ul>
+<p>Our <a href="/blog/local-seo-doha-google-maps-guide">Google Maps guide for Doha</a> explains the same local-ranking basics step by step, and they apply in Dubai too.</p>
+
+<h2>Reviews: ask safely, reply carefully</h2>
+<ul>
+<li>Share your Google review link or QR code at the reception or after the appointment.</li>
+<li>Do not offer discounts or free treatment in exchange for reviews. Google prohibits incentivised reviews.</li>
+<li><strong>Protect patient privacy in replies.</strong> Never confirm that a reviewer was a patient or mention treatment details. A safe reply is: "Thank you for your feedback. We would be glad to discuss this with you, please contact us on [number]."</li>
+<li>Answer negative reviews calmly and offline where possible.</li>
+</ul>
+
+<h2>Your website: what patients and Google need</h2>
+<ul>
+<li>One clear page per main service (for example, teeth whitening, braces, root canal), with simple explanations and an FAQ.</li>
+<li>Doctor profiles with real qualifications and licence details as required by the regulator.</li>
+<li>Arabic and English versions of the main pages, written naturally and checked by a native speaker.</li>
+<li>A fast, mobile-friendly site with a visible call and WhatsApp button.</li>
+<li>Avoid exaggerated claims such as "the best" or guaranteed results. They can be misleading and may break advertising rules.</li>
+</ul>
+
+<h2>WhatsApp: your booking desk</h2>
+<p>Many patients prefer to message first. Set up WhatsApp Business with a greeting, working hours and quick replies for common questions such as location, services and appointment slots. Reply quickly, and use patient messages only for the purpose they were shared for. Keep sensitive health details out of group chats, and follow the privacy rules that apply to your clinic.</p>
+
+<h2>Paid ads: only after the basics</h2>
+<p>Google Ads and Meta ads can bring patients faster, but they work better when your profile, website and WhatsApp are ready.</p>
+<ul>
+<li><strong>Check the rules first:</strong> health ads in Dubai may need regulator approval before they run. Ask your agency exactly how they handle this.</li>
+<li><strong>Start narrow:</strong> one service, one area, one clear offer, a modest budget.</li>
+<li><strong>Send people to a matching page,</strong> not just your homepage.</li>
+<li>Platforms also have their own health advertising policies, so read them before launching.</li>
+</ul>
+
+<h2>What to track (and what to ignore)</h2>
+<p>Likes and clicks do not fill chairs. Track these instead:</p>
+<ul>
+<li>Calls, WhatsApp chats and form enquiries, by source.</li>
+<li><strong>Booked consultations</strong> (not just enquiries).</li>
+<li>Show-up rate and no-shows.</li>
+<li>Cost per booked consultation, once you run ads.</li>
+</ul>
+<p>Ask the front desk to record "How did you hear about us?" for every new patient. It is simple and very revealing.</p>
+
+<h2>Questions to ask any agency</h2>
+<ul>
+<li>How do you handle healthcare advertising approvals, and who is responsible for them?</li>
+<li>Can you show similar clinic work and explain what you did yourselves?</li>
+<li>Who will manage our account every day?</li>
+<li>How do you report: enquiries, booked consultations, or only clicks?</li>
+<li>Do we own our ad accounts, Google profile and website?</li>
+<li>How do you handle patient data and enquiry details?</li>
+<li>Is ad spend separate from your fee, and can we see it?</li>
+</ul>
+
+<h2>A 30-day starter plan</h2>
+<ol>
+<li><strong>Week 1:</strong> fix your Google profile, hours, categories and photos. Set up WhatsApp Business.</li>
+<li><strong>Week 2:</strong> improve one key service page in English and Arabic, with an FAQ. Add tracking for calls and WhatsApp clicks.</li>
+<li><strong>Week 3:</strong> start collecting reviews with a link or QR code. Reply to every review in a privacy-safe way.</li>
+<li><strong>Week 4:</strong> review your numbers. If the basics work, plan a small, compliant ad test.</li>
+</ol>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, Google Business Profile, ads and websites. We do not have an office in Dubai, we do not guarantee results, and approvals for healthcare advertising remain the clinic's responsibility with the regulator. We can audit your profile and website and show you what we would fix first. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+`,
+  },
+    {
     slug: "arabic-ai-search-gulf-businesses-chatgpt-gemini",
     title: "Arabic AI Search: How Gulf Businesses Get Found (2026)",
     excerpt: "More people ask AI tools for recommendations in Arabic. Test how ChatGPT and Gemini describe your business, fix the gaps, and track progress with a simple 30-day plan.",

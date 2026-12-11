@@ -1,5 +1,126 @@
 export const BLOG_POSTS = [
     {
+    slug: "school-seo-saudi-arabia-parent-first-guide",
+    title: "School SEO in Saudi Arabia: A Parent-First Guide (2026)",
+    excerpt: "How private and international schools in Saudi Arabia can be found by parents: a 10-question parent test, admissions page checklist, Arabic and English content, Google profile, child privacy and tracking.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 11, 2026",
+    readTime: "9 min",
+    image: "/images/blog-school-seo-saudi-arabia-parent-first-guide.png",
+    tags: ["School SEO","Saudi Arabia","Riyadh","Admissions","Education Marketing","Arabic SEO"],
+    content: `
+<p>Most guides on school marketing in Saudi Arabia are written by agencies and focus on what the agency offers. This one starts with the person who decides: <strong>the parent</strong>. If a parent cannot quickly find answers about your school, in their language, on their phone, you lose the enquiry before your admissions team ever hears about it. This guide is for school owners, principals and admissions heads.</p>
+
+<h2>Start with the parent's 10-question test</h2>
+<p>Sit with your phone, as a parent new to your city, and search for each of these in Arabic and English. Note whether your school appears, and whether the answer is easy to find:</p>
+<ol>
+<li>[Your school name] fees</li>
+<li>[Your school name] curriculum (British, American, IB, Saudi national, or others)</li>
+<li>[Your school name] admissions requirements</li>
+<li>[Your school name] age groups and grades</li>
+<li>[Your school name] location and school bus</li>
+<li>[Your school name] reviews</li>
+<li>International school near [your area or district]</li>
+<li>[Curriculum] school in [your city]</li>
+<li>How to apply to [your school name]</li>
+<li>Book a school visit [your city]</li>
+</ol>
+<p>Where you do not appear, or the answer is hidden in a PDF or a social post, you have found your first tasks.</p>
+
+<h2>What parents actually look for</h2>
+<ul>
+<li><strong>Clear fees</strong> by grade and what is included.</li>
+<li><strong>Curriculum and accreditation</strong>, stated accurately.</li>
+<li><strong>Location, transport and safety.</strong></li>
+<li><strong>Language of instruction</strong> and Arabic or Islamic studies provision.</li>
+<li><strong>Real feedback</strong> from other parents.</li>
+<li><strong>An easy way to ask a question or book a visit,</strong> often on WhatsApp.</li>
+</ul>
+<p>If these are easy to find, you are already ahead of many school websites.</p>
+
+<h2>Priority 1: Build a proper admissions page</h2>
+<p>This single page often matters more than any blog post. Make one clear page, in Arabic and English, that includes:</p>
+<ul>
+<li>Fees by year group, with the academic year stated and a date for when it was last updated.</li>
+<li>Admission steps in order: enquiry, visit, assessment, documents, decision, payment.</li>
+<li>Required documents and age cut-off rules for each grade.</li>
+<li>Admission dates, and the contact for questions, with a WhatsApp link.</li>
+<li>An FAQ with the real questions parents ask.</li>
+<li>A visit or tour request form.</li>
+</ul>
+<p>Write the text on the page itself, not only in a PDF or an image, so that search engines and AI assistants can read it.</p>
+
+<h2>Priority 2: Google Business Profile</h2>
+<ul>
+<li>Use the exact school name and a precise map location. Parents often search by neighbourhood.</li>
+<li>Choose the most accurate category for your school type.</li>
+<li>Add the admissions phone number, WhatsApp link and office hours.</li>
+<li>Add real photos of buildings, classrooms, sports areas and transport. <strong>Do not show identifiable children without written parental consent.</strong></li>
+<li>Update hours for Ramadan, Eid and school holidays.</li>
+</ul>
+<p>The local-ranking basics are the same as in our <a href="/blog/local-seo-doha-google-maps-guide">Google Maps guide for Doha</a>.</p>
+
+<h2>Priority 3: Arabic and English, written properly</h2>
+<p>Many Saudi families use Arabic, English, or both when researching. Do not rely on a machine translation of your English pages. Have a native speaker write or review the Arabic, so it sounds natural and matches how parents ask questions. See also our <a href="/blog/seo-in-saudi-arabia-arabic-english-guide">SEO in Saudi Arabia: Arabic and English guide</a>.</p>
+
+<h2>Priority 4: Pages that match parent searches</h2>
+<ul>
+<li>One page per curriculum or programme you offer.</li>
+<li>One page per campus or area, if you have more than one location.</li>
+<li>A page on transport and school hours.</li>
+<li>A page on pastoral care, safety and language support.</li>
+<li>Short blog posts that answer real questions, such as how to choose a curriculum or what to prepare for an assessment.</li>
+</ul>
+
+<h2>Reviews and reputation</h2>
+<ul>
+<li>Ask parents for Google reviews using a link or QR code, for example at events or after a successful visit. Do not offer discounts or incentives for reviews.</li>
+<li>Reply to every review. <strong>Never mention a child's name, grade or personal details in a public reply.</strong> Offer to continue the conversation privately.</li>
+<li>Do not publish invented results, rankings or accreditations. Only state what you can prove.</li>
+</ul>
+
+<h2>Child and parent data</h2>
+<p>Schools handle sensitive data about children and families. Saudi Arabia has a Personal Data Protection Law (PDPL), and platforms have their own rules too. Take proper advice on consent for photos, enquiry forms, WhatsApp messages and tracking. Collect only what you need, and do not put student information in public posts. This guide is not legal advice.</p>
+
+<h2>AI search: check what parents might see</h2>
+<p>Parents increasingly ask AI assistants for school shortlists. Ask the same 10 questions to ChatGPT or Gemini, in Arabic and English, and check what they say about you. Correct any wrong or outdated facts on your own website first. Our guide on <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a> shows how to run this check and score the results.</p>
+
+<h2>Timing: plan around your admissions calendar</h2>
+<p>Every school has its own admissions calendar. Work backwards from your application deadlines and open days, and publish updated fees and dates before parents start looking. Content and website fixes take time to be picked up by search engines, so start early rather than during peak enquiry weeks. Also plan around Ramadan, Eid and school holidays.</p>
+
+<h2>What to track</h2>
+<ul>
+<li>Search Console: which queries bring visitors to your admissions pages.</li>
+<li>Calls, WhatsApp chats and form enquiries, by source.</li>
+<li>Visit requests and visits completed.</li>
+<li>Applications and enrolments, and where each parent first heard about you.</li>
+</ul>
+<p>Visitors alone do not fill classrooms. Judge your marketing by enquiries, visits and applications. Ask every new family on the application form how they found you.</p>
+
+<h2>Questions to ask any SEO provider</h2>
+<ul>
+<li>Will we have admin access to our Search Console, Google profile and analytics?</li>
+<li>Who writes our Arabic content, and who reviews it?</li>
+<li>How will you report: traffic only, or enquiries and applications?</li>
+<li>How do you handle children's photos and family data?</li>
+<li>Do you promise rankings? (Be careful if they do.)</li>
+<li>What are the contract length and exit terms?</li>
+<li>Can you show similar work and explain what you personally did?</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Week 1:</strong> run the 10-question test in Arabic and English and list what is missing.</li>
+<li><strong>Week 2:</strong> build or fix your admissions page, with fees, steps, dates and FAQ.</li>
+<li><strong>Week 3:</strong> clean up your Google Business Profile and request genuine parent reviews.</li>
+<li><strong>Week 4:</strong> check how AI assistants describe you, correct your facts, and set up tracking for visit requests.</li>
+</ol>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, AEO and GEO, Google Business Profile and websites. We do not have an office in Saudi Arabia and we do not guarantee rankings or enrolment numbers. We can run the 10-question test for your school and show you what we would fix first. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+`,
+  },    {
     slug: "dental-clinic-marketing-dubai-where-to-start",
     title: "Dental & Clinic Marketing in Dubai: Where to Start",
     excerpt: "A practical guide for Dubai clinic and dental practice owners: the patient journey, Google Maps, WhatsApp booking, reviews without breaking privacy, and what to track.",

@@ -1,5 +1,100 @@
 export const BLOG_POSTS = [
     {
+    slug: "digital-marketing-cost-qatar-what-to-expect",
+    title: "Digital Marketing Cost in Qatar: What to Expect (2026)",
+    excerpt: "Published digital marketing prices in Qatar vary widely and are rarely sourced. See what pages actually say, what drives cost, how to compare quotes, and where to start with a small budget.",
+    category: "Digital Marketing",
+    author: "Ratech Global Team",
+    date: "Dec 12, 2026",
+    readTime: "9 min",
+    image: "/images/blog-digital-marketing-cost-qatar-what-to-expect.png",
+    tags: ["Qatar","Digital Marketing Cost","SEO Cost","Doha","Budget","Pricing"],
+    content: `
+<p>If you search for the cost of digital marketing in Qatar, you will find agency directories and pages that mostly say "quote-based". The few pages that do show numbers disagree with each other by a large margin, and most do not say where the numbers come from. This guide shows you what those pages say, why prices differ so much, and how to compare quotes without being misled.</p>
+
+<h2>What published pages say (and why you should be careful)</h2>
+<p>We read several pages published in 2026 that mention Doha or Qatar prices. Treat the figures below as <strong>reference points, not a price list</strong>. They come from agencies and directories, not from an independent survey.</p>
+<table>
+<thead><tr><th>Source type</th><th>What it says</th><th>Caution</th></tr></thead>
+<tbody>
+<tr><td>Agency listicle (Web Tonic, on Doha SEO agencies)</td><td>One agency, Kamrio, is listed at about QAR 1,000 to 3,000 per month for SEO, and another at about USD 24.50 to 89.50 per month. Most others show no price.</td><td>The page itself says only two of ten outside firms publish a rate. These are the lowest figures and may cover very limited work.</td></tr>
+<tr><td>Agency blog (Codingclave, on Doha marketing)</td><td>Says local Doha agency retainers run about QAR 6,000 to 30,000 per month, and quotes its own flat fee at about QAR 5,500 to 14,000.</td><td>These are the vendor's own estimates, not verified market data.</td></tr>
+<tr><td>Agency blog (Kolonell, on SEO for B2B consultancies in Doha)</td><td>Gives a 2026 "ballpark" of about USD 2,500 to 8,000 per month for a retainer (roughly QAR 9,100 to 29,100), plus one-off audits.</td><td>Written for strategy and professional-services firms, so it is not a general small-business price. It describes its ranges as drawn from typical agency quotes without naming them.</td></tr>
+<tr><td>Directory (Clutch, Qatar SEO firms)</td><td>Most visible listings show a minimum project size of about USD 1,000 or more, and hourly rates in bands, often starting around USD 25 to 49.</td><td>No average is stated. Many firms show "undisclosed".</td></tr>
+</tbody>
+</table>
+<p>The Qatari riyal is pegged to the US dollar at about 3.64, so converting between them is simple. The real question is not "which number is right" but "what is included for that number".</p>
+
+<h2>Why prices differ so much</h2>
+<ul>
+<li><strong>Scope:</strong> a Google Business Profile setup is a very different job from a full SEO, content and ads programme.</li>
+<li><strong>Language:</strong> Arabic and English content costs more than English alone, if done properly by a native writer.</li>
+<li><strong>Who does the work:</strong> a freelancer, a small agency, a larger agency and an in-house hire all have different cost structures. See our guide on <a href="/blog/digital-marketer-in-qatar-freelancer-or-agency">hiring a digital marketer in Qatar</a>.</li>
+<li><strong>Location:</strong> an agency with a Doha office pays Doha costs. A remote team abroad usually has lower overheads.</li>
+<li><strong>Ad spend:</strong> often not included. This is the biggest hidden difference between two quotes.</li>
+<li><strong>Reporting and meetings:</strong> weekly calls, custom dashboards and strategy sessions take time and are priced in.</li>
+</ul>
+
+<h2>What each service usually depends on</h2>
+<ul>
+<li><strong>Google Business Profile and local SEO:</strong> number of locations, languages, review management, and how much content is created. Basics are the lowest-cost starting point. See our <a href="/blog/local-seo-doha-google-maps-guide">Doha Google Maps guide</a>.</li>
+<li><strong>SEO (website and content):</strong> website condition, competition in your sector, number of pages, Arabic content, and link-related work. SEO usually takes months to show results, so expect an ongoing monthly commitment rather than a one-time fee.</li>
+<li><strong>Google Ads:</strong> management fee plus your ad budget paid to Google. Costs per click vary by industry and keyword.</li>
+<li><strong>Meta ads (Facebook and Instagram):</strong> management fee, creative work (images, videos) and ad budget.</li>
+<li><strong>Website:</strong> number of pages, languages, features such as booking or online payments, and who writes the content.</li>
+<li><strong>Social media management:</strong> number of posts and platforms, whether photo or video shoots are included, and Arabic and English captions.</li>
+</ul>
+
+<h2>Ad spend vs agency fee: keep them separate</h2>
+<p>Your marketing cost has two parts: <strong>what you pay the marketer</strong> and <strong>what you pay the ad platform</strong>. Ask for them to be listed separately. Pay the platform directly from your own account or card so you can see where each riyal goes. Be careful if the fee is a percentage of your ad spend, because the marketer then earns more when you spend more.</p>
+
+<h2>How to compare quotes fairly</h2>
+<p>Put each quote in a simple table with these rows:</p>
+<ul>
+<li>What is included, line by line (pages, posts, campaigns, reports)</li>
+<li>What is excluded (ad spend, content writing, design, tools)</li>
+<li>Languages covered (Arabic, English, or both)</li>
+<li>Contract length and how to exit</li>
+<li>Who will actually do the work</li>
+<li>How results are reported: enquiries and sales, or only traffic and rankings</li>
+<li>Whether any taxes or extra fees apply</li>
+</ul>
+<p>A cheaper quote with fewer items can cost more per result than a higher quote that includes what you need.</p>
+
+<h2>Red flags</h2>
+<ul>
+<li>Guaranteed rankings, such as "Top 3 in 60 days".</li>
+<li>"50 backlinks a month" style packages with no explanation.</li>
+<li>No access to your own Search Console, Google profile or ad account.</li>
+<li>Long lock-in contracts with no exit.</li>
+<li>Reports with only impressions and traffic, and no enquiries.</li>
+<li>Arabic content that looks machine-translated.</li>
+</ul>
+
+<h2>Starting with a small budget</h2>
+<ol>
+<li><strong>Fix the free basics first:</strong> claim and complete your Google Business Profile in Arabic and English, set up WhatsApp Business, and collect genuine reviews.</li>
+<li><strong>Improve your main page:</strong> make sure your website clearly shows what you offer, your location, and how to contact you.</li>
+<li><strong>Run one small test:</strong> one service, one area, one goal, for 30 days, with a modest ad budget.</li>
+<li><strong>Measure enquiries:</strong> count calls, WhatsApp chats and sales, and ask new customers how they found you.</li>
+<li><strong>Scale what works:</strong> add budget or services only after you see real enquiries.</li>
+</ol>
+<p>For more on getting started, read our <a href="/blog/digital-marketing-qatar-small-business-guide">small business guide to digital marketing in Qatar</a>.</p>
+
+<h2>What we can and cannot say about prices</h2>
+<p>We do not publish a Qatar price list because we have not found reliable, independent, dated data for one, and fees depend on scope. Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar. We have no office in Qatar and we do not guarantee rankings. We can review your situation and give a written quote with what is included and what is not. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://www.webtonic.io/blog/best-seo-agencies-doha" rel="noopener" target="_blank">Web Tonic: Which Doha SEO agencies optimise in Arabic as well as English in 2026</a></li>
+<li><a href="https://codingclave.com/blog/digital-marketing-agency-doha-2026" rel="noopener" target="_blank">Codingclave: Digital marketing for Doha businesses in 2026</a></li>
+<li><a href="https://kolonell.com/en/blog/choosing-seo-agency-strategy-consultancy-doha-pricing-red-flags-2026" rel="noopener" target="_blank">Kolonell: Choosing an SEO agency for a strategy consultancy in Doha</a></li>
+<li><a href="https://clutch.co/qa/seo-firms" rel="noopener" target="_blank">Clutch: Top SEO companies in Qatar</a></li>
+</ul>
+<p>Prices on these pages were read in December 2026 and may change.</p>
+`,
+  },
+    {
     slug: "school-seo-saudi-arabia-parent-first-guide",
     title: "School SEO in Saudi Arabia: A Parent-First Guide (2026)",
     excerpt: "How private and international schools in Saudi Arabia can be found by parents: a 10-question parent test, admissions page checklist, Arabic and English content, Google profile, child privacy and tracking.",

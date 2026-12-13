@@ -1,5 +1,106 @@
 export const BLOG_POSTS = [
     {
+    slug: "online-store-marketing-qatar-first-90-days",
+    title: "Online Store Marketing in Qatar: First 90 Days (2026)",
+    excerpt: "A practical 90-day plan for a small online store in Qatar: a 7-point readiness check, product page SEO in Arabic and English, WhatsApp and Instagram, ads, reviews and what to track.",
+    category: "E-commerce",
+    author: "Ratech Global Team",
+    date: "Dec 13, 2026",
+    readTime: "9 min",
+    image: "/images/blog-online-store-marketing-qatar-first-90-days.png",
+    tags: ["Qatar","E-commerce","Online Store","Shopify","Doha","Marketing Plan"],
+    content: `
+<p>Most pages about e-commerce in Qatar are market overviews or sales pages for an app, a setup service or an agency. They quote large market numbers, but rarely tell a small store owner what to do in the first three months. This guide does that. It is a practical plan for an owner with a small budget and a handful of products.</p>
+
+<h2>Before you spend on ads: the 7-point readiness check</h2>
+<p>Ads and SEO send visitors. If the store is not ready, those visitors leave. Check these seven points first:</p>
+<ol>
+<li><strong>Prices in QAR,</strong> with delivery cost shown before checkout.</li>
+<li><strong>Payment options</strong> your customers actually use. Cards and mobile wallets are common, and some customers still prefer cash on delivery. Use a payment provider that supports QAR, and check its fees.</li>
+<li><strong>Delivery you can keep:</strong> clear delivery times for Doha and outside Doha, and a courier you trust. Do not promise same-day delivery unless you can do it every time.</li>
+<li><strong>A clear return and refund policy</strong> on the product page and at checkout.</li>
+<li><strong>Arabic and English:</strong> at least your product pages, navigation and checkout, written naturally and checked by a native speaker.</li>
+<li><strong>Mobile speed:</strong> open your store on a normal phone connection. If it takes more than a few seconds, fix images and apps first.</li>
+<li><strong>Trust signals:</strong> a real business name and contact details, WhatsApp number, About page, and reviews or photos from real customers.</li>
+</ol>
+<p>Many pages we reviewed mention that Qatar has introduced or updated e-commerce licensing requirements. We could not verify the details independently, so <strong>confirm with the Ministry of Commerce and Industry (MOCI) or a licensed adviser what licence and registration your store needs</strong> before you launch. Qatar also has an official e-commerce guidelines page for merchants at ecommerce.gov.qa, which covers topics such as terms and conditions, privacy policy, delivery, payment security and cancellation policies.</p>
+
+<h2>Weeks 1 to 2: set up the foundation</h2>
+<ul>
+<li><strong>Pick a small hero range:</strong> 5 to 15 products you can deliver well, not hundreds.</li>
+<li><strong>Write each product page properly:</strong> a clear title, real photos, size or specifications, price, delivery information, and 3 to 5 common questions.</li>
+<li><strong>Write Arabic descriptions naturally.</strong> Direct translation often reads badly.</li>
+<li><strong>Set up WhatsApp Business</strong> with a catalogue, greeting message and quick replies. Many Qatar customers will message before buying.</li>
+<li><strong>Create a Google Business Profile</strong> if you have a showroom, pickup point or office. Our <a href="/blog/local-seo-doha-google-maps-guide">Doha Google Maps guide</a> explains the steps.</li>
+<li><strong>Install analytics</strong> and track orders, WhatsApp clicks and add-to-cart events from day one.</li>
+</ul>
+
+<h2>Weeks 3 to 6: get found (SEO basics for a store)</h2>
+<ul>
+<li><strong>Category and product page titles:</strong> use the words customers actually search, in Arabic and English, such as the product type plus a use or location.</li>
+<li><strong>One page per product or category,</strong> with unique text. Do not copy the supplier's description.</li>
+<li><strong>Language versions:</strong> if you have both Arabic and English pages, set them up properly so search engines show the right one. Ask your developer about language tags (hreflang).</li>
+<li><strong>Structured data:</strong> ask your developer to add Product and Offer markup (price, currency, availability). It helps search systems read your pages but does not guarantee better rankings.</li>
+<li><strong>Helpful content:</strong> short guides such as "how to choose" or "size guide" in both languages.</li>
+</ul>
+<p>Remember that SEO takes months. Treat it as a long-term asset while you use other channels for early orders.</p>
+
+<h2>Weeks 3 to 8: get your first orders</h2>
+<ul>
+<li><strong>WhatsApp and personal networks:</strong> share your catalogue with friends, existing customers and community groups. Ask for honest feedback.</li>
+<li><strong>Instagram and Snapchat:</strong> show real products, short videos and customer photos. Post consistently rather than perfectly. Check which platform your customers actually use.</li>
+<li><strong>Meta ads (catalogue or traffic):</strong> start with one product group, one audience, one clear offer, and a modest daily budget. Send traffic to the matching product page.</li>
+<li><strong>Google Ads:</strong> search ads for products people already search for. Check whether Google Shopping and Merchant Center are available for your country and product category before planning for them.</li>
+<li><strong>Customer reviews:</strong> after delivery, send a short message asking for a review with a direct link. Do not offer discounts for reviews, since platforms prohibit incentivised reviews.</li>
+</ul>
+<p>For the cost side, read our guide on <a href="/blog/digital-marketing-cost-qatar-what-to-expect">digital marketing cost in Qatar</a>, including how to keep ad spend separate from agency fees.</p>
+
+<h2>Weeks 9 to 12: learn and improve</h2>
+<ul>
+<li>Which products got views but no orders? Improve photos, price or descriptions.</li>
+<li>Which channel brought orders, and at what cost per order?</li>
+<li>Where do customers drop off: product page, cart or payment?</li>
+<li>Which questions come up repeatedly on WhatsApp? Add them to product pages.</li>
+<li>Which customers ordered again? Repeat customers are cheaper than new ones.</li>
+</ul>
+
+<h2>What to track</h2>
+<ul>
+<li><strong>Orders</strong> and total sales, by source.</li>
+<li><strong>Cost per order</strong> (ad spend plus fees, divided by orders).</li>
+<li><strong>Conversion rate:</strong> the share of visitors who order.</li>
+<li><strong>Return and refund rate,</strong> and delivery complaints.</li>
+<li><strong>Repeat customer rate.</strong></li>
+</ul>
+<p>Visits and likes are not income. Always connect numbers to orders.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Running ads before the store, payment and delivery are ready.</li>
+<li>Selling too many products with weak pages instead of a few with strong pages.</li>
+<li>Machine-translated Arabic.</li>
+<li>Promising delivery times you cannot keep.</li>
+<li>Ignoring WhatsApp messages for hours.</li>
+<li>Copying competitors' prices without checking your own costs.</li>
+<li>Believing sources that quote exact Qatar conversion rates or order values without naming where they come from.</li>
+</ul>
+
+<h2>A note on numbers</h2>
+<p>You will see many percentages and market sizes about Qatar e-commerce online. Several of the pages we read gave figures without a named source, or came from companies selling a related service. We have not used them here. Use your own store data, because it is the only data that matters for your decisions.</p>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, ads, Shopify and websites. We have no office in Qatar, we do not handle licensing, and we do not guarantee sales or rankings. We can review your store and show you what we would fix first. See also our guide on <a href="/blog/digital-marketer-in-qatar-freelancer-or-agency">choosing between a freelancer and an agency in Qatar</a>, then <a href="/consultation">book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://easysellapp.com/blogs/wiki/qatar-ecommerce-shopify-market-entry-guide-2026" rel="noopener" target="_blank">EasySell: Qatar e-commerce Shopify market entry guide</a></li>
+<li><a href="https://voxire.pages.dev/blog/qatar-ecommerce-seo-playbook-2026/" rel="noopener" target="_blank">Voxire: Qatar e-commerce SEO playbook</a></li>
+<li><a href="https://arnifi.com/blog/10-must-know-e-commerce-tips-for-success-in-qatar-2025" rel="noopener" target="_blank">Arnifi: E-commerce tips for success in Qatar</a></li>
+<li><a href="https://ecommerce.gov.qa/emerchants/ecommerce-guidelines/" rel="noopener" target="_blank">Qatar e-commerce directory: guidelines for merchants</a></li>
+</ul>
+`,
+  },
+    {
     slug: "digital-marketing-cost-qatar-what-to-expect",
     title: "Digital Marketing Cost in Qatar: What to Expect (2026)",
     excerpt: "Published digital marketing prices in Qatar vary widely and are rarely sourced. See what pages actually say, what drives cost, how to compare quotes, and where to start with a small budget.",

@@ -1,5 +1,124 @@
 export const BLOG_POSTS = [
     {
+    slug: "law-firm-marketing-dubai-compliance-first-guide",
+    title: "Law Firm Marketing in Dubai: Compliance-First Guide",
+    excerpt: "How Dubai law firms can be found online without risking their licence: claims to avoid, Google profile, Arabic and English practice pages, client confidentiality in reviews, WhatsApp and tracking.",
+    category: "Digital Marketing",
+    author: "Ratech Global Team",
+    date: "Dec 14, 2026",
+    readTime: "9 min",
+    image: "/images/blog-law-firm-marketing-dubai-compliance-first-guide.png",
+    tags: ["Law Firms","Dubai","UAE","Legal Marketing","Local SEO","Compliance"],
+    content: `
+<p>Most pages on law firm marketing in Dubai are agency sales pages. They explain SEO, Google Ads and social media, but rarely mention that lawyers advertise under professional rules that most businesses do not face. This guide starts with that point, then covers how clients find a law firm and what to fix first.</p>
+<p><strong>Important:</strong> this article is general information, not legal advice. Advertising rules for legal professionals depend on the emirate, the type of licence and the regulator or Bar rules that apply to your firm. Confirm the current rules with your regulator or a compliance adviser before you publish anything.</p>
+
+<h2>Step 1: Know the limits before you market</h2>
+<p>Commentary from UAE law firms on professional-service advertising generally points to the same themes. Check each against your own rules:</p>
+<ul>
+<li><strong>Be factual and verifiable:</strong> firm name, contact details, licensed activities, credentials, practice areas and objective service descriptions are usually safe ground.</li>
+<li><strong>Do not guarantee outcomes</strong> or promise success. Avoid implying special influence over courts or authorities.</li>
+<li><strong>Be careful with "best" and "number one".</strong> Comparative claims are often restricted unless they can be objectively proven.</li>
+<li><strong>Use only titles you are licensed to use,</strong> and match your marketing to what your licence allows.</li>
+<li><strong>Treat testimonials and case results with care.</strong> They may be regulated, and using a client's name, logo or case details normally needs express consent.</li>
+<li><strong>Digital counts the same as print.</strong> Websites, social posts and ads follow the same standards, and disclaimers may be needed.</li>
+<li><strong>You stay responsible,</strong> even if an agency or freelancer runs your marketing. Review everything before it goes live.</li>
+</ul>
+<p>Some regulators require prior approval of advertising, while others require notification or record keeping. Ask yours which applies.</p>
+
+<h2>Step 2: Understand how a client chooses a lawyer</h2>
+<ol>
+<li><strong>A problem:</strong> a contract dispute, a company setup, a family matter, a labour case, a property issue.</li>
+<li><strong>Search or referral:</strong> "commercial lawyer Dubai", the same in Arabic, or a friend's recommendation that they then check on Google.</li>
+<li><strong>Checking:</strong> website, Google reviews, practice areas, languages spoken, and the lawyers' profiles.</li>
+<li><strong>Contact:</strong> a call, a WhatsApp message or an enquiry form.</li>
+<li><strong>Consultation and decision:</strong> clarity, responsiveness and trust decide.</li>
+</ol>
+<p>Many clients are in a stressful situation. A clear, calm, easy-to-read website is part of your service.</p>
+
+<h2>Step 3: Fix your Google Business Profile</h2>
+<ul>
+<li>Use the exact licensed firm name. Do not add keywords.</li>
+<li>Choose the most accurate category, and add your office address, hours and a phone number that is answered.</li>
+<li>Describe your practice areas in English and Arabic in plain language.</li>
+<li>Add real photos of the office, reception and meeting rooms. Add profiles of the lawyers, where appropriate.</li>
+<li>Add a WhatsApp link and booking link if you offer consultations.</li>
+</ul>
+<p>The local ranking basics are the same as in our <a href="/blog/local-seo-doha-google-maps-guide">Doha Google Maps guide</a>.</p>
+
+<h2>Step 4: Build practice-area pages in Arabic and English</h2>
+<p>Create one clear page per main practice area (for example: company formation, employment, real estate, family, commercial disputes), written for a non-lawyer.</p>
+<ul>
+<li>Explain what the matter is, who it is for and how the process usually works, in general terms.</li>
+<li>Answer common questions: what documents are needed, how a first consultation works, and which languages you work in.</li>
+<li>Add the lawyers' credentials as they appear on their licence.</li>
+<li>Avoid promises such as "we always win". Use neutral wording.</li>
+<li>Have a native Arabic speaker, ideally with legal knowledge, check Arabic pages. Legal terms need accuracy.</li>
+</ul>
+<p>A short disclaimer such as "this page is general information and not legal advice" is common, but confirm the wording that your rules require.</p>
+
+<h2>Step 5: Reviews and testimonials, handled carefully</h2>
+<ul>
+<li>You may invite clients to review you on Google, but never pressure them, and never offer discounts or favours for reviews.</li>
+<li><strong>Never reveal client identity or case details in a reply.</strong> Do not confirm that the reviewer is a client. A safe reply is: "Thank you for your feedback. We would be glad to discuss this with you, please contact our office."</li>
+<li>Do not post case results or client names without written consent and a check against your advertising rules.</li>
+<li>Do not buy or write fake reviews.</li>
+</ul>
+
+<h2>Step 6: WhatsApp and enquiry handling</h2>
+<p>A quick, polite response often decides who wins the consultation. Set an auto-greeting with office hours, languages and the type of matters you handle. Keep sensitive facts out of the first messages, and move to a call or meeting for details. Follow the privacy and confidentiality duties that apply to your firm.</p>
+
+<h2>Step 7: Helpful content (without crossing the line)</h2>
+<p>Short guides can bring clients who are researching. Examples: "What to prepare for a first consultation", "How a company setup process works, in general", "Documents commonly needed for a tenancy dispute". Keep them factual and general, avoid advice for individual cases, and have a lawyer review each piece. See also our guide on <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">how to check what AI assistants say about your business in Arabic and English</a>.</p>
+
+<h2>Step 8: Paid ads, after the basics</h2>
+<ul>
+<li>Check whether your regulator requires approval or notification before ads run.</li>
+<li>Start with a narrow test: one practice area, one language, a modest budget, and a matching landing page.</li>
+<li>Avoid ad copy that guarantees results or claims you are the best.</li>
+<li>Platforms have their own advertising policies, so read them before launching.</li>
+</ul>
+
+<h2>What to track</h2>
+<ul>
+<li>Calls, WhatsApp chats and form enquiries, by source.</li>
+<li><strong>Booked consultations,</strong> not just enquiries.</li>
+<li>How many consultations became instructions.</li>
+<li>Cost per booked consultation, if you run ads.</li>
+</ul>
+<p>Ask each new client how they found you. It takes ten seconds and is often the most honest report you will get.</p>
+
+<h2>Questions to ask any agency</h2>
+<ul>
+<li>How do you handle advertising rules for legal professionals, and who approves content?</li>
+<li>Will my firm review every page, post and ad before it goes live?</li>
+<li>Do we own our Google profile, website and ad accounts?</li>
+<li>Who writes the Arabic content, and who checks the legal wording?</li>
+<li>Do you promise rankings? (Be careful if they do.)</li>
+<li>How do you report: enquiries and consultations, or only traffic?</li>
+<li>How do you protect enquiry data and client confidentiality?</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Week 1:</strong> confirm advertising rules with your regulator. Audit your current website, profile and social pages for risky claims.</li>
+<li><strong>Week 2:</strong> fix your Google Business Profile and contact details, in English and Arabic.</li>
+<li><strong>Week 3:</strong> rewrite one main practice-area page, reviewed by a lawyer.</li>
+<li><strong>Week 4:</strong> set up WhatsApp greeting, tracking for calls and chats, and a privacy-safe review routine.</li>
+</ol>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, Google Business Profile, ads and websites. We have no office in the UAE, we are not a law firm and cannot give legal advice, and we do not guarantee results. Your firm remains responsible for compliance with its advertising rules. We can audit your profile and website and show you what we would fix first. We use a similar approach for <a href="/blog/dental-clinic-marketing-dubai-where-to-start">clinics in Dubai</a>. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://alkabban.com/professional-services-law/professional-marketing-regulation-law/" rel="noopener" target="_blank">Al Kabban: Professional marketing regulation in the UAE</a></li>
+<li><a href="https://www.si3.ae/blog/digital-marketing-law-firms" rel="noopener" target="_blank">Si3 Digital: Digital marketing for law firms</a></li>
+<li><a href="https://muhami.ae/articles/how-law-firms-boost-business-with-marketing-strate/" rel="noopener" target="_blank">Muhami: How law firms boost business with marketing strategies</a></li>
+</ul>
+`,
+  },
+    {
     slug: "online-store-marketing-qatar-first-90-days",
     title: "Online Store Marketing in Qatar: First 90 Days (2026)",
     excerpt: "A practical 90-day plan for a small online store in Qatar: a 7-point readiness check, product page SEO in Arabic and English, WhatsApp and Instagram, ads, reviews and what to track.",

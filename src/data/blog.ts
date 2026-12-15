@@ -1,5 +1,130 @@
 export const BLOG_POSTS = [
     {
+    slug: "hotel-seo-saudi-arabia-direct-bookings-guide",
+    title: "Hotel SEO in Saudi Arabia: Win Direct Bookings (2026)",
+    excerpt: "A guest searches on their phone at 11 pm. Will they find your hotel, guesthouse or tour in Saudi Arabia, and book you directly? A practical guide with a 3-minute test and a 30-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 15, 2026",
+    readTime: "10 min",
+    image: "/images/blog-hotel-seo-saudi-arabia-direct-bookings-guide.png",
+    tags: ["Hotel SEO","Saudi Arabia","Tourism","Direct Bookings","Google Maps","Arabic SEO"],
+    content: `
+<p>It is 11 pm. A family in Jeddah is planning a weekend trip. Someone opens Google Maps and types "hotel near Corniche". Another types the same thing in Arabic. A third opens a booking app. In the next 30 seconds, one property gets the click, and the rest are forgotten.</p>
+<p>Most hotel and tour owners in Saudi Arabia know this moment matters. Few know exactly what decides it. This guide shows what happens in that moment, and how a hotel, guesthouse, apartment or tour operator can win more of it, without paying a commission on every booking.</p>
+
+<h2>First, a 3-minute test (do it now)</h2>
+<p>Take your phone, turn on location, and try these five searches, in English and in Arabic:</p>
+<ol>
+<li>Your hotel or tour name. Does your Google profile look complete and current?</li>
+<li>"Hotel near [landmark or area]". Do you appear in the map results?</li>
+<li>"Family apartment in [your city]" or your own type of stay.</li>
+<li>"[Your city] tour" or "things to do in [your city]", if you run tours or activities.</li>
+<li>Your name plus "booking". What appears first: your own website, or a booking platform?</li>
+</ol>
+<p>Write down what you see. The gaps you find are the whole plan.</p>
+
+<h2>The real fight: who owns the guest?</h2>
+<p>Booking platforms are useful. They bring guests you would not reach alone. But every booking through them usually carries a commission, and the guest becomes the platform's customer, not yours. Pages on this topic often quote a "15 to 25 per cent" commission and big direct-booking growth numbers. Most give no source, and commission rates vary by platform and contract, so check your own agreements.</p>
+<p>The goal is not to leave platforms. It is to make sure a guest who already knows you, or finds you on Google, books on <strong>your</strong> channel when they can.</p>
+
+<h2>A lesson from a Makkah hotel</h2>
+<p>A case study published with Google describes Address Jabal Omar Makkah, a new hotel that ran Ramadan campaigns to drive direct website bookings rather than depend on online travel agents. It reports that occupancy rose to 57%, from just above 10% at opening, with a 2.5x jump in return on ad spend and a 4x increase in revenue. Results will not be the same for every hotel, and the case study itself notes that results vary. But the lessons are useful:</p>
+<ul>
+<li><strong>Lead with what makes you different,</strong> such as a view, a location or a unique space, not generic words like "comfortable rooms".</li>
+<li><strong>Measure before you scale.</strong> The hotel set up conversion tracking first, so it could see which campaigns produced bookings.</li>
+<li><strong>Protect your own name.</strong> The article says branded searches drove most bookings, because people typing your name are close to deciding.</li>
+<li><strong>Use Arabic and seasonal keywords,</strong> such as Ramadan-related searches, alongside general ones.</li>
+</ul>
+
+<h2>Step 1: Make your Google profile do the selling</h2>
+<ul>
+<li><strong>Exact name and category:</strong> use your real property name. Choose the most accurate category (hotel, apartment hotel, resort, tour operator) and add true secondary categories.</li>
+<li><strong>Photos that answer questions:</strong> entrance, lobby, room types, bathrooms, views, breakfast, parking, family areas, prayer space if available. Guests want to see before they book.</li>
+<li><strong>Complete facts:</strong> check-in and check-out times, amenities, languages spoken, and accessibility details.</li>
+<li><strong>Booking link:</strong> point it to your own booking page, not a platform, where your system allows it.</li>
+<li><strong>Phone and WhatsApp:</strong> a number someone answers, with working hours.</li>
+<li><strong>Updates and offers:</strong> post seasonal offers, events nearby and new facilities.</li>
+</ul>
+<p>The local ranking basics are in our <a href="/blog/local-seo-doha-google-maps-guide">Google Maps guide for Doha</a>, and they apply in Saudi cities too.</p>
+
+<h2>Step 2: Write the website like a helpful host</h2>
+<ul>
+<li><strong>One page per room type,</strong> with photos, size, bed types, what is included and who it suits (families, couples, groups, business travellers).</li>
+<li><strong>One page for each location or area,</strong> explaining what is nearby, how far it is, and how to get there.</li>
+<li><strong>A clear booking page</strong> that works well on a phone, with price conditions, cancellation rules and payment options visible before the final step.</li>
+<li><strong>Answer real questions:</strong> parking, family rooms, women-only or family-friendly facilities where relevant, airport transfer, and check-in documents.</li>
+<li><strong>Arabic and English,</strong> written properly by a native speaker, not machine-translated. See our <a href="/blog/seo-in-saudi-arabia-arabic-english-guide">SEO in Saudi Arabia: Arabic and English guide</a>.</li>
+</ul>
+
+<h2>Step 3: Reviews decide the last click</h2>
+<ul>
+<li>Ask guests for a review at the right moment, such as at check-out or in a thank-you message, with a direct link or QR code.</li>
+<li>Do not offer discounts or perks in return for reviews. Platforms prohibit it.</li>
+<li>Reply to every review, positive or negative, in the language it was written in. Mention a real detail. For complaints, be calm, apologise where it applies, and say what you are doing about it.</li>
+<li>Do not reveal guests' personal details in public replies.</li>
+</ul>
+
+<h2>For tour operators and experiences</h2>
+<ul>
+<li>Create one page per tour or experience: what is included, duration, meeting point, group size, languages, season and what to bring.</li>
+<li>Add a Google profile for your office or meeting point, with real photos of the tours.</li>
+<li>Make WhatsApp enquiry and booking easy, because many travellers ask questions before paying.</li>
+<li>Check which licences and permits your type of tour or activity needs, with the relevant authority, before you advertise. Tourism rules differ by activity and region.</li>
+<li>Collect photos and reviews after each tour, with guests' permission.</li>
+</ul>
+
+<h2>Step 4: Plan around seasons</h2>
+<p>Saudi demand moves with seasons, school holidays, Ramadan, Eid, national days, events and, in some cities, pilgrimage periods. Work backwards from your busiest dates:</p>
+<ul>
+<li>Update photos, offers and opening details <strong>before</strong> guests start planning.</li>
+<li>Publish seasonal pages early, because search engines need time to find and trust new content.</li>
+<li>Use your own calendar and booking data to see when guests start searching for you, and plan your content and ads a few weeks earlier.</li>
+</ul>
+
+<h2>Step 5: Check how AI assistants describe you</h2>
+<p>Travellers increasingly ask AI tools for trip ideas and hotel shortlists. Ask ChatGPT and Gemini, in Arabic and English, about your property and your area, and check the answers for wrong or outdated facts. Fix your own website and profiles first. Our guide on <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a> explains how to run the test and score it.</p>
+
+<h2>Paid ads: when and how</h2>
+<ul>
+<li><strong>Start with brand protection:</strong> make sure someone searching your name sees your official website first.</li>
+<li><strong>Then test narrow campaigns:</strong> one season, one audience, one clear offer, a modest budget and a matching landing page.</li>
+<li><strong>Track bookings, not just clicks,</strong> before you increase spending.</li>
+</ul>
+
+<h2>What to track</h2>
+<ul>
+<li><strong>Share of bookings made directly</strong> compared with platforms.</li>
+<li>Calls, WhatsApp chats and booking requests, by source.</li>
+<li>Searches for your brand name in Search Console (a sign of awareness).</li>
+<li>Rating and number of new reviews each month.</li>
+<li>Occupancy or bookings in seasons where you ran a campaign.</li>
+</ul>
+
+<h2>A word of caution about big promises</h2>
+<p>When we read agency pages for Saudi hotel marketing, some claimed several-fold increases in direct-booking revenue and listed monthly fees without naming where the numbers came from. Some gave two different price ranges on the same page. Ask any provider for named, dated examples, who owns the accounts, how bookings are attributed to SEO or ads, and what the contract says about stopping.</p>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Week 1:</strong> run the 3-minute test, in English and Arabic. List what is missing.</li>
+<li><strong>Week 2:</strong> fix your Google profile: categories, photos, facts, booking and WhatsApp links.</li>
+<li><strong>Week 3:</strong> improve your top room or tour page and your booking page, in both languages.</li>
+<li><strong>Week 4:</strong> start a review routine, set up tracking for direct bookings and enquiries, and repeat the test.</li>
+</ol>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, AEO, GEO, Google Business Profile and websites. We have no office in Saudi Arabia, we do not guarantee rankings or bookings, and we do not handle tourism licensing. We can run the 3-minute test on your property or tour business and show you what we would fix first. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://business.google.com/en-all/think/future-of-marketing/saudi-makkah-hotel-ramadan-success/" rel="noopener" target="_blank">Google: Address Jabal Omar Makkah Ramadan case study</a></li>
+<li><a href="https://target-production.pages.dev/blog/digital-marketing-strategies-hotels-saudi-vision-2030/" rel="noopener" target="_blank">Digital marketing strategies for Saudi hotels under Vision 2030</a></li>
+<li><a href="https://rankrushksa.com/industries/hospitality-hotels/seo/index.html" rel="noopener" target="_blank">RankRush KSA: SEO for hospitality and hotels</a></li>
+<li><a href="https://www.siteminder.com/r/hotel-digital-marketing/" rel="noopener" target="_blank">SiteMinder: Hotel digital marketing</a></li>
+</ul>
+`,
+  },
+    {
     slug: "law-firm-marketing-dubai-compliance-first-guide",
     title: "Law Firm Marketing in Dubai: Compliance-First Guide",
     excerpt: "How Dubai law firms can be found online without risking their licence: claims to avoid, Google profile, Arabic and English practice pages, client confidentiality in reviews, WhatsApp and tracking.",

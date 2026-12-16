@@ -1,5 +1,138 @@
 export const BLOG_POSTS = [
     {
+    slug: "car-rental-auto-repair-seo-saudi-arabia",
+    title: "Car Rental and Auto Repair SEO in Saudi Arabia (2026)",
+    excerpt: "Car trouble, a last-minute rental, a used car search: customers decide in minutes. A practical Saudi guide for rental offices, workshops and dealers, with a 3-minute test and a 30-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 16, 2026",
+    readTime: "10 min",
+    image: "/images/blog-car-rental-auto-repair-seo-saudi-arabia.png",
+    tags: ["Automotive SEO","Car Rental","Auto Repair","Saudi Arabia","Google Maps","Arabic SEO"],
+    content: `
+<p>Picture three moments. A visitor lands in Riyadh late at night and needs a car for the week. A family's car will not start in the Jeddah heat. A young professional in Dammam wants a used car and has a budget in mind. None of them will browse for an hour. They will search on a phone, open the first few results, and call, message or visit the one that looks easiest and most trustworthy.</p>
+<p>That is the whole game in the car business: <strong>be one of the first three results, and make the next step effortless.</strong> This guide shows how rental offices, workshops and dealers in Saudi Arabia can do that, in Arabic and English.</p>
+
+<h2>Start with a 3-minute test</h2>
+<p>On your phone, with location on, search these in English and Arabic. Write down what you see:</p>
+<ol>
+<li>Your business name. Is your Google profile complete and correct?</li>
+<li><strong>Rental:</strong> "car rental near me" and "car rental [your city]". <strong>Workshop:</strong> "car repair near me" and the service you do best (for example, "AC repair" or "brake service") plus your area. <strong>Dealer:</strong> "used cars [your city]" and the brands you sell.</li>
+<li>The brand names you work with, spelled in Arabic and in English. People search both ways.</li>
+<li>Your name plus "price", "reviews" and "location".</li>
+</ol>
+<p>Open the top three. What do they show that you do not: photos, prices, reviews, a WhatsApp button? That is your to-do list.</p>
+
+<h2>Why this niche rewards the owner who bothers</h2>
+<ul>
+<li><strong>Customers are in a hurry,</strong> so Google Maps matters more than a fancy website.</li>
+<li><strong>Many profiles are thin:</strong> a few photos, no hours, no services, no Arabic text. Small improvements stand out.</li>
+<li><strong>Language is mixed:</strong> customers type car brands, models and places in Arabic, English or transliterated forms. Pages and profiles that cover both are easier to find.</li>
+</ul>
+<p>The articles we reviewed on automotive SEO are mostly written for the US or other markets, or are agency pitches. None gave a practical plan for a single Saudi rental office or workshop, which is why this guide exists.</p>
+
+<h2>Step 1: Make your Google profile work like a shop window</h2>
+<ul>
+<li><strong>Exact name and the right category:</strong> for example "Car rental agency", "Car repair and maintenance service" or "Car dealer". Add true secondary categories.</li>
+<li><strong>Photos that remove doubt:</strong> the entrance and signboard, the office or workshop, the cars, the team at work, and a clean waiting area. Add new photos regularly.</li>
+<li><strong>Complete facts:</strong> opening hours (including Ramadan and holidays), languages spoken, payment methods, services, and a phone number that is answered.</li>
+<li><strong>WhatsApp link</strong> for quick quotes and bookings.</li>
+<li><strong>Posts:</strong> offers, new arrivals, seasonal reminders, and delivery or pickup options.</li>
+</ul>
+<p>If sales, service and parts are separate departments with their own staff and hours, check Google's guidelines on whether they can have their own profiles. The local ranking basics are in our <a href="/blog/local-seo-doha-google-maps-guide">Google Maps guide for Doha</a> and apply in Saudi cities too.</p>
+
+<h2>Step 2: Build the right pages, for each type of business</h2>
+
+<h3>Car rental</h3>
+<ul>
+<li>One page for each car category (economy, SUV, family, luxury), with photos, passengers, luggage space and a clear price basis (daily, weekly, monthly).</li>
+<li>State your terms in plain words: deposit, mileage limit, fuel policy, insurance cover, extra driver, late return, and cancellation.</li>
+<li>List the documents you require from customers, and any age or licence conditions you apply.</li>
+<li>Explain delivery and pickup: airport, hotel, home, or office, and the areas you cover.</li>
+<li>Add a simple "get a quote on WhatsApp" button with the date, city and car type pre-filled where possible.</li>
+</ul>
+
+<h3>Workshops and service centres</h3>
+<ul>
+<li>One page per main service (oil change, brakes, AC, battery, tyres, diagnostics), written for a non-mechanic: what it is, signs you need it, how long it takes.</li>
+<li>Show what you check and what you charge for, for example an inspection fee. Honest, clear pricing builds trust.</li>
+<li>State your warranty accurately, and only what you really provide.</li>
+<li>Show the brands you service and your opening hours, with easy booking by phone or WhatsApp.</li>
+<li>Add before-and-after photos and short videos of real jobs, with the customer's permission.</li>
+</ul>
+
+<h3>Dealers and used-car sellers</h3>
+<ul>
+<li>Give each vehicle its own page with a clear title, year, mileage, specifications, price, photos and location.</li>
+<li><strong>Put specifications and prices in plain page text,</strong> not only in images or PDFs. Search engines and AI tools can read plain text more reliably.</li>
+<li>Remove or mark sold cars quickly, so customers are not disappointed.</li>
+<li>Explain your inspection process, ownership transfer help and trade-in, in simple steps. Avoid financing claims unless you can state the terms clearly and are licensed to offer them.</li>
+<li>Make a walkaround video for your best cars. Video can help in search and on YouTube.</li>
+</ul>
+
+<h2>Step 3: Arabic and English, done properly</h2>
+<ul>
+<li>Write natural Arabic for services, terms and FAQs. Avoid machine translation, especially for terms and conditions.</li>
+<li>Use car brand names the way customers type them, in Arabic and Latin letters.</li>
+<li>Keep your business name, address and phone number identical on your website, Google profile, social pages and directories.</li>
+</ul>
+<p>Our <a href="/blog/seo-in-saudi-arabia-arabic-english-guide">SEO in Saudi Arabia: Arabic and English guide</a> covers this in more detail.</p>
+
+<h2>Step 4: Reviews are your reputation, and your ranking signal</h2>
+<ul>
+<li>Ask for a review right after a good moment: the car handover, a finished repair, or a completed delivery. Use a direct link or QR code.</li>
+<li>Do not offer discounts or free services for reviews. Platforms prohibit it.</li>
+<li>Reply to every review, in the same language, naming the service. For complaints, be calm, apologise where it applies and offer a way to fix the issue.</li>
+<li>Do not share a customer's plate number, phone or personal details in public replies.</li>
+</ul>
+
+<h2>Step 5: Plan around seasons and events</h2>
+<p>Demand moves with holidays, school breaks, Ramadan, Eid, travel seasons and extreme weather. Rental demand tends to follow travel and events, while repair demand follows heat, long trips and maintenance cycles. Update your photos, offers and services <strong>before</strong> these periods, and publish seasonal pages early so search engines have time to find them.</p>
+
+<h2>Step 6: Check what AI assistants say about you</h2>
+<p>Drivers and visitors increasingly ask AI tools for suggestions. Ask ChatGPT and Gemini about your business and your type of service in your city, in Arabic and English. If the answers are wrong or outdated, correct your own website and profiles first. Our guide on <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a> shows how to run and score this test.</p>
+
+<h2>Ads: after the basics</h2>
+<ul>
+<li>Start with <strong>your own name</strong>, so people searching for you find your official profile or website.</li>
+<li>Then test narrow campaigns: one service, one city, a clear offer, a modest budget, and a matching landing page.</li>
+<li>Track calls, WhatsApp chats and bookings, not only clicks.</li>
+</ul>
+
+<h2>What to track</h2>
+<ul>
+<li>Calls, WhatsApp chats and quote requests, by source.</li>
+<li><strong>Bookings, rentals or repair jobs actually completed.</strong></li>
+<li>Direction requests and website visits from your Google profile.</li>
+<li>Rating and new reviews each month.</li>
+<li>For ads: cost per booked job or rental.</li>
+</ul>
+<p>Ask each new customer, "How did you find us?" Write the answer down.</p>
+
+<h2>A caution about big agency promises</h2>
+<p>One Saudi agency page we reviewed for automotive SEO gave two different monthly price ranges on the same page, and claimed large revenue increases supported only by a link to a case study. Another listed client and project counts with no source. Ask any provider for named and dated examples, who will own your Google profile and accounts, how they will count calls and bookings, and what the contract says about stopping. Also check that they actually cover your type of business, since some pages mention dealerships but not rentals.</p>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Week 1:</strong> run the 3-minute test and list what the top three do better.</li>
+<li><strong>Week 2:</strong> fix your Google profile: categories, photos, facts, hours and WhatsApp.</li>
+<li><strong>Week 3:</strong> improve one main page (your best car category, service or vehicle) in Arabic and English, with prices and terms in plain text.</li>
+<li><strong>Week 4:</strong> start the review routine, set up tracking for calls and chats, and repeat the test.</li>
+</ol>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan, the UAE, Saudi Arabia and Qatar on SEO, AEO, GEO, Google Business Profile and websites. We have no office in Saudi Arabia, we do not guarantee rankings or bookings, and your business remains responsible for its licences and consumer terms. We can run the 3-minute test on your business and show you what we would fix first. We use a similar approach for <a href="/blog/hotel-seo-saudi-arabia-direct-bookings-guide">hotels and tour operators in Saudi Arabia</a>. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://ahrefs.com/blog/automotive-seo" rel="noopener" target="_blank">Ahrefs: Automotive SEO</a></li>
+<li><a href="https://www.chatmeter.com/resource/blog/automotive-seo-strategies/" rel="noopener" target="_blank">Chatmeter: Automotive SEO strategies</a></li>
+<li><a href="https://rankrushksa.com/industries/automotive/seo/index.html" rel="noopener" target="_blank">RankRush KSA: SEO for automotive</a></li>
+<li><a href="https://gmcsco.com/?p=35288" rel="noopener" target="_blank">GMCSCO: SEO services for automotive businesses in Saudi Arabia</a></li>
+</ul>
+`,
+  },
+    {
     slug: "hotel-seo-saudi-arabia-direct-bookings-guide",
     title: "Hotel SEO in Saudi Arabia: Win Direct Bookings (2026)",
     excerpt: "A guest searches on their phone at 11 pm. Will they find your hotel, guesthouse or tour in Saudi Arabia, and book you directly? A practical guide with a 3-minute test and a 30-day plan.",

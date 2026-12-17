@@ -1,5 +1,157 @@
 export const BLOG_POSTS = [
     {
+    slug: "clinic-seo-saudi-arabia-patient-first-google-guide",
+    title: "Clinic SEO in Saudi Arabia: Patient-First Google Guide",
+    excerpt: "How a Saudi clinic gets found on Google Maps and in Arabic search: clinic profile vs doctor profiles, compliant website pages, medical review rules, and a 30-day plan. Rules first, tactics second.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 17, 2026",
+    readTime: "10 min",
+    image: "/images/blog-clinic-seo-saudi-arabia-patient-first-google-guide.png",
+    tags: ["Clinic SEO","Saudi Arabia","Healthcare Marketing","Google Business Profile","Arabic SEO","Local SEO"],
+    content: `
+<p>A patient in Riyadh, Jeddah or Dammam rarely starts with your clinic's name. They start with a need: a toothache, a child's fever, a knee that hurts on the stairs. They type it into Google, often in Arabic, often on a phone, and they choose from what appears first: a map, a few listings, some stars.</p>
+<p>That is why healthcare SEO is different from selling shoes online. The stakes are higher for the patient, and the <strong>rules are stricter for the clinic</strong>. So this guide runs in a different order from most. We start with what you are allowed to say, then fix how Google sees you, then build pages, reviews and answers on top.</p>
+<p><em>This is a marketing guide, not legal advice. Where a rule comes from a regulator or a news report, we say where. Confirm the details with the Ministry of Health (MoH) or a Saudi lawyer before you publish.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Rules first.</strong> Saudi regulators actively watch health content. Plain facts (services, hours, address, licensed doctors) are safe ground. Claims, comparisons and promises are not.</li>
+<li><strong>The clinic profile comes first.</strong> Give the clinic its own Google Business Profile. Add doctor profiles only if your owner or lawyer agrees.</li>
+<li><strong>Choose the most specific category</strong> and keep the name exactly as it appears on your signboard.</li>
+<li><strong>Build real Arabic pages,</strong> one per service and one per doctor, with the same facts as your profile.</li>
+<li><strong>Ask every patient for a review through a link or QR,</strong> never with a reward, and never reply with patient details.</li>
+</ul>
+
+<h2>Step 0: Know what regulators are watching</h2>
+<p>Most SEO guides skip this part. In healthcare, it is the part that can cost you a licence.</p>
+<ul>
+<li><strong>Advertising of health institutions is restricted.</strong> A legal summary of the Private Health Institutions System says it bars advertising of health institutions except as the executive regulations and professional ethics allow. It also stops practitioners from advertising themselves or using titles that have not been approved. (<a href="https://lexis.ae/2025/02/18/ksa-health-ministry-enforces-compliance" rel="noopener" target="_blank">Lexis, Feb 2025</a>, a paraphrase of the law, not its exact words.)</li>
+<li><strong>Enforcement is real and recent.</strong> On 17 June 2026 the MoH announced it had suspended the licences of two physicians over a promotional video that used their professional status to promote a product. The MoH cited the Health Professions Practice Law, which it says prohibits sensational commercial advertising without scientific basis, and urged the public to report violations through the 937 call centre. (<a href="https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2026-06-17-001.aspx" rel="noopener" target="_blank">MoH news</a>)</li>
+<li><strong>The MoH says it monitors social media.</strong> In a June 2026 announcement about another practitioner, it said it will keep monitoring health content, working with the Saudi Food and Drug Authority (SFDA) and the Saudi Commission for Health Specialties (SCFHS) where violations fall within their remit. (<a href="https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2026-06-25-003.aspx" rel="noopener" target="_blank">MoH news</a>)</li>
+</ul>
+<h3>What this means for your website and profile</h3>
+<ul>
+<li>Describe services, opening hours, location and how to book. State doctors' qualifications exactly as on their licences.</li>
+<li>Do not write "the best", "100% safe" or any promise of results.</li>
+<li>Do not publish before-and-after claims or testimonials from patients about treatment outcomes.</li>
+<li>Do not name or promote a product or treatment unless you are sure it is permitted. Both June 2026 MoH cases involved an exosome product promoted for injection.</li>
+<li>Do not put doctors in promotional videos or posts without checking the rules first.</li>
+</ul>
+<p>Some agency pages in this market refer to "SCHS" rules without naming a document. The practitioner-licensing body in the MoH announcements above is called the SCFHS. Whenever a page tells you something is "compliant", ask which rule, and ask for the link.</p>
+
+<h2>Step 1: Set up the clinic profile (not just the doctor)</h2>
+<p>Google's guidelines say a public-facing doctor can have a profile, but they separate the two cases:</p>
+<ul>
+<li><strong>Several doctors at one location:</strong> the clinic gets its own profile, and each doctor's profile uses only the doctor's name.</li>
+<li><strong>A solo practitioner inside a branded clinic:</strong> one shared profile named "[clinic]: [doctor]".</li>
+<li><strong>One doctor, several specialties:</strong> do not make several profiles for the same person.</li>
+<li><strong>Duplicates:</strong> one profile per location. Do not create a second page for the same place.</li>
+</ul>
+<p><strong>Our recommendation:</strong> start with the clinic profile, because it is the one that matches how patients search ("clinic", "centre", "lab", "dentist near me"). Add individual doctor profiles only after the clinic owner has decided, with legal advice, how the doctors may appear in public, given the self-advertising rules in Step 0. If you do add them, use the doctor's name only, and send each profile to a doctor page on your website.</p>
+<p>The common failure we see is the opposite: a complex with eight doctors has a single doctor's profile, a doctor's personal website, and a post about one treatment. Patients searching for the other seven specialties never see it.</p>
+
+<h2>Step 2: Name and category</h2>
+<ul>
+<li><strong>Name:</strong> use the name patients see on the signboard. Google does not allow extra information in the name, such as taglines, services or location details. Do not add "Best Dental Clinic Riyadh" to the name.</li>
+<li><strong>Primary category:</strong> pick the most specific one that completes the sentence "this business is a ...". A multi-specialty centre is a medical centre or clinic, not a "Doctor".</li>
+<li><strong>Secondary categories:</strong> add only the ones that are truly on site and public-facing, such as a diagnostic centre, a dental clinic or a physiotherapist. Keep the list short.</li>
+<li><strong>Hours:</strong> if emergency or lab hours differ from consultation hours, set special hours and say so in the description. Wrong hours lose trust faster than they lose rankings.</li>
+</ul>
+
+<h2>Step 3: Think the way a patient searches</h2>
+<p>Patients search in Arabic, in English, and in a mix. Test these in your own city on your phone and look at what Google shows:</p>
+<table>
+<thead><tr><th>Arabic example</th><th>Meaning</th><th>What shows up</th></tr></thead>
+<tbody>
+<tr><td>عيادة جلدية الرياض</td><td>Dermatology clinic, Riyadh</td><td>Map results first</td></tr>
+<tr><td>دكتور عظام جدة</td><td>Orthopedic doctor, Jeddah</td><td>Maps plus doctor directories</td></tr>
+<tr><td>مختبر تحاليل الدمام</td><td>Medical lab, Dammam</td><td>Map results first</td></tr>
+<tr><td>مركز أشعة قريب مني</td><td>Radiology centre near me</td><td>Map results, based on location</td></tr>
+</tbody>
+</table>
+<p>The third column is what we expect to see, not a measured result. Run these searches for your own services and record what appears. That sheet is your starting point.</p>
+<p>One agency in this market says Arabic queries take 3 to 6 months to move and English queries 6 to 12 months. It gives no source, so treat these as a rough range. We do not promise timeframes.</p>
+
+<h2>Step 4: Build pages that match your profile</h2>
+<p>Your profile gets patients to your door. Your website tells Google, and AI answer tools, what you actually do. Build these pages in Arabic first, with English alongside for international patients:</p>
+<ol>
+<li><strong>Clinic home page:</strong> name, address, phone, hours, departments, how to book.</li>
+<li><strong>One page per service or department.</strong> The first paragraph should say who it is for, what is treated and how to book. Avoid medical promises.</li>
+<li><strong>One page per doctor,</strong> if your rules allow it: name, specialty, licence details as issued, languages spoken, days available.</li>
+<li><strong>FAQ block on each page:</strong> where you are, whether an appointment is needed, which tests are collected, how to cancel. Answer in one or two short sentences.</li>
+<li><strong>Structured data:</strong> LocalBusiness or MedicalClinic markup for the clinic and Physician markup for doctors, with the same name, address and phone as the profile.</li>
+</ol>
+<p>Point the profile's website link to the clinic home page, and the appointment link to a real booking route (a form, WhatsApp, or a phone number). Do not point both at the same page, and do not point either at one doctor's personal site.</p>
+
+<h2>Step 5: Reviews, the medical way</h2>
+<p>Reviews help patients choose, and they are also where clinics get into trouble. Google's own guidance gives us the rules:</p>
+<ul>
+<li>You may ask patients to leave a review using a link or a QR code. Reviewers need a Google Account, which does not have to be a Gmail address.</li>
+<li>Offering a reward, such as a discount or a free service, in return for reviews is prohibited.</li>
+<li>Replies should be short, professional and not promotional. Do not include private information.</li>
+</ul>
+<p>In a clinic, "private information" means more than a name. Never confirm that the reviewer was a patient, and never mention a diagnosis, a test or a treatment in a public reply. A safe reply looks like this:</p>
+<p><em>"Thank you for your feedback. We are glad you were comfortable with our team. For any follow-up, please contact us on [phone] and we will be happy to help."</em></p>
+<p>For a bad review: apologise, invite them to contact you by phone or WhatsApp, and stop. Do not argue, and do not explain the case.</p>
+<p>Ask every patient, at reception or checkout, with a QR on the desk. Do not pick only the patients you expect to be happy. Patient data is also covered by the Personal Data Protection Law, which one agency's Riyadh clinic guide says SDAIA has enforced since September 2023, so avoid collecting medical details through review requests or open forms. Check your obligations with a lawyer.</p>
+
+<h2>Step 6: Be easy to quote for AI answers</h2>
+<p>Patients now ask AI assistants things like "which clinic in Riyadh does X?". We cannot promise that any assistant will mention you, but we can make your facts clear and consistent:</p>
+<ul>
+<li>Keep your name, address and phone identical on Google, your website, your social profiles and the health directories.</li>
+<li>Put clear answers on pages, in plain Arabic and English, instead of hiding them in images or PDFs.</li>
+<li>Pick 20 to 30 patient questions about your services. Ask them in an AI tool once a month, and record what it says about you in a dated sheet. If an answer is wrong, fix the page it likely came from. This shows trends, not proof of cause.</li>
+</ul>
+<p>For more on this, read our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a>.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>One doctor's profile and website standing in for the whole clinic.</li>
+<li>Keywords stuffed into the profile name.</li>
+<li>Promotional posts with "best" or "guaranteed" language.</li>
+<li>Replying to reviews with treatment details.</li>
+<li>Arabic pages that are machine-translated copies of English ones.</li>
+<li>No update to the profile for months: old posts, wrong hours, no photos of the inside of the clinic.</li>
+<li>Buying fake reviews or paying for them. It can damage the profile and your reputation.</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Days 1 to 3:</strong> check the name against the signboard, fix the category, confirm hours and phone, standardise the address.</li>
+<li><strong>Days 4 to 10:</strong> decide with the owner and legal advice how doctors appear. Fill services, description and attributes. Add real photos: entrance, reception, rooms, lab.</li>
+<li><strong>Days 7 to 20:</strong> build the home page, service pages and FAQs in Arabic and English. Add structured data. Fix website and appointment links.</li>
+<li><strong>Days 10 to 30:</strong> put the QR at reception and checkout. Train staff on a polite ask. Reply to every review.</li>
+<li><strong>Day 30:</strong> re-run your test searches and compare with your day-one sheet. Check calls, direction requests and website clicks in your profile Insights.</li>
+</ol>
+<p>Results vary by city, competition and how often you update. Neither rankings nor review counts can be guaranteed.</p>
+
+<h2>What does this cost?</h2>
+<p>Agency pages for Saudi clinics quote monthly ranges, but the ones we reviewed gave no source for them. Their figures also differ widely, so we will not repeat any. A fair quote should list exactly what you get: profile set-up, number of pages, languages, review system, reporting. Ask for that in writing.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/dental-clinic-marketing-dubai-where-to-start">Dental clinic marketing in Dubai: where to start</a></li>
+<li><a href="/blog/law-firm-marketing-dubai-compliance-first-guide">Law firm marketing in Dubai: a compliance-first guide</a></li>
+<li><a href="/blog/local-seo-doha-google-maps-guide">Local SEO and Google Maps guide</a></li>
+</ul>
+
+<h2>Need help with your clinic's profile and website?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan and the Gulf on local SEO, Google Business Profile, websites and ads. We do not have an office in Saudi Arabia, we are not lawyers, and we do not guarantee rankings. We can audit your profile, plan the pages in Arabic and English, and set up a review routine that follows Google's rules. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/7035772" rel="noopener" target="_blank">Google Business Profile Help: Tips to get more Google reviews</a></li>
+<li><a href="https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2026-06-17-001.aspx" rel="noopener" target="_blank">Saudi Ministry of Health: licence suspensions over misleading promotion, 17 June 2026</a></li>
+<li><a href="https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2026-06-25-003.aspx" rel="noopener" target="_blank">Saudi Ministry of Health: practitioner promoting a product, 25 June 2026</a></li>
+<li><a href="https://lexis.ae/2025/02/18/ksa-health-ministry-enforces-compliance" rel="noopener" target="_blank">Lexis: KSA Health Ministry enforces compliance, Feb 2025</a></li>
+<li><a href="https://kolonell.com/en/blog/seo-or-aeo-geo-fertility-clinic-riyadh-where-to-invest-measure-2026" rel="noopener" target="_blank">Kolonell: SEO or AEO/GEO for a Riyadh clinic, Nov 2026</a></li>
+<li><a href="https://rankrushksa.com/industries/healthcare-clinics/seo/index.html" rel="noopener" target="_blank">RankRush: healthcare SEO in Saudi Arabia (agency page)</a></li>
+</ul>
+`,
+  },
+    {
     slug: "car-rental-auto-repair-seo-saudi-arabia",
     title: "Car Rental and Auto Repair SEO in Saudi Arabia (2026)",
     excerpt: "Car trouble, a last-minute rental, a used car search: customers decide in minutes. A practical Saudi guide for rental offices, workshops and dealers, with a 3-minute test and a 30-day plan.",

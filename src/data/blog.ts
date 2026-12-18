@@ -1,5 +1,175 @@
 export const BLOG_POSTS = [
     {
+    slug: "restaurant-seo-saudi-arabia-maps-menus-orders",
+    title: "Restaurant SEO in Saudi Arabia: Maps, Menus, Orders",
+    excerpt: "How a Saudi restaurant gets found on Google Maps, keeps its online menu compliant with the SFDA labelling rules, and wins repeat orders without living on delivery apps. Practical steps and a 30-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 18, 2026",
+    readTime: "10 min",
+    image: "/images/blog-restaurant-seo-saudi-arabia-maps-menus-orders.png",
+    tags: ["Restaurant SEO","Saudi Arabia","Google Business Profile","Arabic SEO","Food Delivery","Local SEO"],
+    content: `
+<p>Think about how a family in Riyadh or Jeddah chooses where to eat tonight. Someone opens Google Maps and types something like "مطعم مندي الرياض" (mandi restaurant, Riyadh) or "مطعم عائلي جدة" (family restaurant, Jeddah). They scan the stars, flick through a few photos, check the menu, and decide in about a minute. Then they either walk in, call, or order through an app.</p>
+<p>Your restaurant has to win at each of those moments. This guide follows them in order: <strong>be found, be chosen, be ordered from, be remembered.</strong> It also covers something most SEO guides in this market skip: your online menu is now a compliance item, not just a marketing page.</p>
+<p><em>This is a marketing guide, not legal advice. Where a rule comes from a regulator or a news report, we say where. Confirm the details with the Saudi Food and Drug Authority (SFDA) before you publish.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Google Maps first.</strong> A correct, complete Business Profile does more for a single restaurant than a new website.</li>
+<li><strong>Your menu is regulated.</strong> SFDA menu-labelling rules apply to physical and online menus, including delivery apps.</li>
+<li><strong>Put the menu on a web page,</strong> in Arabic and English, not only as a PDF or a photo.</li>
+<li><strong>Use delivery apps for discovery,</strong> and build a direct channel for repeat customers.</li>
+<li><strong>Ask every table for a review,</strong> with a QR code, never with a free dessert.</li>
+</ul>
+
+<h2>Moment 1: Be found (your Google profile)</h2>
+<p>Most people never see your website first. They see your listing. Get these right:</p>
+<ul>
+<li><strong>Name:</strong> exactly as on your signboard. Google does not allow keywords, slogans or extra details in the name, so no "Best Mandi in Riyadh" in the title.</li>
+<li><strong>Primary category:</strong> the most specific one. Google's test is "this business IS a ...", so choose the cuisine or type (for example a Lebanese restaurant or a coffee shop), not a generic label.</li>
+<li><strong>Secondary categories:</strong> only what is truly on site. Keep the list short.</li>
+<li><strong>Hours:</strong> set special hours for Ramadan, Eid and any national holidays. Wrong hours send guests to a closed door, and they will say so in a review.</li>
+<li><strong>Attributes:</strong> tick only what is true (dine-in, takeaway, delivery, outdoor seating, parking, family seating).</li>
+<li><strong>Links:</strong> add a menu link and an ordering link, and make sure both open on a phone without a login.</li>
+<li><strong>One profile per branch.</strong> Each branch has its own address, phone and hours. Do not copy one branch's details onto another.</li>
+</ul>
+
+<h2>Moment 2: Be chosen (photos, menu, reviews)</h2>
+<p>A guest comparing three restaurants looks at the same three things: photos, the menu and recent reviews.</p>
+<ul>
+<li><strong>Photos:</strong> the entrance, the seating (including family sections, if you have them), the best-selling dishes in daylight, and the real menu board. Add new ones every month. Do not use stock images.</li>
+<li><strong>Menu:</strong> readable on a phone, with prices, and in Arabic and English.</li>
+<li><strong>Reviews:</strong> recent, specific and answered. More on this in Moment 4.</li>
+</ul>
+<p>One agency page in this market says Saudi diners research restaurants on Google Maps and Instagram before visiting. It gives no source for that. We think it is a reasonable idea, but test it yourself: ask your next ten guests how they found you.</p>
+
+<h2>The menu is now a compliance item</h2>
+<p>This is the part of the story that is easy to miss. Under SFDA technical regulations that took effect on <strong>1 July 2025</strong>, restaurants and cafes in Saudi Arabia must show extra nutrition information on their menus. Reports of the rules say they include:</p>
+<ul>
+<li>a visible saltshaker icon on high-sodium items (<a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-new-menu-rules-to-flag-salt-caffeine-and-calorie-burn-1.500183654" rel="noopener" target="_blank">Gulf News</a>);</li>
+<li>caffeine content for drinks (Gulf News);</li>
+<li>the estimated time needed to burn off the calories in each item (Gulf News);</li>
+<li>calories, fat, sugar, sodium levels and allergen information (<a href="https://www.saudigazette.com.sa/article/652879" rel="noopener" target="_blank">Saudi Gazette</a>).</li>
+</ul>
+<p>Gulf News reports that the rules apply to physical and digital menus, including food delivery apps. An SFDA page snippet describing the salt rule says the icon applies to paper menus, electronic menus and online food-ordering platforms, for items above 5 grams of salt (2,000 mg of sodium).</p>
+<h3>What this means for your website and your SEO</h3>
+<ul>
+<li>If you publish a menu online, check it against the SFDA guide before you publish. The SFDA points restaurants to its "Mwasfah" portal for the full guide.</li>
+<li>Do not publish a menu photo with no labels and call it done. Keep one master menu, with the labels, and use the same one on your website, your Google profile and the delivery apps.</li>
+<li>Build the menu as a <strong>text page</strong> (HTML). Search engines and AI assistants can read text, and you can update an item and its label in one place. A PDF or an image cannot be easily searched or updated.</li>
+</ul>
+<p>The restaurant SEO pages we reviewed for Saudi Arabia did not mention these labelling rules at all. For a restaurant, that is a real gap.</p>
+
+<h2>Menu pages in Arabic and English</h2>
+<p>Diners search for dishes and neighbourhoods. Examples to test on your own phone:</p>
+<table>
+<thead><tr><th>Arabic example</th><th>Meaning</th><th>Where we expect results</th></tr></thead>
+<tbody>
+<tr><td>كبسة دجاج قريب مني</td><td>Chicken kabsa near me</td><td>Map results, based on location</td></tr>
+<tr><td>مطعم مندي الرياض</td><td>Mandi restaurant, Riyadh</td><td>Map results first</td></tr>
+<tr><td>مطعم عائلي جدة</td><td>Family restaurant, Jeddah</td><td>Map results and listing sites</td></tr>
+<tr><td>مقهى قهوة مختصة الدمام</td><td>Specialty coffee shop, Dammam</td><td>Map results first</td></tr>
+</tbody>
+</table>
+<p>The third column is our expectation, not measured data. Search for each one, in Arabic and in English, and write down who appears. That list becomes your to-do list.</p>
+<ul>
+<li><strong>One page per branch:</strong> address, map, phone, hours, parking, ordering links.</li>
+<li><strong>One menu page per language,</strong> written by a native Arabic speaker. Dish names should be spelled the way customers type them.</li>
+<li><strong>Dish pages only for your signature items,</strong> with a real photo, a real description and the labels the SFDA requires.</li>
+<li><strong>A short FAQ:</strong> opening hours, family seating, reservations, parking, delivery areas, how to order directly. Answer only what is true.</li>
+<li><strong>Restaurant markup (schema)</strong> with the same name, address, phone and hours as your Google profile.</li>
+</ul>
+
+<h2>Moment 3: Be ordered from (apps and direct)</h2>
+<p>Delivery apps are not going away. Argaam, a Saudi business news outlet, reported that app sales rose from SAR 2.8 billion in 2018 to SAR 16.2 billion in 2023, and that apps' share of food-service sales rose from 3.5% to 14.4% over the same period. Apps are where many customers start.</p>
+<p>But they come with costs a restaurant should look at closely:</p>
+<ul>
+<li><strong>Prices differ between channels.</strong> In its own January 2026 monitoring, Argaam found price gaps of about 20% to over 80% for some orders across the apps and restaurants' own apps. One chicken item in its table cost SAR 22 on the apps and SAR 18 on the restaurant's own app. Some apps also had exclusive deals that cut prices 20% to 30% against competing apps. (<a href="https://www.argaam.com/en/article/articledetail/id/1875921" rel="noopener" target="_blank">Argaam</a>)</li>
+<li><strong>Fees are real.</strong> Argaam reported average delivery fees between about SAR 12 and SAR 16 across four apps, and a small service fee on some.</li>
+<li><strong>Commission rates are not public.</strong> Argaam's article gives none. Some vendor sites quote ranges, but we could not verify them, so read your own contract before you do any maths.</li>
+<li><strong>Platform dependence.</strong> An Arab News piece on cloud kitchens notes that the large platforms also act as gatekeepers.</li>
+</ul>
+<h3>A simple two-channel approach</h3>
+<ol>
+<li><strong>Apps for discovery.</strong> Keep your listings accurate and the menu identical to your master menu.</li>
+<li><strong>Direct for repeat customers.</strong> Put a direct-ordering link or a WhatsApp ordering number on your Google profile, your website and your receipts. A card in the delivery bag that says how to reorder directly also helps.</li>
+<li><strong>Read the platform agreement</strong> before you promote direct ordering to app customers. Some contracts have rules about it.</li>
+<li><strong>Track both.</strong> Know, per month, how many orders came from the apps, the phone, WhatsApp and the website.</li>
+</ol>
+
+<h2>Moment 4: Be remembered (reviews and replies)</h2>
+<p>Google's own guidance gives the rules:</p>
+<ul>
+<li>You can ask guests to leave a review by link or QR code. Reviewers need a Google Account, which does not have to be Gmail.</li>
+<li>Offering a discount or a free item in exchange for reviews is prohibited. A free dessert for a five-star review breaks the rule.</li>
+<li>Replies should be professional, short and not promotional, with no private information.</li>
+</ul>
+<p>In practice:</p>
+<ul>
+<li>Place a small QR card on the bill folder or at the counter. Train staff to say one sentence: "If you enjoyed your meal, we would love a review."</li>
+<li>Ask every table, not only the ones that look happy.</li>
+<li>Reply to every review in the language it was written. For a complaint, apologise, say you will look into it, and invite them to contact you by phone.</li>
+<li>If a review breaks Google's policies, flag it. Do not argue with the reviewer in public.</li>
+</ul>
+<p>For a deeper system, read our <a href="/blog/google-reviews-pakistan-staff-first-plan">staff-first review plan</a>. It was written for Pakistan, but the team routine works anywhere.</p>
+
+<h2>Make your facts easy for AI to repeat</h2>
+<p>Guests now also ask AI tools things like "where can I eat late in Dammam?". We cannot promise any assistant will name you, but we can make your facts clear and consistent:</p>
+<ul>
+<li>Use the same name, address, phone, hours and menu links on Google, your website, Instagram and every directory.</li>
+<li>Answer common questions in plain text on a page, in Arabic and English.</li>
+<li>Once a month, ask an AI tool 20 or so questions about restaurants like yours in your area. Save the answers in a dated sheet, and fix any wrong facts at the source.</li>
+</ul>
+<p>More on this in our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a>.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>A menu that exists only as a photo or PDF, with no labels.</li>
+<li>Different prices or items on Google, the apps and your own channels.</li>
+<li>Keywords stuffed into the profile name.</li>
+<li>Wrong hours during Ramadan and holidays.</li>
+<li>Giving rewards for reviews, or buying reviews.</li>
+<li>Arabic pages that are machine-translated copies of English ones.</li>
+<li>Never replying to reviews, or replying with the same line every time.</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Days 1 to 3:</strong> check the name against the signboard, fix categories, hours (including holidays) and attributes, and confirm every branch.</li>
+<li><strong>Days 4 to 10:</strong> upload 25 or more real photos. Check the menu against the SFDA guide. Create one master menu.</li>
+<li><strong>Days 7 to 20:</strong> build branch pages and the Arabic and English menu pages. Add a short FAQ and restaurant markup.</li>
+<li><strong>Days 10 to 30:</strong> put QR review cards on every table or bill. Add a direct-order link. Reply to all reviews.</li>
+<li><strong>Day 30:</strong> repeat your test searches. Compare calls, direction requests and website clicks from your profile Insights against day one. Count orders by channel.</li>
+</ol>
+<p>Results vary by city, competition and how often you update. Rankings and review counts cannot be guaranteed.</p>
+
+<h2>What does it cost?</h2>
+<p>Agency pages in this market quote monthly ranges per location and promise big multiples in calls and bookings. The page we reviewed gave no data behind those figures, so we do not repeat them. A fair quote lists exactly what you get: profile set-up, pages, languages, review system, and reporting. Ask for it in writing.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/hotel-seo-saudi-arabia-direct-bookings-guide">Hotel SEO in Saudi Arabia: direct bookings guide</a></li>
+<li><a href="/blog/car-rental-auto-repair-seo-saudi-arabia">Car rental and auto repair SEO in Saudi Arabia</a></li>
+<li><a href="/blog/local-seo-doha-google-maps-guide">Local SEO and Google Maps guide</a></li>
+</ul>
+
+<h2>Need help with your restaurant's Google profile and menu pages?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan and the Gulf on local SEO, Google Business Profile, websites and ads. We do not have an office in Saudi Arabia, we are not lawyers, and we do not guarantee rankings. We can audit your profile, plan your menu pages in Arabic and English, and set up a review routine that follows Google's rules. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/7035772" rel="noopener" target="_blank">Google Business Profile Help: Tips to get more Google reviews</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-enforces-new-menu-rules-to-flag-salt-caffeine-and-calorie-burn-1.500183654" rel="noopener" target="_blank">Gulf News: Saudi Arabia enforces new menu rules</a></li>
+<li><a href="https://www.saudigazette.com.sa/article/652879" rel="noopener" target="_blank">Saudi Gazette: A new flavor for Saudi restaurant meals starting July 1</a></li>
+<li><a href="https://www.sfda.gov.sa/en/node/3745904" rel="noopener" target="_blank">SFDA: new food technical regulations announcement</a></li>
+<li><a href="https://www.argaam.com/en/article/articledetail/id/1875921" rel="noopener" target="_blank">Argaam: pricing squeeze hits food delivery apps</a></li>
+<li><a href="https://rankrushksa.com/industries/restaurants-food-beverage/seo/index.html" rel="noopener" target="_blank">RankRush: restaurant SEO in Saudi Arabia (agency page)</a></li>
+</ul>
+`,
+  },
+    {
     slug: "clinic-seo-saudi-arabia-patient-first-google-guide",
     title: "Clinic SEO in Saudi Arabia: Patient-First Google Guide",
     excerpt: "How a Saudi clinic gets found on Google Maps and in Arabic search: clinic profile vs doctor profiles, compliant website pages, medical review rules, and a 30-day plan. Rules first, tactics second.",

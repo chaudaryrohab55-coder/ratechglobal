@@ -1,5 +1,169 @@
 export const BLOG_POSTS = [
     {
+    slug: "home-services-seo-saudi-arabia-win-more-calls",
+    title: "Home Services SEO in Saudi Arabia: Win More Calls",
+    excerpt: "How AC, plumbing, cleaning and maintenance businesses in Saudi Arabia set up a service-area Google profile, stay on the right side of Balady permits, and answer leads fast enough to win the job. 30-day plan included.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 19, 2026",
+    readTime: "10 min",
+    image: "/images/blog-home-services-seo-saudi-arabia-win-more-calls.png",
+    tags: ["Home Services SEO","Saudi Arabia","Service Area Business","Google Business Profile","Arabic SEO","Local SEO"],
+    content: `
+<p>It is 11 pm in Riyadh in the middle of summer, and the AC has stopped. Nobody is going to read your website. They will open Google, type something like "فني تكييف الرياض" (AC technician, Riyadh), and call the first business that looks real and picks up.</p>
+<p>That is the whole game in home services: <strong>be found, look trustworthy, and answer fast.</strong> Most SEO advice covers the first one only. This guide covers all three, and it covers something special to businesses that visit customers at home: a Google profile that is set up differently from a shop's, and local permits that affect what you can say about yourself.</p>
+<p><em>This is a marketing guide, not legal advice. Where a rule comes from Google or a government page, we say where. Confirm licence and permit details with Balady or your municipality.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>You are a service-area business.</strong> If you do not serve customers at your office, hide the address and list the areas you cover.</li>
+<li><strong>Only claim areas you really serve,</strong> by city or district, not by radius.</li>
+<li><strong>Keep your paperwork in order.</strong> Saudi municipalities have a permit for staff who provide services at customers' homes.</li>
+<li><strong>Treat every call as a race.</strong> Set up phone and WhatsApp so a lead gets a reply in minutes, not hours.</li>
+<li><strong>Ask every customer for a review</strong> after the job, with a link, never with a discount.</li>
+</ul>
+
+<h2>Step 1: Set up the profile as a service-area business</h2>
+<p>Google defines a service-area business as one that visits or delivers to customers but does not serve them at its business address. Cleaning companies and plumbers are its own examples. The rules that matter:</p>
+<ul>
+<li><strong>Hide your address</strong> if customers do not come to you. Google's help page says: "If you don't serve customers at your business address, remove your address from your Business Profile."</li>
+<li><strong>List service areas by city, postal code or district.</strong> You can set up to 20. You cannot set a radius around your business.</li>
+<li><strong>Keep it realistic.</strong> Google's guidance says the overall area should not extend more than about two hours of driving from where you are based. Do not add whole countries or states.</li>
+<li><strong>One profile for the whole area.</strong> A service-area business can have only one profile for the area it serves. Do not make a separate profile for every city.</li>
+<li><strong>Hybrid businesses</strong> that also receive customers at a shop with permanent signage can show that address and add a service area.</li>
+</ul>
+<p>Do not use a fake address, a virtual office or a mailbox to look "local" in another city. Google's guidelines say mailboxes at remote locations are not acceptable. It can get the profile suspended, and a suspended profile means no calls.</p>
+
+<h2>Step 2: Pass verification the first time</h2>
+<p>Google may ask service-area businesses to verify with a video. Its page lists what the video must show:</p>
+<ul>
+<li><strong>Where you operate:</strong> street signs or landmarks near your base. A home-based business can film landmarks and signs in its immediate neighbourhood.</li>
+<li><strong>That the business exists:</strong> your tools, equipment, branded clothing or business cards.</li>
+<li><strong>That you manage it:</strong> either show yourself doing a job or opening a business-only asset such as a branded van, or show a business document (a permit, invoice or utility bill) matching the profile name.</li>
+</ul>
+<p>The video must be at least 30 seconds, one unedited take, filmed live on a mobile phone through your Business Profile. It must not show bank, tax or ID numbers, or other people's faces. Plan it before you press record, and make sure the business name on your van, uniform and document matches the profile name.</p>
+
+<h2>Step 3: Name, category and services</h2>
+<ul>
+<li><strong>Name:</strong> exactly as on your licence, van and invoices. No keywords, no city, no "24 hours" in the name.</li>
+<li><strong>Primary category:</strong> the most specific one that is true (for example an air conditioning repair service, a plumber, an electrician, or a house cleaning service). Check the exact names in your dashboard.</li>
+<li><strong>Secondary categories:</strong> only for services you really offer.</li>
+<li><strong>Services:</strong> add each job separately (AC repair, AC cleaning, installation, leak detection) with a short, honest description.</li>
+<li><strong>Hours:</strong> if you really do take emergency calls late at night, say so. If not, do not.</li>
+</ul>
+
+<h2>Step 4: Know the permit rules before you advertise</h2>
+<p>Customers in Saudi Arabia can and do ask who is entering their home. On its Balady platform, the municipal service for issuing permits to staff who work outside the shop is called the Providing Home Services Permit. According to Balady, it lets business owners issue permits for their employees to provide home services outside the store and at multiple locations. The permits are linked to the establishment's licence, and Balady warns that if the commercial licence is cancelled, all permits linked to it are automatically revoked. (<a href="https://balady.gov.sa/en/services/providing-home-services-permit" rel="noopener" target="_blank">Balady</a>)</p>
+<p>Search snippets from Balady and the Ministry of Municipal and Rural Affairs and Housing mention requirements such as a licence that is valid for at least six months, a commercial store licence whose activity allows the permit, a limit on active permits, and documents such as a health certificate and worker details. We could not open the full requirements pages, so treat those as pointers and confirm the current list on Balady.</p>
+<h3>What this means for your marketing</h3>
+<ul>
+<li>Say you are licensed or that your technicians are permitted <strong>only if it is true</strong>, and keep the documents ready.</li>
+<li>Put your business name exactly as on the licence in your profile, website and invoices. This helps verification as well.</li>
+<li>Show uniforms and ID badges in your photos. It builds trust and it is also what Google's video asks for.</li>
+</ul>
+
+<h2>Step 5: Treat every call as a race</h2>
+<p>In emergencies, the customer calls two or three businesses and chooses whoever answers first and sounds sure. You can win that race without spending anything on ads:</p>
+<ol>
+<li><strong>One number that someone always answers,</strong> and the same number everywhere.</li>
+<li><strong>WhatsApp Business</strong> with a greeting message and quick replies. A good first reply asks for three things: the fault, the district, and a photo. For example: <em>"السلام عليكم، شكراً لتواصلكم. ما نوع العطل وفي أي حي؟ يمكنكم إرسال صورة."</em> (Peace be upon you, thank you for contacting us. What is the fault and in which district? You can send a photo.)</li>
+<li><strong>A callback rule for missed calls:</strong> any missed call gets a call back or a message within a short time that you set and keep.</li>
+<li><strong>Say what the visit costs.</strong> If you charge an inspection fee, say so in the profile description and on the website. Do not quote a price you will not honour.</li>
+<li><strong>Log every lead</strong> in a simple sheet: date, source (map, call, WhatsApp), area, job, won or lost. In a month you will know where your jobs come from.</li>
+</ol>
+<p>We do not quote a statistic on how fast is fast enough, because we have no reliable source for one. Measure your own response time and improve it.</p>
+
+<h2>Step 6: Build pages that match how people search</h2>
+<p>People search by service and place, in Arabic and English. Test these on your own phone and see who appears:</p>
+<table>
+<thead><tr><th>Arabic example</th><th>Meaning</th><th>What we expect to see</th></tr></thead>
+<tbody>
+<tr><td>فني تكييف الرياض</td><td>AC technician, Riyadh</td><td>Map results first</td></tr>
+<tr><td>صيانة مكيفات جدة</td><td>AC maintenance, Jeddah</td><td>Map results, marketplaces, listings</td></tr>
+<tr><td>شركة تنظيف منازل الدمام</td><td>House cleaning company, Dammam</td><td>Map results, marketplaces</td></tr>
+<tr><td>كشف تسربات المياه الرياض</td><td>Water leak detection, Riyadh</td><td>Map results, classified ads</td></tr>
+<tr><td>سباك قريب مني</td><td>Plumber near me</td><td>Map results, based on location</td></tr>
+</tbody>
+</table>
+<p>The third column is our expectation, not measured data. In our own search for this niche, we saw marketplace pages (such as Urban Company's Riyadh pages) and classified ad listings (such as Mourjan) alongside agency pages. You compete with them by being a verified local business with real reviews and clear pages.</p>
+<ul>
+<li><strong>One page per service</strong> (AC repair, AC cleaning, installation, leak detection), written in Arabic first and English second.</li>
+<li><strong>City pages only where you really work</strong> and where you have something specific to say: districts covered, typical jobs, response time. Avoid 30 near-identical pages with only the city name changed.</li>
+<li><strong>A clear contact block</strong> on every page: call button, WhatsApp button, service areas, hours.</li>
+<li><strong>Real photos</strong> of your team, van and work. Avoid stock images.</li>
+<li><strong>A short FAQ:</strong> which districts you serve, what the visit costs, how fast you come, whether you give a warranty (only if you do).</li>
+</ul>
+
+<h2>Step 7: Reviews and trust</h2>
+<p>Google's guidance: you can ask customers for reviews by link or QR code, rewards such as discounts or free service for reviews are prohibited, and replies should be short, professional and not promotional.</p>
+<ul>
+<li><strong>Ask at the right moment:</strong> when the job is finished and the customer is happy, the technician says one sentence and your office sends the review link on WhatsApp.</li>
+<li><strong>Ask every customer,</strong> not just the happy ones.</li>
+<li><strong>Reply to every review</strong> in the same language. For a complaint, apologise, say you will look into it, and move the details to a call.</li>
+<li><strong>Photos help.</strong> Customers can add them. Your own before-and-after photos belong on your profile and website.</li>
+<li><strong>Do not post fake reviews</strong> and do not trade reviews with other businesses. If a competitor leaves a fake one, flag it.</li>
+</ul>
+<p>For a team routine you can reuse, see our <a href="/blog/google-reviews-pakistan-staff-first-plan">staff-first review plan</a>. It was written for Pakistan, but the habit works anywhere.</p>
+
+<h2>Make your facts easy for AI to repeat</h2>
+<p>Customers also ask assistants things like "who can fix my AC tonight in Jeddah?". We cannot promise any assistant will recommend you. We can make your facts clear and consistent:</p>
+<ul>
+<li>Use the same name, phone, service areas and hours on Google, your website and your social profiles.</li>
+<li>Put answers in plain text on your pages, in Arabic and English.</li>
+<li>Once a month, ask an AI tool about 20 questions customers might ask in your city. Save the answers in a dated sheet and fix any wrong facts at the source.</li>
+</ul>
+<p>More in our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a>.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>A shop or home address shown on a profile when customers never visit it.</li>
+<li>One profile per city for the same business.</li>
+<li>Keywords or city names in the profile name.</li>
+<li>Claiming districts you do not cover.</li>
+<li>Late-night hours listed, but nobody answers.</li>
+<li>A website with 30 copy-pasted city pages.</li>
+<li>Offering discounts for reviews.</li>
+<li>Saying "licensed" without the paperwork to back it up.</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Days 1 to 3:</strong> match the name to your licence. Fix categories. Hide the address if needed and set service areas by city or district. Confirm hours.</li>
+<li><strong>Days 3 to 7:</strong> verify, with the video if asked. Add all services. Upload real photos of team, van and work.</li>
+<li><strong>Days 4 to 10:</strong> set up WhatsApp Business with a greeting and quick replies. Agree a missed-call rule. Start the lead sheet.</li>
+<li><strong>Days 7 to 20:</strong> build service pages in Arabic and English, a contact block, and a short FAQ.</li>
+<li><strong>Days 10 to 30:</strong> ask every finished job for a review. Reply to all reviews.</li>
+<li><strong>Day 30:</strong> repeat your test searches. Compare calls, WhatsApp chats and direction requests with day one. Check which source produced won jobs.</li>
+</ol>
+<p>Results vary by city, season and competition. Rankings and lead counts cannot be guaranteed.</p>
+
+<h2>What does it cost?</h2>
+<p>Agency pages in this market quote monthly packages and promise big increases in calls, but the pages we reviewed gave no data to back them. We do not repeat any figures. Ask any agency for a written list of what you get: profile set-up, pages, languages, review system and reporting.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/car-rental-auto-repair-seo-saudi-arabia">Car rental and auto repair SEO in Saudi Arabia</a></li>
+<li><a href="/blog/restaurant-seo-saudi-arabia-maps-menus-orders">Restaurant SEO in Saudi Arabia</a></li>
+<li><a href="/blog/local-seo-doha-google-maps-guide">Local SEO and Google Maps guide</a></li>
+</ul>
+
+<h2>Need help with your service-area profile and pages?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan and the Gulf on local SEO, Google Business Profile, websites and ads. We do not have an office in Saudi Arabia, we are not lawyers, and we do not guarantee rankings. We can audit your profile, plan your pages in Arabic and English, and set up a lead and review routine. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9157481" rel="noopener" target="_blank">Google Business Profile Help: Manage your service areas</a></li>
+<li><a href="https://support.google.com/business/answer/14271705" rel="noopener" target="_blank">Google Business Profile Help: Verify with a video recording</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/7035772" rel="noopener" target="_blank">Google Business Profile Help: Tips to get more Google reviews</a></li>
+<li><a href="https://balady.gov.sa/en/services/providing-home-services-permit" rel="noopener" target="_blank">Balady: Providing Home Services Permit</a></li>
+<li><a href="https://momah.gov.sa/en/e-services/domestic-services-provision" rel="noopener" target="_blank">Ministry of Municipal and Rural Affairs and Housing: domestic services provision</a></li>
+<li><a href="https://seostuffing.pages.dev/blog/beginners-guide-local-seo-service-based-businesses/" rel="noopener" target="_blank">Beginner's guide to local SEO for service-based businesses (agency blog)</a></li>
+<li><a href="https://urbancompany.com/riyadh-ac-service-repair" rel="noopener" target="_blank">Urban Company: AC cleaning and repair in Riyadh (marketplace page)</a></li>
+</ul>
+`,
+  },
+    {
     slug: "restaurant-seo-saudi-arabia-maps-menus-orders",
     title: "Restaurant SEO in Saudi Arabia: Maps, Menus, Orders",
     excerpt: "How a Saudi restaurant gets found on Google Maps, keeps its online menu compliant with the SFDA labelling rules, and wins repeat orders without living on delivery apps. Practical steps and a 30-day plan.",

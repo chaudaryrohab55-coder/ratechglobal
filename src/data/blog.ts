@@ -1,5 +1,186 @@
 export const BLOG_POSTS = [
     {
+    slug: "salon-spa-seo-saudi-arabia-privacy-first-guide",
+    title: "Salon and Spa SEO in Saudi Arabia: Privacy-First Guide",
+    excerpt: "How Saudi salons and spas get found on Google Maps and in Arabic search without breaking privacy, consent or advertising rules: profile set-up, safe photos, WhatsApp booking, reviews and a 30-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 20, 2026",
+    readTime: "11 min",
+    image: "/images/blog-salon-spa-seo-saudi-arabia-privacy-first-guide.png",
+    tags: ["Salon SEO","Spa Marketing","Saudi Arabia","Google Business Profile","Arabic SEO","Local SEO"],
+    content: `
+<p>A woman in Riyadh looking for a salon for a wedding week does not start with prices. She starts with photos. Is it clean? Is it calm? Does it look like my kind of place? Then she checks the reviews, and then she sends a WhatsApp message.</p>
+<p>Photos matter more in this niche than almost anywhere else, and that is where Saudi salons and spas can get into trouble. What you show, who you show, and what you claim are all shaped by privacy, consent and advertising rules. So this guide runs in a different order from most. <strong>We start with the privacy line,</strong> then build your Google profile, photos, pages, booking and reviews inside it.</p>
+<p><em>This is a marketing guide, not legal advice. Where a rule comes from a regulator, a law firm or a news report, we say where. Confirm the details with your municipality (Balady), SDAIA or a Saudi lawyer before you publish.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Photos of people need consent.</strong> Under the Personal Data Protection Law (PDPL), photos and videos of an individual are personal data.</li>
+<li><strong>Never post camera footage.</strong> Security cameras are not allowed inside salons, and publishing recordings in breach of the rules is penalised.</li>
+<li><strong>Stay on the beauty side of the line.</strong> A salon's services are for beauty purposes, without health or medical claims.</li>
+<li><strong>Show the place, the work and the hygiene,</strong> not the clients.</li>
+<li><strong>Use WhatsApp for booking,</strong> and ask for reviews without rewards.</li>
+</ul>
+
+<h2>Step 0: Know where the privacy line is</h2>
+<h3>1. Cameras and footage</h3>
+<p>Press reports on Saudi Arabia's surveillance-camera regulations say that security cameras may not be installed in locations including changing rooms, toilets, salons and women's clubs. The same reports say that transmitting or publishing recordings in violation of the law can be fined up to SR 20,000, according to a paraphrase in Gulf News. (<a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-cameras-in-medical-examination-facilities-changing-rooms-womens-clubs-1.91112870" rel="noopener" target="_blank">Gulf News</a>, <a href="https://saudigazette.com.sa/article/625778" rel="noopener" target="_blank">Saudi Gazette</a>)</p>
+<p><strong>What this means for marketing:</strong> never use camera clips as content, and never film in changing or treatment areas.</p>
+
+<h3>2. Photos and videos of clients and staff</h3>
+<p>The PDPL came into force on 14 September 2023 and became fully enforceable on 14 September 2024. It lists photos and videos of an individual as personal data, and consent is its main legal basis for processing it. SDAIA supervises it, and one compliance firm reports that its violation-review committees began imposing penalties in 2025. (<a href="https://securiti.ai/saudi-arabia-personal-data-protection-law" rel="noopener" target="_blank">Securiti</a>, <a href="https://me-insights.bakermckenzie.com/?p=942" rel="noopener" target="_blank">Baker McKenzie</a>)</p>
+<p><strong>What this means for marketing:</strong></p>
+<ul>
+<li>Get <strong>written consent</strong> before you post any photo or video of a client or staff member, even a partial one.</li>
+<li>Say exactly where it will be used (website, Instagram, Google profile) and that she can withdraw consent at any time.</li>
+<li>Keep a simple record: name, date, what was agreed. Delete the image if consent is withdrawn.</li>
+<li>Do not tag clients. Do not use a client's face as an advertisement without a clear, separate agreement.</li>
+</ul>
+<p>A short wording to start from (have a lawyer review it): <em>"I agree that [salon name] may use photos of my hair, nails or makeup look (without my face) on its website, Instagram and Google profile. I can withdraw this agreement at any time by contacting [phone number]."</em></p>
+
+<h3>3. Beauty, not medical</h3>
+<p>According to the Monsha'at store operation manual for women's beauty salons, the services provided are for beauty purposes and do not include any claims related to health or medical benefits. A 2015 Saudi Gazette report on the ministry's executive rules adds that customers should know the difference between a beauty salon and a clinic. (<a href="https://monshaat.gov.sa/en/guide/6520/7165/6535" rel="noopener" target="_blank">Monsha'at</a>, <a href="https://saudigazette.com.sa/article/144941" rel="noopener" target="_blank">Saudi Gazette</a>)</p>
+<p><strong>What this means for marketing:</strong> avoid words like "treats", "cures", "medical-grade" or any promise about skin conditions or hair loss. If you offer medical aesthetics, they belong in a licensed clinic. See our <a href="/blog/clinic-seo-saudi-arabia-patient-first-google-guide">clinic SEO guide</a> for how clinics handle regulators.</p>
+
+<h3>4. Products</h3>
+<p>The same Monsha'at manual says that when you advertise beauty products and tools in the media, the product must meet the Saudi Food and Drug Authority's requirements. Do not promote a product you cannot show is approved. (<a href="https://monshaat.gov.sa/en/guide/6520/7165/6535" rel="noopener" target="_blank">Monsha'at</a>)</p>
+
+<h3>5. Creators and influencers</h3>
+<p>Gulf News reports that the Saudi Ministry of Commerce said commercial advertisements featuring influencers, whether residents or visitors, must be properly licensed. The "Mouathaq" licence is issued by the General Authority for Media Regulation. If you pay a creator to promote your salon, ask to see their licence first. (<a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-tightens-rules-on-influencer-ads-with-mandatory-licensing-1.1733131320843" rel="noopener" target="_blank">Gulf News</a>)</p>
+
+<h3>6. Home visits</h3>
+<p>If you send staff to customers' homes, a Saudi Gazette report from 2022 says women staff at grooming centres must hold a professional certificate to offer services at home. Balady also has a Providing Home Services Permit for staff who work outside the shop. See our <a href="/blog/home-services-seo-saudi-arabia-win-more-calls">home services guide</a> for how that works with Google. (<a href="https://www.saudigazette.com.sa/article/623582" rel="noopener" target="_blank">Saudi Gazette</a>)</p>
+
+<p>One more point. The detailed 2024 implementing rules for women's beauty activities are published by the Ministry of Municipalities and Housing on Balady. We could not open the full document, so we have not listed its detailed provisions. Read the current version before you plan your signage, windows and photography.</p>
+
+<h2>Step 1: Set up your Google profile</h2>
+<ul>
+<li><strong>Name:</strong> exactly as on your signboard and licence. Google does not allow extra keywords, slogans or details such as "Best Salon in Jeddah" in the name.</li>
+<li><strong>Primary category:</strong> the most specific one that is true, such as a beauty salon, hair salon, nail salon or day spa. Check the exact names in your dashboard. Choose secondary categories only for services you really offer.</li>
+<li><strong>Address and hours:</strong> make sure the pin is on your entrance. Set special hours for Ramadan, Eid and the wedding season if they change.</li>
+<li><strong>Services:</strong> add each service separately with a short, honest description. Add prices only if they are fixed and true.</li>
+<li><strong>Attributes:</strong> tick only what is true.</li>
+<li><strong>Contact:</strong> one phone number, and a WhatsApp number that someone checks. Both should match your website and Instagram.</li>
+<li><strong>One profile per branch,</strong> each with its own address, phone and hours.</li>
+</ul>
+
+<h2>Step 2: Photos that sell without exposing anyone</h2>
+<p>Google profiles with real photos build trust. Here is a list that works inside the privacy line above:</p>
+<ul>
+<li>The signboard and entrance, from outside, without people in the frame.</li>
+<li>Reception, waiting area and empty stations.</li>
+<li>The tools and sterilisation corner. Gulf News reports that salons are now required to provide sterilisation devices to sanitise tools after each use, so showing this is both a trust signal and a fact. (<a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-tightens-barbershop-regulations-1.1731145761390" rel="noopener" target="_blank">Gulf News</a>)</li>
+<li>Product shelves, and your price board if you have one.</li>
+<li>Work shots with consent: nails, hair from behind, makeup looks on a consenting model.</li>
+<li>Staff photos only with written consent. Hands-at-work shots are a good alternative.</li>
+</ul>
+<p>Do not include: clients in the background, mirrors that reflect faces, treatment rooms with clients, camera footage, or any before-and-after without a signed consent line. Use descriptive file names such as "bridal-makeup-riyadh-salon.jpg" before uploading.</p>
+
+<h2>Step 3: Think the way she searches</h2>
+<p>Customers search in Arabic and English, by service and place. Test these on your phone and note who appears:</p>
+<table>
+<thead><tr><th>Arabic example</th><th>Meaning</th><th>What we expect to see</th></tr></thead>
+<tbody>
+<tr><td>صالون نسائي الرياض</td><td>Women's salon, Riyadh</td><td>Map results first</td></tr>
+<tr><td>مكياج عروس الدمام</td><td>Bridal makeup, Dammam</td><td>Map results, Instagram pages</td></tr>
+<tr><td>سبا نسائي الخبر</td><td>Women's spa, Khobar</td><td>Map results first</td></tr>
+<tr><td>مشغل نسائي جدة</td><td>Women's salon, Jeddah</td><td>Map results, listings</td></tr>
+<tr><td>حلاق رجالي قريب مني</td><td>Men's barber near me</td><td>Map results, based on location</td></tr>
+</tbody>
+</table>
+<p>The third column is our expectation, not measured data. Run these searches and save what you see.</p>
+<ul>
+<li><strong>One page per main service,</strong> such as bridal packages, hair, nails and spa, in Arabic first and English second.</li>
+<li><strong>One page per branch</strong> with the address, map, phone, hours and a booking button.</li>
+<li><strong>A short FAQ:</strong> how to book, deposit and cancellation rules (only if you have them), what to bring, whether children are allowed, and where to park. Answer only what is true.</li>
+<li><strong>Real photos,</strong> following the list in Step 2.</li>
+</ul>
+
+<h2>Step 4: Booking through WhatsApp</h2>
+<ol>
+<li>Use WhatsApp Business with a greeting and quick replies. A good first reply asks for two things, the service and the preferred date. For example: <em>"أهلاً بكم، شكراً لتواصلكم. ما الخدمة المطلوبة وما التاريخ المناسب؟"</em> (Welcome, thank you for contacting us. Which service do you need, and what date suits you?)</li>
+<li>State your cancellation and deposit rules in writing before you confirm.</li>
+<li>Collect the minimum: a name and a number. Tell the customer why you are collecting them. Under the PDPL, personal data should be used only for the purpose it was collected for.</li>
+<li>Reply to missed calls with a message within a short time you set and keep.</li>
+<li>Log each booking source (map, call, WhatsApp, Instagram) in a simple sheet so you can see what works.</li>
+</ol>
+
+<h2>Step 5: Reviews, without exposing the client</h2>
+<p>Google's guidance says you can ask for reviews with a link or QR code, rewards such as discounts or free services for reviews are prohibited, and replies should be short, professional and free of private information.</p>
+<ul>
+<li>Ask at the end of the visit, with a small QR card at the desk and one friendly sentence from the receptionist.</li>
+<li>Ask every client, not only the ones who seem happy.</li>
+<li>Reply to every review. In your reply, do not mention the service she had, who served her, or that she was a client. Say thank you, and invite her back.</li>
+<li>For a complaint, apologise and move the conversation to a phone call or WhatsApp. Do not argue in public.</li>
+</ul>
+<p>For a routine your whole team can follow, see our <a href="/blog/google-reviews-pakistan-staff-first-plan">staff-first review plan</a>.</p>
+
+<h2>Step 6: Social media and creators</h2>
+<p>Instagram and Snapchat are where many customers see your work. One Saudi agency page says Saudi women aged 22 to 45 use Snapchat heavily for beauty discovery, but it gives no source for the figure. Ask your own clients where they found you, and put your effort there.</p>
+<ul>
+<li>Post your work with the same consent rules as above.</li>
+<li>Do not link to a medical claim, a cure or a guarantee.</li>
+<li>If you work with a creator, check their licence and mark the post as an advertisement.</li>
+</ul>
+
+<h2>Make your facts easy for AI to repeat</h2>
+<p>Customers also ask AI tools things like "where can I find a women's salon in Jeddah with bridal packages?". We cannot promise that any assistant will recommend you. We can make your facts clear and consistent: the same name, address, phone, hours and services on Google, your website and your social pages; plain-text answers on your pages in Arabic and English; and a monthly check where you ask an AI tool 20 or so questions about salons in your area and save the answers. Fix wrong facts at the source. More in our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a>.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Posting a client's photo without written consent.</li>
+<li>Using camera footage as content.</li>
+<li>Medical wording such as "treats", "cures" or "medical-grade".</li>
+<li>Keywords stuffed into the profile name.</li>
+<li>Wrong Ramadan, Eid or wedding-season hours.</li>
+<li>Paying an unlicensed creator.</li>
+<li>Offering discounts for reviews.</li>
+<li>Replying to a review with details of the client's service.</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<ol>
+<li><strong>Days 1 to 3:</strong> match the name to your licence and signboard. Fix categories, address pin and hours (including Ramadan and Eid).</li>
+<li><strong>Days 3 to 7:</strong> write your consent line. Check your content for medical claims and product claims.</li>
+<li><strong>Days 4 to 12:</strong> shoot and upload 25 or more privacy-safe photos. Add services and descriptions.</li>
+<li><strong>Days 7 to 20:</strong> build service pages and a branch page in Arabic and English, with a booking button and a short FAQ.</li>
+<li><strong>Days 10 to 30:</strong> set up WhatsApp Business quick replies and a lead log. Put a QR card at the desk. Reply to every review.</li>
+<li><strong>Day 30:</strong> repeat your test searches. Compare calls, WhatsApp chats and direction requests with day one.</li>
+</ol>
+<p>Results vary by city, season and competition. Rankings and booking numbers cannot be guaranteed.</p>
+
+<h2>What does it cost?</h2>
+<p>One agency page for Saudi beauty businesses quotes a monthly range per location and promises multiples of bookings, but it cites no data for the figures. We do not repeat them. Ask any agency for a written list of what you get: profile set-up, pages, languages, booking and review routine, and reporting.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/clinic-seo-saudi-arabia-patient-first-google-guide">Clinic SEO in Saudi Arabia: patient-first Google guide</a></li>
+<li><a href="/blog/home-services-seo-saudi-arabia-win-more-calls">Home services SEO in Saudi Arabia</a></li>
+<li><a href="/blog/restaurant-seo-saudi-arabia-maps-menus-orders">Restaurant SEO in Saudi Arabia</a></li>
+</ul>
+
+<h2>Need help with your salon's Google profile and pages?</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab, working with businesses in Pakistan and the Gulf on local SEO, Google Business Profile, websites and ads. We do not have an office in Saudi Arabia, we are not lawyers, and we do not guarantee rankings. We can audit your profile, plan your pages in Arabic and English, and set up a booking and review routine that respects privacy. <a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/7035772" rel="noopener" target="_blank">Google Business Profile Help: Tips to get more Google reviews</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-bans-cameras-in-medical-examination-facilities-changing-rooms-womens-clubs-1.91112870" rel="noopener" target="_blank">Gulf News: Saudi Arabia bans cameras in medical examination facilities, changing rooms, women's clubs</a></li>
+<li><a href="https://saudigazette.com.sa/article/625778" rel="noopener" target="_blank">Saudi Gazette: Ban on installing cameras in medical checkup rooms, salons and women's clubs</a></li>
+<li><a href="https://securiti.ai/saudi-arabia-personal-data-protection-law" rel="noopener" target="_blank">Securiti: Understanding Saudi Arabia's PDPL</a></li>
+<li><a href="https://me-insights.bakermckenzie.com/?p=942" rel="noopener" target="_blank">Baker McKenzie: Saudi PDPL overview</a></li>
+<li><a href="https://monshaat.gov.sa/en/guide/6520/7165/6535" rel="noopener" target="_blank">Monsha'at: Store operation manual for women's beauty salons</a></li>
+<li><a href="https://saudigazette.com.sa/article/144941" rel="noopener" target="_blank">Saudi Gazette: Ministry issues executive rules for beauty sector (2015)</a></li>
+<li><a href="https://www.saudigazette.com.sa/article/623582" rel="noopener" target="_blank">Saudi Gazette: Professional certificate required for women's grooming services at home (2022)</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-tightens-rules-on-influencer-ads-with-mandatory-licensing-1.1733131320843" rel="noopener" target="_blank">Gulf News: Saudi Arabia tightens rules on influencer ads</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-tightens-barbershop-regulations-1.1731145761390" rel="noopener" target="_blank">Gulf News: Saudi Arabia tightens barbershop regulations</a></li>
+<li><a href="https://rankrushksa.com/industries/beauty-salons-spas/index.html" rel="noopener" target="_blank">RankRush: digital marketing for beauty, salons and spas in Saudi Arabia (agency page)</a></li>
+</ul>
+`,
+  },
+    {
     slug: "home-services-seo-saudi-arabia-win-more-calls",
     title: "Home Services SEO in Saudi Arabia: Win More Calls",
     excerpt: "How AC, plumbing, cleaning and maintenance businesses in Saudi Arabia set up a service-area Google profile, stay on the right side of Balady permits, and answer leads fast enough to win the job. 30-day plan included.",

@@ -30,8 +30,8 @@ export const SERVICES: Service[] = [
     features: ["Audience Research","Ad Creative Design","Campaign Setup","A/B Testing","Retargeting","Pixel Setup","Catalog Ads","Weekly Reports"],
     color: "from-red-500 to-rose-700",
     basePrice: 399,
-    pricePkr: 15000,
-    priceUsd: 54,
+    pricePkr: 25000,
+    priceUsd: 98,
     results: "ROI-focused campaigns",
   },
   {

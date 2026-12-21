@@ -1,5 +1,168 @@
 export const BLOG_POSTS = [
     {
+    slug: "first-10-google-reviews-pakistan-new-business-plan",
+    title: "First 10 Google Reviews in Pakistan: New Business Plan",
+    excerpt: "A new shop, clinic or service with zero Google reviews? A 30-day plan for getting your first 10 honest reviews in Pakistan, built around Google's April 2026 review rules, with WhatsApp messages in Roman Urdu and English.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 21, 2026",
+    readTime: "10 min",
+    image: "/images/blog-first-10-google-reviews-pakistan-new-business-plan.png",
+    tags: ["Google Reviews","New Business","Pakistan","Google Business Profile","Local SEO","Reputation"],
+    content: `
+<p>You open a new shop in Sahiwal, or a clinic in Faisalabad, or start a home service in Lahore. Someone hears about you and searches your name on Google. They find your profile, and under the name it says: <strong>no reviews</strong>.</p>
+<p>That does not mean you are bad. It means the visitor has nothing to go on. So the first reviews matter more than the next hundred, because they are the ones that turn a stranger into a caller. This guide is a plan for getting your first 10 <em>honest</em> reviews, and it starts with something most guides skip: <strong>Google changed its review rules in April 2026</strong>, and some very common tips are now against them.</p>
+<p><em>This is a marketing guide, not legal advice. The rules below come from Google's own help pages, which we link at the end. Google can change them, so read the current page before you build a process.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Get the profile ready first.</strong> Reviews go to a verified, complete profile.</li>
+<li><strong>Only real customers can review you.</strong> Not staff, not friends who never bought anything.</li>
+<li><strong>Ask every customer the same way.</strong> Do not pick only the ones you think will say five stars.</li>
+<li><strong>Do not set review quotas for staff</strong> and do not ask anyone to mention a staff member by name. Google added both to its policy on 17 April 2026.</li>
+<li><strong>Send the link after the visit,</strong> on WhatsApp, instead of pressuring people at the counter.</li>
+<li><strong>Ten is our working goal, not a Google rule.</strong> Google has no "magic number".</li>
+</ul>
+
+<h2>What changed in April 2026, in plain words</h2>
+<p>On 16 April 2026, Google announced new protections for businesses on Maps. Its post said people shared over 1 billion reviews in 2025, and it described faster action against review scams and a pause on new reviews when a profile gets a sudden spike of spam. A day later, as reported by Search Engine Roundtable, Google added two lines to its prohibited and restricted content policy. Merchants must not request that staff:</p>
+<ul>
+<li>solicit a certain number of reviews, or</li>
+<li>solicit reviews that include specific content, including content that identifies a staff member.</li>
+</ul>
+<p>These sit next to rules that were already there: no incentives such as payment, discounts or free goods, no discouraging negative reviews or selectively asking for positive ones, and no requiring or pressuring people to review while they are on your premises. Google still allows you to ask for content that represents a genuine experience, as long as you do not try to influence the rating or what the review says.</p>
+<table>
+<tr><th>Common tip</th><th>Safer version</th></tr>
+<tr><td>"Tell staff to collect 5 reviews this week."</td><td>Give everyone the same simple habit: every customer gets the same invitation. No numbers set for staff.</td></tr>
+<tr><td>"Ask the customer to mention your name."</td><td>Customers may name anyone in their own words. You do not ask for it.</td></tr>
+<tr><td>"Ask only the happy ones."</td><td>Ask every customer in the same way. Google lists selectively soliciting positive reviews as not allowed.</td></tr>
+<tr><td>"Ask while they are standing at the counter."</td><td>Give the link or QR code, then follow up on WhatsApp later. Do not stand and wait.</td></tr>
+<tr><td>"Give a discount for a 5-star review."</td><td>Never. Any incentive for any review is not allowed.</td></tr>
+</table>
+
+<h2>Step 0: Get your profile ready before you ask anyone</h2>
+<p>A visitor who clicks your profile and sees a wrong phone number, no photos and no hours will not review you, and will not call you either. Before asking for a single review:</p>
+<ul>
+<li><strong>Verify the profile.</strong> Google decides which verification methods you see. Where it is offered, video verification works for storefront, service-area and hybrid businesses. Google's page says that if your business has no permanent on-site signage, you should list it as a service-area business instead of a storefront.</li>
+<li><strong>Use your real name</strong> as it appears on your signboard, and pick the category that says what you are.</li>
+<li><strong>Add real photos,</strong> opening hours, phone number and a short description.</li>
+<li><strong>Test the review link yourself.</strong> Open it on a phone and check it lands on your profile. Do not post a review on your own business.</li>
+</ul>
+
+<h2>Step 1: Work out who can honestly review you</h2>
+<p>For a new business, this is the real bottleneck. Google wants reviews that come from a genuine experience, so your first 10 must come from people who actually bought from you or used your service.</p>
+<p><strong>Good first sources:</strong></p>
+<ul>
+<li>Customers from your first weeks, including soft-launch or trial customers.</li>
+<li>People you served before you formally opened, if they really used your service.</li>
+<li>Online or WhatsApp customers after their order arrives.</li>
+<li>Repeat customers, who often know you best.</li>
+</ul>
+<p><strong>Not valid sources:</strong></p>
+<ul>
+<li><strong>Your staff.</strong> Google's policy lists content based on a conflict of interest as a violation, and gives current or former employment and contractual relationships as examples.</li>
+<li><strong>Family and friends who never used your service.</strong> A favour is not an experience.</li>
+<li><strong>"Review packages" sold on Facebook or WhatsApp.</strong> Paid reviews are against Google's rules and can put your profile at risk.</li>
+</ul>
+
+<h2>Step 2: Keep a simple customer log</h2>
+<p>You cannot invite customers you did not record. A notebook or a free spreadsheet is enough. Record:</p>
+<ul>
+<li>the date,</li>
+<li>the customer's first name,</li>
+<li>a WhatsApp number, only if the customer is happy to be contacted,</li>
+<li>what they bought or what service you did.</li>
+</ul>
+<p>Keep this list private and use it only for what the customer expects, like order updates and a thank-you message. Do not share or sell it.</p>
+
+<h2>Step 3: Make the link easy</h2>
+<p>Google says customers can be asked to visit a Google link or scan a QR code, and that you can create both from your profile. Two facts help in Pakistan:</p>
+<ul>
+<li>Customers must be signed in to a Google Account to leave a review. Google says they can set one up with a non-Gmail email address.</li>
+<li>Many phones are already signed in to a Google Account, so a WhatsApp link can open in one tap. If a customer is not signed in, do not push. Let them finish later.</li>
+</ul>
+<p>Put the QR code where it is easy to find, like the receipt, the delivery bag or the counter card, but treat it as an open door, not a request to review right now.</p>
+
+<h2>Step 4: Send the same invitation to every customer</h2>
+<p>Pick one message and use it for everybody. Keep it neutral: it asks for honest feedback, not for stars.</p>
+<p><strong>Roman Urdu (WhatsApp):</strong></p>
+<p>"Assalam o Alaikum [Name], [Business] ko chunne ka shukriya. Agar aap chahein to apna tajurba Google par share kar sakte hain, is se naye customers ko faisla karne mein madad milti hai. Link: [link]"</p>
+<p><strong>English (WhatsApp):</strong></p>
+<p>"Hello [Name], thank you for choosing [Business]. If you would like to share your experience on Google, it helps other customers decide. Link: [link]"</p>
+<p>Notice what is <strong>not</strong> in these messages: no star rating, no suggested words, no staff name, no discount, and no "only if you liked it".</p>
+<p><strong>Who sends it?</strong> The owner, or whoever already messages customers about orders. The goal is one consistent habit, not a target number for a person.</p>
+
+<h2>Step 5: Time it well, and do not rush</h2>
+<ul>
+<li><strong>Send after the experience is complete:</strong> after the order arrives, after the treatment or service is finished, or a day later.</li>
+<li><strong>Do not send everything in one burst.</strong> Invite customers as they come. Google does not publish how it screens reviews, but some review-software vendors say new profiles get closer filtering. Treat that as a reason to be steady, not as a fact about Google.</li>
+<li><strong>Ask once.</strong> If there is no reply, leave it. Do not chase.</li>
+<li><strong>If a real review vanishes,</strong> do not ask the customer to post it again and again. Use Google's help channels for your profile.</li>
+</ul>
+
+<h2>How many customers will you need? A rough sum</h2>
+<p>Ten reviews takes more customers than ten. This table is <strong>our own arithmetic with assumed rates, not measured data</strong>. Your real response rate will be different, so track your own.</p>
+<table>
+<tr><th>If this share of invited customers reviews</th><th>Customers you need to invite for 10 reviews</th></tr>
+<tr><td>1 in 10</td><td>100</td></tr>
+<tr><td>1 in 5</td><td>50</td></tr>
+<tr><td>1 in 3</td><td>30</td></tr>
+</table>
+<p>A tiny shop with 5 customers a day can get there faster than a specialist clinic with 5 a week. If your volume is low, the plan still works, it just takes longer. Do not make up the gap with shortcuts.</p>
+
+<h2>Step 6: Reply to your first reviews</h2>
+<p>Google's help pages say replies should add useful information, and that you do not have to thank every reviewer publicly. For your first ten, a short, polite reply still helps visitors see that someone is looking after the profile.</p>
+<ul>
+<li>Keep it short and professional.</li>
+<li>Do not put private details about the customer in a public reply.</li>
+<li>Do not turn the reply into an advertisement.</li>
+<li>For a negative review, reply calmly, offer to fix it offline and never argue. A mix of positive and negative reviews often looks more believable than only perfect ones, which is also what Google's help page says.</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<table>
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>1 to 3</td><td>Verify the profile, check name, category, hours, phone and photos. Open the review link on a phone.</td></tr>
+<tr><td>4 to 7</td><td>Start the customer log. Write your invitation message in Urdu and English. Put the QR code on receipts or delivery packs.</td></tr>
+<tr><td>8 to 21</td><td>Invite every customer with the same message, after the experience. Reply to each new review within a day or two.</td></tr>
+<tr><td>22 to 30</td><td>Count how many you invited and how many reviewed. Fix what is slowing you down: a wrong link, a message that is too long, or a slow reply habit.</td></tr>
+</table>
+<p>If you reach 10 reviews inside 30 days, good. If not, keep going, since consistent honest asking beats a quick burst.</p>
+
+<h2>Notes for different businesses</h2>
+<ul>
+<li><strong>Shops and restaurants:</strong> QR on the receipt, plus a WhatsApp message for delivery orders.</li>
+<li><strong>Clinics, labs and schools:</strong> reviews can touch private health or student information. Do not reply with patient or student details, and check what your professional regulator allows in advertising and patient communication.</li>
+<li><strong>Home services:</strong> send the link after the job is finished and paid.</li>
+<li><strong>Online sellers:</strong> send it after delivery is confirmed, not at order time.</li>
+</ul>
+
+<h2>Make your facts easy for AI to repeat</h2>
+<p>People now ask ChatGPT, Gemini and Google's AI answers about local businesses too. Keep the basics identical everywhere: your business name, city, address or service area, phone, hours and what you do, on Google, your website and your social profiles. AI answers draw on consistent, clear facts, and your first reviews add proof to them.</p>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab. We help Pakistani and Gulf businesses with SEO, AEO and GEO. We can help set up your profile, website and review process. We are not able to write or buy reviews for you, and we do not guarantee rankings or review numbers. Reviews have to come from your real customers.</p>
+<p><a href="/consultation">Book a free consultation</a> if you want help setting up your profile and review process, or look at our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3474122?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Manage reviews and replies</a></li>
+<li><a href="https://support.google.com/contributionpolicy/answer/7400114?hl=EN" rel="noopener" target="_blank">Google Maps: Prohibited and restricted content policy</a></li>
+<li><a href="https://blog.google/products-and-platforms/products/maps/new-ways-were-protecting-businesses-on-maps/" rel="noopener" target="_blank">Google: New ways we are protecting businesses on Maps (16 April 2026)</a></li>
+<li><a href="https://www.seroundtable.com/google-reviews-policy-staff-mentions-solicitations-41175.html" rel="noopener" target="_blank">Search Engine Roundtable: Google updates reviews policy to restrict staff mentions and solicitations (17 April 2026)</a></li>
+<li><a href="https://support.google.com/business/answer/14271705?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Verify with a video recording</a></li>
+<li><a href="https://gatherup.com/blog/how-to-get-google-reviews-new-businesses" rel="noopener" target="_blank">GatherUp: How to get Google reviews as a new business</a> (a vendor article, used only for the cautious point on new profiles)</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/google-reviews-pakistan-whatsapp-scripts-for-owners">Google Reviews in Pakistan: WhatsApp Scripts for Owners</a></li>
+<li><a href="/blog/google-reviews-pakistan-staff-first-plan">Get More Google Reviews in Pakistan: Staff-First Plan</a></li>
+<li><a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI Search for Gulf Businesses</a></li>
+</ul>
+`
+  },
+    {
     slug: "salon-spa-seo-saudi-arabia-privacy-first-guide",
     title: "Salon and Spa SEO in Saudi Arabia: Privacy-First Guide",
     excerpt: "How Saudi salons and spas get found on Google Maps and in Arabic search without breaking privacy, consent or advertising rules: profile set-up, safe photos, WhatsApp booking, reviews and a 30-day plan.",

@@ -1,5 +1,149 @@
 export const BLOG_POSTS = [
     {
+    slug: "real-estate-seo-saudi-arabia-maps-arabic-search",
+    title: "Real Estate SEO in Saudi Arabia: Maps and Arabic Search",
+    excerpt: "Real estate SEO in Saudi Arabia starts with REGA's advertising rules, then Google Maps and Arabic search. A rules-first guide for property agents, brokers and developers: listing pages, neighbourhood pages, Arabic keywords, reviews, AI search and a 30-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 22, 2026",
+    readTime: "12 min",
+    image: "/images/blog-real-estate-seo-saudi-arabia-maps-arabic-search.png",
+    tags: ["Real Estate SEO","Saudi Arabia","REGA","Google Business Profile","Arabic SEO","Local SEO"],
+    content: `
+<p>A buyer in Riyadh types <strong>شقق للبيع في الرياض</strong> into Google. Another, in Jeddah, searches <strong>فلل للإيجار في جدة</strong>. A third, living abroad, asks an AI tool which agency to trust. In all three cases, your listing page, your Google Maps profile and your facts need to be there, and they need to be allowed to be there.</p>
+<p>That last part is why this guide runs in a different order from most <strong>real estate SEO in Saudi Arabia</strong> articles. Property advertising in the Kingdom is regulated by the Real Estate General Authority (REGA). A listing page with great keywords but a missing licence number is not an SEO win, it is a risk. So <strong>we start with the rules,</strong> then build your Google profile, your Arabic pages, your reviews and your AI-search facts inside them.</p>
+<p><em>This is a marketing guide, not legal advice. The rules below come from REGA's published pages and from news reports we name. Rules change, so confirm the current version with REGA or a Saudi lawyer before you publish.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Licence first.</strong> Property ads need a REGA real estate advertising licence, and the ad must show its details.</li>
+<li><strong>Match your data.</strong> Contact details and listing data must match what you gave REGA, or the licence can be cancelled.</li>
+<li><strong>Remove expired listings.</strong> That is a rule, and it is also good SEO housekeeping.</li>
+<li><strong>Google Maps profile = your office, not your listings.</strong> Google says rental or for-sale properties are not eligible for a profile, but sales and leasing offices are.</li>
+<li><strong>Write for Arabic searches first.</strong> Build pages around property type, sale or rent, neighbourhood and city.</li>
+<li><strong>Do not copy the big portals.</strong> Compete with your own neighbourhood and project knowledge.</li>
+</ul>
+
+<h2>Step 1: Know the REGA advertising rules</h2>
+<p>REGA's executive regulations for the Real Estate Brokerage Law say that a real estate broker or service provider must obtain a <strong>Real Estate Advertisement Licence for each advertisement</strong>. In May 2026, according to a Saudi Gazette report summarised by LexisNexis, REGA's board approved Real Estate Marketing and Advertising Regulations that cover licences, ad content, and the duties of licensees and electronic platforms, across social media, print, broadcast, exhibitions, online platforms and billboards.</p>
+<p>We read REGA's published regulation page (Arabic). These are the parts that matter most for your website and social pages:</p>
+<table>
+<tr><th>What the regulation covers</th><th>What it means for your SEO work</th></tr>
+<tr><td><strong>Required data in an ad</strong> (Art. 5): the rights being advertised, a description of the property and its location, linked services and rights (including disputes), contact details matching your licence application, the advertiser's name, the ad licence number, the licence expiry date and the licensee's activity licence number.</td><td>Build these fields into every listing page template. Do not leave them to be added by hand.</td></tr>
+<tr><td><strong>Short form</strong> (Art. 5): an ad may show only the ad licence number and a QR code that leads to the required data.</td><td>Useful for images and social posts, but your web page should still show the full data.</td></tr>
+<tr><td><strong>Prohibitions</strong> (Art. 7): fake data, contact details that do not match the licence application, using the name or logo of REGA or another government body without a legal basis, and content that contradicts the facts about the property.</td><td>No official-looking badges or logos unless you have a legal basis. Never "improve" a listing with facts you cannot prove.</td></tr>
+<tr><td><strong>Licensee duties</strong> (Art. 6): confirm that a valid licence exists for the property, and remove the ad when its purpose ends or its licence expires.</td><td>Set an expiry check for your listing pages.</td></tr>
+<tr><td><strong>Cancellation</strong> (Art. 4): REGA may cancel an ad licence if the application data was wrong, or if the information published in the ad differs from the licence.</td><td>Keep the listing page identical to the licence data, including price and contact number.</td></tr>
+</table>
+<p>The LexisNexis summary adds that ads must disclose prices, rents or brokerage fees, and must provide a valid contact method. It says violations are penalised under the schedule in the Real Estate Brokerage Law. It also gives no effective date, which is another reason to check REGA directly.</p>
+<p><strong>Does this cover social media and WhatsApp groups?</strong> A 2023 Sabq report quoted REGA as saying that advertising a property on social media needs a Fal licence, and that WhatsApp and Telegram groups, platforms and traditional media also need one. That report predates the 2026 regulations, so treat it as background and confirm the current position.</p>
+<p><strong>A trust signal you can use.</strong> REGA launched an Advertisement Licence Inquiry Service that lets people check whether an ad is valid, using the licence number, the brokerage contract number or the ownership document. Showing your licence number openly makes it easy for a careful buyer to verify you.</p>
+
+<h2>Step 2: Set up your Google Business Profile the right way</h2>
+<p>Many property businesses get this wrong by trying to put every listing on Google Maps. Google's eligibility rules say otherwise:</p>
+<ul>
+<li>A business must make in-person contact with customers during its stated hours.</li>
+<li>Rental or for-sale properties, such as vacation homes, model homes or vacant apartments, are not eligible. <strong>Sales or leasing offices are eligible.</strong></li>
+<li>A virtual office, meaning a rented address you do not operate from, is not eligible.</li>
+<li>There should be only one profile per business.</li>
+<li>Your name should be the real-world name used on your signage, website and stationery.</li>
+</ul>
+<p>So create a profile for <strong>your office</strong>. Use your real office name, the closest category to what you are, accurate hours, a phone number that matches your REGA data, and real photos of your office. Do not add keywords to the name, and do not create separate profiles for each property.</p>
+<p>Google also says individual practitioners and departments within businesses may have separate pages. If an individual agent meets clients in person and has their own client base, check Google's current guidelines before you create a second profile, because duplicates can cause problems.</p>
+
+<h2>Step 3: Learn how Saudis search for property, in Arabic</h2>
+<p>The big portals show the pattern clearly. Listing titles on Aqar, for example, read like this: property type, sale or rent, street or neighbourhood, city. You can see this in titles such as شقة للبيع في حي ... مدينة الرياض and فيلا للإيجار في حي ... مدينة الرياض. People search in the same shape, so your pages should be built the same way.</p>
+<p>The table below shows <strong>expected search patterns</strong>. We have not measured volumes. Check them in Google Search Console and Keyword Planner before you commit.</p>
+<table>
+<tr><th>Intent</th><th>Arabic example</th><th>Page that should answer it</th></tr>
+<tr><td>Buy an apartment in a city</td><td>شقق للبيع في الرياض</td><td>City and property-type hub page</td></tr>
+<tr><td>Rent a villa in a city</td><td>فلل للإيجار في جدة</td><td>City and property-type hub page</td></tr>
+<tr><td>Land in a neighbourhood</td><td>أرض للبيع في حي [اسم الحي]</td><td>Neighbourhood page plus listings</td></tr>
+<tr><td>Find an agency</td><td>مكتب عقاري في الرياض</td><td>Home page, About page, Google profile</td></tr>
+<tr><td>Check a licence</td><td>ترخيص الإعلان العقاري</td><td>A short explainer on your site</td></tr>
+<tr><td>Licence for brokers</td><td>رخصة فال للوساطة والتسويق العقاري</td><td>Page for agents and owners</td></tr>
+</table>
+<p>For English, think of <em>apartments for sale in Riyadh</em>, <em>villas for rent in Jeddah</em> and <em>real estate agency in Riyadh</em>. The Bayut article on real estate SEO (published 25 March 2026) gives a few English examples like these. It also has no sources, and does not mention Google Maps, the REGA licence, AI search or Arabic keywords. RankRush says Arabic property searches "significantly outweigh" English in Saudi Arabia but does not say where that comes from, so we have not repeated it as a fact.</p>
+
+<h2>Step 4: Build listing pages that Google, buyers and REGA can all read</h2>
+<p>For each active listing, your page should include:</p>
+<ul>
+<li><strong>An Arabic title</strong> in the natural shape: type, sale or rent, neighbourhood, city. For example: شقة للبيع في حي الملقا، الرياض. Do not stuff it with extra words.</li>
+<li><strong>One clear H1</strong> and a short description in your own words. Do not paste portal text.</li>
+<li><strong>The price or rent</strong>, area, rooms, condition and exact neighbourhood.</li>
+<li><strong>The REGA data from Step 1:</strong> advertiser name, ad licence number and expiry date, activity licence number, and the same contact number you gave REGA.</li>
+<li><strong>Original photos</strong> with descriptive alt text, such as the room type and neighbourhood.</li>
+<li><strong>A map or location block</strong>, and a clear call or WhatsApp button.</li>
+</ul>
+<p><strong>When a listing sells or expires,</strong> take the advert down, as the rules require. For SEO, choose what to do with the page: if the neighbourhood page is still useful, redirect it there. If not, remove it. Do not leave expired adverts live.</p>
+<p>Structured data helps machines read a page, but we found no Google promise that it improves rankings, so use it for clarity, not as a shortcut.</p>
+
+<h2>Step 5: Win with neighbourhood and project pages</h2>
+<p>Large portals will usually be strong on the most general searches. A small agency has a better chance with things the portals do not write well: <strong>a real guide to a neighbourhood you actually sell in.</strong> Write one page per area, with facts you can prove:</p>
+<ul>
+<li>the types of property you handle there,</li>
+<li>the schools, mosques, shops or roads you have checked yourself,</li>
+<li>your recent listings and what your clients ask about the area,</li>
+<li>a short FAQ in Arabic.</li>
+</ul>
+<p>Do not invent facts, do not promise price growth, and do not copy a developer's brochure. If you sell off-plan or developer projects, check what you are allowed to say about the project under your licence.</p>
+
+<h2>Step 6: Serve foreign buyers carefully</h2>
+<p>REGA announced that the Real Estate Ownership System for Non-Saudi Nationals entered into force on 22 January 2026, with applications received through the official "Saudi Properties" portal. News reports say ownership in Makkah and Madinah is restricted, and that eligible geographic zones are set out in a separate document.</p>
+<p>If you want to attract foreign buyers, an English page can help, but keep it factual: explain what you sell, link to the official portal for ownership rules, and tell people to confirm eligibility with REGA. Do not tell anyone they are allowed to buy a particular property.</p>
+
+<h2>Step 7: Reviews and reputation</h2>
+<p>Reviews help your Maps profile, but follow Google's rules. In April 2026 Google added to its policy that merchants must not request that staff solicit a certain number of reviews, or reviews that include specific content such as a staff member's name. Incentives and selectively asking only happy clients were already not allowed. Ask every client in the same way after the deal is complete, and keep client details private in your replies. See our guide to <a href="/blog/first-10-google-reviews-pakistan-new-business-plan">getting your first Google reviews</a> for the process.</p>
+
+<h2>Make your facts easy for AI to repeat</h2>
+<p>Buyers now ask ChatGPT, Gemini and Google's AI answers for agencies and neighbourhood advice. Make the facts about your business easy to find and identical everywhere:</p>
+<ul>
+<li>your exact business name, city and office address,</li>
+<li>the neighbourhoods and property types you handle,</li>
+<li>your REGA licence details, displayed openly,</li>
+<li>short Arabic and English answers on your site to questions like "How do I check a property advertisement licence?"</li>
+</ul>
+<p>Keep your website, Google profile and social pages consistent. Our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a> goes deeper.</p>
+
+<h2>A 30-day plan</h2>
+<table>
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>1 to 5</td><td>Read REGA's current ad rules. List every active listing and check licence number, expiry, price and phone number against your REGA data. Remove expired adverts.</td></tr>
+<tr><td>6 to 10</td><td>Verify or fix your Google profile for your office: name, category, hours, phone, photos.</td></tr>
+<tr><td>11 to 20</td><td>Update your listing page template with the required fields. Build 2 to 3 neighbourhood pages in Arabic. Check your keywords in Search Console.</td></tr>
+<tr><td>21 to 25</td><td>Add a short FAQ in Arabic and English. Make your business facts identical across site, Google and social pages.</td></tr>
+<tr><td>26 to 30</td><td>Start a consistent review invitation habit for completed deals. Check what is getting impressions and fix the weak pages.</td></tr>
+</table>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab. We help businesses in Pakistan and the Gulf with SEO, AEO and GEO. We do not have an office in Saudi Arabia, we are not lawyers, and we cannot issue or check your REGA licence. We can help with your website structure, Google profile, Arabic pages and AI-search facts, and we do not guarantee rankings or leads.</p>
+<p><a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://rega.gov.sa/الأنظمة-والقرارات/الأنظمة-واللوائح-والأدلة/اللوائح/اللائحة-التنظيمية-للتسويق-والإعلانات-العقارية/" rel="noopener" target="_blank">REGA: Regulation on Real Estate Marketing and Advertising (Arabic)</a></li>
+<li><a href="https://rega.gov.sa/en/regulations-and-by-laws/regulations/implementing-regulations-of-real-estate-brokerage-law/" rel="noopener" target="_blank">REGA: Executive Regulations of the Real Estate Brokerage Law</a></li>
+<li><a href="https://www.lexisnexis.com/blogs/amppage/192/ksa-real-estate-authority-approves-marketing-advertising-regulations" rel="noopener" target="_blank">LexisNexis: Saudi Arabia, Real Estate Authority approves marketing and advertising regulations (8 May 2026)</a></li>
+<li><a href="https://rega.gov.sa/en/media-center/news-announcements/rega-launches-real-estate-advertisement-license-inquiry-service/" rel="noopener" target="_blank">REGA: Real Estate Advertisement License Inquiry Service</a></li>
+<li><a href="https://sabq.org/article/ZsHerB0" rel="noopener" target="_blank">Sabq (2023): REGA on licences for advertising through social media and groups (Arabic)</a></li>
+<li><a href="https://rega.gov.sa/en/media-center/news-announcements/rega-non-saudi-property-ownership-system-enters-into-force-as-of-today/" rel="noopener" target="_blank">REGA: Non-Saudi Property Ownership System enters into force (22 January 2026)</a></li>
+<li><a href="https://support.google.com/business/answer/13763036?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Business eligibility and ownership guidelines</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business</a></li>
+<li><a href="https://support.google.com/contributionpolicy/answer/7400114?hl=EN" rel="noopener" target="_blank">Google Maps: Prohibited and restricted content policy</a></li>
+<li><a href="https://www.bayut.sa/blog/en/market-trends/seo-real-estate/" rel="noopener" target="_blank">Bayut: SEO for real estate in Saudi Arabia (competitor article, for comparison)</a></li>
+<li><a href="https://sa.aqar.fm" rel="noopener" target="_blank">Aqar listing titles (for observed Arabic title patterns)</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/first-10-google-reviews-pakistan-new-business-plan">First 10 Google Reviews in Pakistan: New Business Plan</a></li>
+<li><a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI Search for Gulf Businesses</a></li>
+<li><a href="/blog/clinic-seo-saudi-arabia-patient-first-google-guide">Clinic SEO in Saudi Arabia</a></li>
+<li><a href="/blog/home-services-seo-saudi-arabia-win-more-calls">Home Services SEO in Saudi Arabia</a></li>
+</ul>
+`
+  },
+    {
     slug: "first-10-google-reviews-pakistan-new-business-plan",
     title: "First 10 Google Reviews in Pakistan: New Business Plan",
     excerpt: "A new shop, clinic or service with zero Google reviews? A 30-day plan for getting your first 10 honest reviews in Pakistan, built around Google's April 2026 review rules, with WhatsApp messages in Roman Urdu and English.",

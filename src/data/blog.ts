@@ -1,5 +1,147 @@
 export const BLOG_POSTS = [
     {
+    slug: "accountant-seo-saudi-arabia-trust-first-guide",
+    title: "Accountant SEO in Saudi Arabia: Trust-First Guide",
+    excerpt: "Accountant SEO in Saudi Arabia starts with your SOCPA licence. A trust-first guide for accounting firms, auditors and tax consultants: what you can advertise, service pages, Google Maps, Arabic searches, reviews, e-invoicing content and a 30-day plan.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 23, 2026",
+    readTime: "11 min",
+    image: "/images/blog-accountant-seo-saudi-arabia-trust-first-guide.png",
+    tags: ["Accountant SEO","Saudi Arabia","SOCPA","ZATCA","Google Business Profile","Arabic SEO","Local SEO"],
+    content: `
+<p>A business owner in Riyadh needs help with VAT returns, zakat or the next step in e-invoicing. They search <strong>محاسب قانوني في الرياض</strong> or <strong>مكتب محاسبة في جدة</strong>. In the next minute they decide which firm looks safe enough to send their financial records to.</p>
+<p>For an accounting firm, that makes <strong>accountant SEO in Saudi Arabia</strong> a trust problem before it is a traffic problem. It is also a legal one. The Saudi Organization for Chartered and Professional Accountants (SOCPA) has taken action in 2026 against businesses for advertising accounting services without a licence. So this guide starts with your licence, and builds the website, the Google profile and the Arabic pages around it.</p>
+<p><em>This is a marketing guide, not legal or tax advice. The rules below come from the sources we link at the end, and rules change. Confirm what you may advertise with SOCPA before you publish.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Advertise only what your licence allows.</strong> SOCPA says accounting and auditing services may only be provided or advertised after getting the legal authorisation.</li>
+<li><strong>One service page per service,</strong> matched to the licence you hold: bookkeeping, VAT, zakat and tax, e-invoicing support, audit.</li>
+<li><strong>Your Google profile is for your office.</strong> Use your real signboard name, one profile per business and no keywords in the name.</li>
+<li><strong>Write in Arabic first,</strong> in the shape people search: service, city.</li>
+<li><strong>Protect client privacy</strong> in reviews, replies, case studies and photos.</li>
+<li><strong>Publish dated, sourced updates</strong> on e-invoicing and tax deadlines, and link to ZATCA.</li>
+</ul>
+
+<h2>Step 1: Start with the licence, because regulators are watching websites</h2>
+<p>Two cases in 2026 show how seriously this is taken:</p>
+<ul>
+<li>On 10 July 2026, Saudi Gazette reported that SOCPA referred a former accountant whose licence had been revoked, and two commercial establishments, to the Public Prosecution. The two establishments had been <strong>advertising accounting and auditing services on their websites and social media without the required licences.</strong></li>
+<li>On 17 August 2026, The Accountant reported another referral. The company had stated on its website that it provided professional services under SOCPA's supervision, although it did not have the required authorisation.</li>
+</ul>
+<p>In both cases SOCPA cited Article 10 of the Accounting and Auditing Profession Law, which, as reported, bars misleading the public into believing someone may practise without a licence, or while a licence is revoked or suspended. SOCPA also said accounting and auditing services "may only be provided or advertised after obtaining the necessary legal authorization," and it keeps official lists where the public can check licensed providers.</p>
+<p>What this means for your website, in practice:</p>
+<table>
+<tr><th>On your website or social pages</th><th>Safer approach</th></tr>
+<tr><td>Listing "audit" as a service</td><td>Only if you hold the licence for it. Otherwise leave it out.</td></tr>
+<tr><td>Words like "licensed", "certified" or "SOCPA approved"</td><td>Use them only if they are true, and show the licence details so a visitor can check them on SOCPA's list.</td></tr>
+<tr><td>Using a partner's or a former colleague's credentials</td><td>Do not. Claim only credentials held by people who work with you now.</td></tr>
+<tr><td>Copying a big firm's service list</td><td>Write your own list, based on your own licence.</td></tr>
+</table>
+<p><strong>Different licences cover different work.</strong> In the SOCPA accounting-services rules we could read, the scope of an accounting-services licence includes recording financial information, reports, budgets and variance analysis, but excludes audit and other assurance work, and zakat and tax services. A separate set of SOCPA rules allows a licensed accountant who is authorised to practise accounting and auditing to provide zakat, tax and VAT accounting services without a separate licence. Because these rules are detailed, ask SOCPA which of your services each of your licences covers. We did not find a separate published advertising code for accountants, so ask SOCPA directly what wording they expect.</p>
+
+<h2>Step 2: Build one service page for each thing you really do</h2>
+<p>Visitors search for a problem, not for "accounting services". Give each real service its own page, so that page can match a specific search and a specific question:</p>
+<ul>
+<li><strong>Bookkeeping and monthly accounts</strong>, for small businesses.</li>
+<li><strong>VAT registration and returns.</strong> ZATCA lets a resident taxable person appoint a tax agent for VAT obligations by notification, and lets companies delegate to accounting offices through its Service Authorisation e-service. You can explain how your work fits those routes, and link to ZATCA for the steps.</li>
+<li><strong>Zakat and tax support</strong>, if your licence covers it.</li>
+<li><strong>E-invoicing support</strong> for the Fatoora platform, written carefully (see Step 6).</li>
+<li><strong>Audit</strong>, only if you are licensed for it.</li>
+</ul>
+<p>On each page, put: who the service is for, what is included, what you need from the client, what you do <em>not</em> do, the licence that covers it, and a clear way to contact you by phone or WhatsApp. Do not publish fixed prices unless you can keep them current.</p>
+
+<h2>Step 3: Set up your Google Business Profile for the office</h2>
+<p>Google's rules for Business Profiles are simple, and accounting firms often break them by accident:</p>
+<ul>
+<li>A business must make in-person contact with customers during its stated hours. A virtual office, meaning a rented address you do not operate from, is not eligible.</li>
+<li>There should be only one profile per business.</li>
+<li>Your name should be the real-world name used on your signboard, website and stationery. Do not add keywords such as "best accountant Riyadh".</li>
+<li>Choose the fewest categories that describe your core business.</li>
+<li>Individual practitioners within a business may have separate pages, but read Google's current guidance first so you do not create duplicates.</li>
+</ul>
+<p>Add hours that match when someone really answers, your phone and WhatsApp number, your website, and real photos of your office and entrance. Do not photograph client documents or screens.</p>
+
+<h2>Step 4: Learn the Arabic searches your clients use</h2>
+<p>The table shows <strong>expected</strong> search patterns. We have not measured their volume. Check them in Google Search Console and Keyword Planner before you commit to pages.</p>
+<table>
+<tr><th>Intent</th><th>Arabic example</th><th>Page that should answer it</th></tr>
+<tr><td>Find an accountant</td><td>محاسب قانوني في الرياض</td><td>Home page, About, Google profile</td></tr>
+<tr><td>Find an accounting office</td><td>مكتب محاسبة في جدة</td><td>City page and Google profile</td></tr>
+<tr><td>Audit</td><td>مكتب مراجعة حسابات في الرياض</td><td>Audit page, only if licensed</td></tr>
+<tr><td>VAT</td><td>تسجيل ضريبة القيمة المضافة</td><td>VAT service page and explainer</td></tr>
+<tr><td>Zakat and tax</td><td>خدمات الزكاة والضريبة</td><td>Zakat and tax page, if covered by your licence</td></tr>
+<tr><td>E-invoicing</td><td>الفوترة الإلكترونية هيئة الزكاة</td><td>Dated e-invoicing explainer</td></tr>
+</table>
+<p>Write Arabic pages in natural Arabic, instead of translating English line by line. Add a matching English version for expats and foreign-owned companies, and link the two. Wafeq's article on marketing accounting firms in Saudi Arabia recommends a bilingual site, but gives no Arabic keyword guidance and does not mention SOCPA licences or advertising rules. It also states several percentages and visit numbers without a source, so we have not repeated them here.</p>
+
+<h2>Step 5: Show trust without exposing clients</h2>
+<p>Accounting is a business of confidentiality. Your trust signals must not break it.</p>
+<ul>
+<li><strong>Team page:</strong> real names, qualifications that can be verified, and licence details.</li>
+<li><strong>Process page:</strong> how you handle documents, who can see them, and how you store them.</li>
+<li><strong>Case studies:</strong> remove names, logos and figures unless the client has agreed in writing.</li>
+<li><strong>Testimonials:</strong> real, with permission, and not edited into something the client did not say.</li>
+</ul>
+
+<h2>Step 6: Publish careful, dated updates on e-invoicing and tax deadlines</h2>
+<p>E-invoicing is a topic clients keep searching for, and accountants are well placed to explain it. It is also easy to get wrong. ZATCA rolls it out in waves. KPMG reported that wave 24 covered VAT-registered taxpayers whose VAT-able revenue exceeded SAR 375,000 in 2022, 2023 or 2024, with a deadline of 30 June 2026. Thomson Reuters reports that on 24 July 2026 ZATCA set the criteria for wave 25, with integration required no later than 1 February 2027.</p>
+<p>Use these as examples of how to write, not as advice for a client:</p>
+<ul>
+<li>Put a <strong>date</strong> at the top of the page and update it.</li>
+<li>Name <strong>ZATCA as the source</strong> and link to its page.</li>
+<li>Say <strong>who is affected</strong>, and tell readers to check their own wave on ZATCA's site.</li>
+<li>Never say a client "does not need" to comply. Say what you can check for them.</li>
+</ul>
+
+<h2>Step 7: Handle reviews with care</h2>
+<p>Reviews help your Maps profile, but Google's policy has limits. Merchants must not offer incentives, selectively ask for positive reviews, or, since April 2026, request that staff solicit a certain number of reviews or reviews that include specific content such as a staff member's name. Ask every client in the same way after the work is complete, and aim for honest reviews, not five stars. When you reply, never reveal anything about the client's accounts, tax position or documents. Our guide to <a href="/blog/first-10-google-reviews-pakistan-new-business-plan">getting your first Google reviews</a> explains the process.</p>
+
+<h2>Make your facts easy for AI to repeat</h2>
+<p>Business owners now ask ChatGPT, Gemini and Google's AI answers for accountants and for tax questions. Make your basics easy to find and the same everywhere: firm name, city, address, which services you provide, your licence details, and who to contact. Add short Arabic and English answers to questions you really get, such as "What documents do I need for VAT registration?" with a date and a link to the official source. Our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a> goes deeper.</p>
+
+<h2>A 30-day plan</h2>
+<table>
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>1 to 5</td><td>List every service on your site and social pages. Check each against your licences. Remove or fix anything you are not licensed to advertise. Ask SOCPA about wording you are unsure of.</td></tr>
+<tr><td>6 to 10</td><td>Verify or clean up your Google profile: real name, one profile, correct hours, phone, WhatsApp and office photos.</td></tr>
+<tr><td>11 to 20</td><td>Build or rewrite service pages in Arabic, then English. Add licence details, who the service is for, and what you do not do.</td></tr>
+<tr><td>21 to 25</td><td>Publish a dated e-invoicing or VAT explainer with sources. Add a short Arabic and English FAQ.</td></tr>
+<tr><td>26 to 30</td><td>Start a steady review invitation habit for completed work. Check Search Console for impressions and fix weak pages.</td></tr>
+</table>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Punjab. We help businesses in Pakistan and the Gulf with SEO, AEO and GEO. We have no office in Saudi Arabia, we are not accountants or lawyers, and we cannot tell you what your licence allows. We can help with site structure, Arabic pages, your Google profile and AI-search facts, and we do not guarantee rankings or leads.</p>
+<p><a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://saudigazette.com.sa/article/662893/saudi-arabia/saudi-accounting-authority-refers-unlicensed-accounting-practitioners-to-public-prosecution" rel="noopener" target="_blank">Saudi Gazette: SOCPA refers unlicensed practitioners to Public Prosecution (10 July 2026)</a></li>
+<li><a href="https://www.theaccountant-online.com/news/socpa-refers-unlicensed-services-company-to-public-prosecution/" rel="noopener" target="_blank">The Accountant: SOCPA refers unlicensed services company to public prosecution (17 August 2026)</a></li>
+<li><a href="https://www.okaz.com.sa/local/na/2256391" rel="noopener" target="_blank">Okaz: SOCPA catches a former accountant and two establishments (Arabic)</a></li>
+<li><a href="https://qanoniah.com/en/File/EdJG8m4pa1LVQr0ogr2bq5W60-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9" rel="noopener" target="_blank">SOCPA: Rules Regulating Accounting Services (partial view)</a></li>
+<li><a href="https://www.uqn.gov.sa/details?p=26573" rel="noopener" target="_blank">Umm Al-Qura: SOCPA rules on zakat and tax services (Arabic)</a></li>
+<li><a href="https://zatca.gov.sa/en/RulesRegulations/VAT/Pages/tax-agentsrepresentatives.aspx" rel="noopener" target="_blank">ZATCA: VAT tax agents and representatives</a></li>
+<li><a href="https://zatca.gov.sa/en/eServices/Pages/eServices_031.aspx" rel="noopener" target="_blank">ZATCA: Service Authorization e-service</a></li>
+<li><a href="https://kpmg.com/sa/en/insights/tax-insights/tax-flash-announcement-of-24-wave-for-e-invoicing-phase-2-implementation.html" rel="noopener" target="_blank">KPMG: Announcement of the 24th wave for e-invoicing phase 2</a></li>
+<li><a href="https://europe.thomsonreuters.com/compliance/regulatory-updates/saudi-arabia" rel="noopener" target="_blank">Thomson Reuters: Saudi Arabia regulatory updates (wave 25)</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business</a></li>
+<li><a href="https://support.google.com/business/answer/13763036?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Business eligibility and ownership guidelines</a></li>
+<li><a href="https://support.google.com/contributionpolicy/answer/7400114?hl=EN" rel="noopener" target="_blank">Google Maps: Prohibited and restricted content policy</a></li>
+<li><a href="https://www.wafeq.com/en-sa/press-releases/media-center/how-to-market-your-accounting-firm-in-saudi-arabia-insights-from-wafeq-next-riyadh" rel="noopener" target="_blank">Wafeq: How to market your accounting firm in Saudi Arabia (competitor article, for comparison)</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/real-estate-seo-saudi-arabia-maps-arabic-search">Real Estate SEO in Saudi Arabia</a></li>
+<li><a href="/blog/clinic-seo-saudi-arabia-patient-first-google-guide">Clinic SEO in Saudi Arabia</a></li>
+<li><a href="/blog/first-10-google-reviews-pakistan-new-business-plan">First 10 Google Reviews in Pakistan</a></li>
+<li><a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI Search for Gulf Businesses</a></li>
+</ul>
+`
+  },
+    {
     slug: "real-estate-seo-saudi-arabia-maps-arabic-search",
     title: "Real Estate SEO in Saudi Arabia: Maps and Arabic Search",
     excerpt: "Real estate SEO in Saudi Arabia starts with REGA's advertising rules, then Google Maps and Arabic search. A rules-first guide for property agents, brokers and developers: listing pages, neighbourhood pages, Arabic keywords, reviews, AI search and a 30-day plan.",

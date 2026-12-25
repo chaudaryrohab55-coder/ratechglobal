@@ -1,5 +1,135 @@
 export const BLOG_POSTS = [
     {
+    slug: "ai-search-visibility-test-is-your-business-cited",
+    title: "AI Search Visibility Test: Is Your Business Cited?",
+    excerpt: "Does ChatGPT, Gemini or Perplexity mention your business? A repeat-run AI search visibility test you can do yourself: the right questions, a score sheet, a source map, fixes backed by official guidance and a 30-day plan for Pakistan and Gulf businesses.",
+    category: "AEO & GEO",
+    author: "Ratech Global Team",
+    date: "Dec 25, 2026",
+    readTime: "11 min",
+    image: "/images/blog-ai-search-visibility-test-is-your-business-cited.png",
+    tags: ["AI Search Visibility","AEO","GEO","ChatGPT","Gemini","Perplexity","Google AI Overviews"],
+    content: `
+<p>A customer in Lahore asks ChatGPT for "the best dentist near me". Another in Dubai asks Gemini to compare three accounting firms. A third types a question into Google and reads the AI answer at the top before any website. If your business is not in those answers, you never even get a chance to compete.</p>
+<p>So business owners ask the obvious question: <strong>"Does AI know my business?"</strong> The honest answer is that nobody can give you a rank, because AI answers do not work like a list of ten blue links. But you can <strong>test</strong> your <strong>AI search visibility</strong> yourself, with a spreadsheet and about half an hour. This guide shows how, and it fixes the biggest flaw in most "check your AI visibility" advice: <strong>asking once proves almost nothing.</strong></p>
+<p><em>This is a marketing guide. AI tools change often, so treat the steps as a method, not a promise. We link our sources at the end.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Do not trust a single answer.</strong> Run each question several times, in a new chat each time.</li>
+<li><strong>Score mentions, not position.</strong> Count how many runs mention you, and ignore who was "first".</li>
+<li><strong>Check accuracy.</strong> Being mentioned with the wrong phone number or services is a problem, not a win.</li>
+<li><strong>Write down the sources</strong> each answer links to. That is where your fixes are.</li>
+<li><strong>Test in your customers' languages:</strong> English, Urdu or Roman Urdu, and Arabic if you serve the Gulf.</li>
+<li><strong>Fix wrong facts at their source.</strong> You cannot edit what an AI says, but you can fix the pages it reads.</li>
+</ul>
+
+<h2>Why one spot-check is not a test</h2>
+<p>AI tools write each answer fresh, so the same question can return different businesses each time. Two studies, reported by Search Engine Journal and CMSWire, show how much:</p>
+<ul>
+<li>SparkToro ran 2,961 prompts, repeating 12 prompts 60 to 100 times per platform. It found ChatGPT and Google's AI had less than a 1-in-100 chance of returning the same list of brands twice, and almost never in the same order. The study was done with an AI-tracking vendor (Gumshoe.ai) and is not peer reviewed. Its authors said <strong>visibility percentage</strong> across many runs was more consistent than position, and that "AI ranking position" tools should be treated with suspicion.</li>
+<li>A separate repeated-run study described by CMSWire found that, on average, only 44% of the brands named in one ChatGPT answer also appeared in another same-day answer to the same prompt.</li>
+</ul>
+<p>In the SparkToro headphone test, a few strong brands still showed up in most answers (55 to 77% of responses), even though the wording of each human-written prompt was very different. That is the useful lesson: <strong>repeat the question and count how often you appear.</strong> A strong presence repeats, while a lucky mention does not.</p>
+<p>Search Engine Land's "9 checks to audit your AI visibility" asks one question in one fresh session and does not suggest repeating it. It also does not mention testing in other languages. Our method adds both.</p>
+
+<h2>The test: 4 questions, 3 runs, 2 tools</h2>
+<p>Start small. You do not need paid software to get a first picture.</p>
+<ol>
+<li><strong>Pick two tools.</strong> Choose the ones your customers likely use, for example ChatGPT and Google (AI Overview or AI Mode). Add Perplexity or Gemini later. Where a tool has a search option, turn it on, because search-based answers show their sources.</li>
+<li><strong>Write four questions,</strong> the way a customer would ask them (see below).</li>
+<li><strong>Run each question 3 times,</strong> each in a new chat. That is 24 answers across two tools.</li>
+<li><strong>Record the results</strong> in a sheet (see the score sheet).</li>
+</ol>
+<table>
+<tr><th>Question type</th><th>Example (accounting firm in Riyadh)</th><th>What it tells you</th></tr>
+<tr><td>1. Discovery (no brand name)</td><td>Best accountant in Riyadh for a small business</td><td>Whether you are recommended at all</td></tr>
+<tr><td>2. Problem-led</td><td>Who can help me with VAT returns and e-invoicing in Riyadh?</td><td>Whether you show up for a specific service</td></tr>
+<tr><td>3. Brand check</td><td>Tell me about [Your Business] in Riyadh</td><td>Whether the AI knows you and describes you correctly</td></tr>
+<tr><td>4. Trust check</td><td>Is [Your Business] reliable? What do customers say?</td><td>What reviews and pages it relies on</td></tr>
+</table>
+<p>Use your own city and service. If you serve Pakistani customers, ask in English and in Urdu or Roman Urdu. For the Gulf, add Arabic, for example محاسب قانوني في الرياض. We have not measured how results differ by language, so treat this as something to find out for your own business.</p>
+
+<h2>The score sheet</h2>
+<p>Make a table with one row per answer. These columns are enough:</p>
+<table>
+<tr><th>Column</th><th>What to write</th></tr>
+<tr><td>Question and tool</td><td>For example, Q1 / ChatGPT</td></tr>
+<tr><td>Run number</td><td>1, 2 or 3</td></tr>
+<tr><td>Mentioned?</td><td>Yes or no</td></tr>
+<tr><td>Described correctly?</td><td>Right, partly right, wrong, or not mentioned</td></tr>
+<tr><td>Sources shown</td><td>The websites linked, for example your site, a directory, a news page</td></tr>
+<tr><td>Who else appeared</td><td>The competitors named</td></tr>
+</table>
+<p>From it, calculate three simple numbers:</p>
+<ul>
+<li><strong>Mention rate</strong> = answers that mention you, divided by total answers. For example, 6 out of 12 for discovery questions is 50%.</li>
+<li><strong>Accuracy</strong> = how many of those mentions describe you correctly.</li>
+<li><strong>Source map</strong> = the list of websites that appear most often next to your name or your competitors' names.</li>
+</ul>
+<p>There is no official benchmark for what a "good" mention rate is. Compare yourself against two or three competitors you test the same way, and against yourself next month. If the sample is small, treat differences of one or two answers as noise.</p>
+<p>Google also says AI Overviews are only shown when its systems decide they add something to classic search, so they often do not appear. A missing overview is not a failure, just a blank to note.</p>
+
+<h2>Read the sources, not just the names</h2>
+<p>The most useful column is "Sources shown". If an answer about your business links to a directory with an old phone number, that is a fixable problem. If it only links to competitors' websites, you are missing pages that answer the question. Sort your list by how often each website appears. Often the same few sources, your own site, your Google Business Profile, a couple of directories and review sites, explain most of what you see.</p>
+
+<h2>Fix what you find</h2>
+<table>
+<tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr>
+<tr><td>Not mentioned in any answer</td><td>No page clearly answers the question, or the AI cannot reach your site</td><td>Check that your pages are crawlable and indexed. Build a clear page for each service and city you want to be known for.</td></tr>
+<tr><td>Mentioned with wrong details</td><td>An old or inconsistent source</td><td>Find the source in the "Sources shown" column and correct it, starting with your own site and Google Business Profile.</td></tr>
+<tr><td>Competitors always appear</td><td>They have more or clearer pages, reviews or mentions</td><td>Look at the pages the AI links to for them and make yours more specific and more useful. Do not copy.</td></tr>
+<tr><td>Answers say "no information found"</td><td>You may be too new or too thin online</td><td>Complete your profiles, publish real pages, and earn honest reviews.</td></tr>
+</table>
+<p>What the official guidance says, so you can ignore the noise:</p>
+<ul>
+<li><strong>Google:</strong> its Search Central guide says there are no additional requirements to appear in AI Overviews or AI Mode, and no special optimisations are necessary. A page needs to be indexed and eligible to appear with a snippet. The guide says you do not need to create llms.txt files or other special markup, and that many suggested AEO and GEO "hacks" are not effective.</li>
+<li><strong>ChatGPT:</strong> OpenAI's help page says any public website can appear in ChatGPT search, and that you should not block OAI-SearchBot in robots.txt if you want to be included. GPTBot is a separate setting that controls training, not search appearance.</li>
+<li><strong>Tracking:</strong> OpenAI says ChatGPT adds utm_source=chatgpt.com to referral links, so you can see that traffic in Google Analytics. Google says traffic from its AI features is counted in the Search Console performance report under the Web search type.</li>
+</ul>
+<p>In other words, the basics still win: pages that are crawlable, specific, accurate and consistent. Our guide to <a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI search for Gulf businesses</a> covers the language side.</p>
+
+<h2>Be careful with paid tools and big promises</h2>
+<ul>
+<li>If a tool reports your "AI rank" or "position", ask how many times it ran each prompt. The SparkToro researchers said position metrics are close to meaningless.</li>
+<li>If a tool checks each prompt once a week, its chart is a single dot on a moving target.</li>
+<li>Nobody, including us, can promise that an AI tool will recommend your business, or put you first. What we can do is help you fix the pages and facts that these tools read.</li>
+</ul>
+
+<h2>A 30-day plan</h2>
+<table>
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>1 to 3</td><td>Write your four questions in English and your customers' language. Open a sheet with the columns above.</td></tr>
+<tr><td>4 to 7</td><td>Run the test: 4 questions, 3 runs each, in 2 tools. Test two competitors the same way.</td></tr>
+<tr><td>8 to 14</td><td>Build your source map. Fix wrong facts at the source, starting with your own website and Google Business Profile.</td></tr>
+<tr><td>15 to 25</td><td>Create or improve one specific page for the question where you are weakest. Check robots.txt and indexing. Make your hours, phone and services identical everywhere.</td></tr>
+<tr><td>26 to 30</td><td>Run the same test again with the same questions. Compare mention rate and accuracy, and decide what to fix next.</td></tr>
+</table>
+
+<h2>Where we fit</h2>
+<p>AEO and GEO are part of what Ratech Global does. We are a remote team based in Sahiwal, Punjab, serving businesses in Pakistan and the Gulf. We can run this test for you, build your source map and fix the pages and profiles behind it. We cannot control what ChatGPT, Gemini or Perplexity say, and we do not guarantee mentions, rankings or leads.</p>
+<p><a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener" target="_blank">Google Search Central: AI features and your website</a></li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener" target="_blank">Google Search Central: Optimizing your website for generative AI features on Google Search</a></li>
+<li><a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" rel="noopener" target="_blank">OpenAI Help: Publishers and Developers FAQ</a></li>
+<li><a href="https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/569123/" rel="noopener" target="_blank">Search Engine Journal: AI recommendations change with nearly every query (SparkToro)</a></li>
+<li><a href="https://www.cmswire.com/digital-experience/your-chatgpt-visibility-score-needs-a-margin-of-error/" rel="noopener" target="_blank">CMSWire: Your ChatGPT visibility score needs a margin of error</a></li>
+<li><a href="https://searchengineland.com/audit-ai-visibility-without-paid-tool-490780" rel="noopener" target="_blank">Search Engine Land: 9 checks to audit your AI visibility without a paid tool</a> (for comparison)</li>
+<li><a href="https://localiq.com/blog/ai-visibility/" rel="noopener" target="_blank">LOCALiQ: How to check your AI visibility</a> (vendor guide, for comparison)</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/arabic-ai-search-gulf-businesses-chatgpt-gemini">Arabic AI Search for Gulf Businesses</a></li>
+<li><a href="/blog/google-business-reviews-reply-report-fix-guide">Google Business Reviews: How to Reply, Report and Fix</a></li>
+<li><a href="/blog/first-10-google-reviews-pakistan-new-business-plan">First 10 Google Reviews in Pakistan</a></li>
+</ul>
+`
+  },
+    {
     slug: "google-business-reviews-reply-report-fix-guide",
     title: "Google Business Reviews: How to Reply, Report and Fix",
     excerpt: "A new Google business review just landed and you do not like it. Use the three-door method: reply, report or fix. Includes a 60-second triage table, Roman Urdu and English reply templates, how reporting and appeals work, and Google's April 2026 protections.",

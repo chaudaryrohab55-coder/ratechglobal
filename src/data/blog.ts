@@ -1,5 +1,151 @@
 export const BLOG_POSTS = [
     {
+    slug: "google-reviews-paused-or-missing-owner-fix-plan",
+    title: "Google Reviews Paused or Missing? Owner's Fix Plan",
+    excerpt: "New Google reviews not showing, review count dropped, or 'reviews paused' on your profile? Learn the 3 different problems, what Google says about each, a 72-hour action plan, and the mistakes that make it worse. For Pakistan and Gulf business owners.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 26, 2026",
+    readTime: "10 min",
+    image: "/images/blog-google-reviews-paused-or-missing-owner-fix-plan.png",
+    tags: ["Google Reviews","Google Business Profile","Missing Reviews","Reviews Paused","Local SEO","Pakistan","Gulf"],
+    content: `
+<p>You open your Google Business Profile and something is wrong. A customer says "maine review de diya", but you cannot see it. Or your review count was 212 yesterday and today it is 205. Or Google has sent an email saying new reviews are paused. Your first thought is usually panic, and your second is to do something fast. Both reactions can make things worse.</p>
+<p>The key point most owners miss: <strong>"my Google review is missing" is not one problem. It is at least three different problems</strong>, and each one needs a different response. In this guide you will learn how to tell them apart in two minutes, what Google itself says about each, what to do in the first 72 hours, and which common "fixes" you should avoid.</p>
+<p><em>This is a marketing guide, not legal advice. Google's systems change often, so always check the linked Google help pages for the current rules.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>First, identify which problem you have:</strong> delayed, missing, or paused. They look similar but they are not the same.</li>
+<li><strong>Do not ask customers to post the review again</strong> as your first move. Wait, document, then act.</li>
+<li><strong>Do not file support ticket after support ticket.</strong> One clear ticket with evidence beats five angry ones.</li>
+<li><strong>Keep replying</strong> to the reviews that are still visible. A pause on new reviews does not stop you from running your profile.</li>
+<li><strong>Prevention is about rhythm, not secrets:</strong> ask every customer, every day, in a steady way, instead of saving up requests for one big push.</li>
+</ul>
+
+<h2>Step 1: Which of the three problems do you have?</h2>
+<p>Before you do anything, match what you see to this table. It takes two minutes and it decides your next move.</p>
+<table>
+<tr><th>What you see</th><th>Likely situation</th><th>What Google says</th><th>Your move</th></tr>
+<tr><td>A customer says they posted, but the review is not on your profile yet. It is only hours or a couple of days old.</td><td><strong>Delayed</strong></td><td>Reviews are checked for policy compliance, and this can take a few days.</td><td>Wait. Do not ask for a repost. Keep a screenshot of what the customer sees.</td></tr>
+<tr><td>A review that used to show is gone, or your review count dropped.</td><td><strong>Missing</strong></td><td>Reviews removed for policy violations are not restored. Reviews can also be removed after a profile is reinstated or merged.</td><td>Check the reasons list below, log the evidence, then contact support once.</td></tr>
+<tr><td>You get an email or a notice that new reviews are paused, or customers cannot post at all.</td><td><strong>Paused</strong></td><td>Google may temporarily disable user-created content, including reviews, for certain profiles or business categories.</td><td>Do not run any review campaign. Keep replying to existing reviews. Wait, and document.</td></tr>
+</table>
+<p>These descriptions come from Google's own help page on missing or delayed reviews. We list that page, and the others we used, in the sources section.</p>
+
+<h2>What Google's help page actually lists</h2>
+<p>Google's page gives a short list of reasons a review might be delayed or missing. In plain words:</p>
+<ul>
+<li><strong>Policy checks.</strong> Every review is checked. In some cases this takes a few days.</li>
+<li><strong>Merged profiles.</strong> After two Business Profiles are merged, the reviews from both can take a few days to appear.</li>
+<li><strong>Old phone or old Maps app.</strong> A customer on older software may have trouble posting. Google suggests updating Google Maps.</li>
+<li><strong>Policy removals.</strong> A review removed for breaking the rules will not come back.</li>
+<li><strong>Temporary disabling.</strong> Google says it might temporarily disable reviews for certain profiles or business categories to protect business owners.</li>
+<li><strong>Profiles for schools</strong> serving students aged 6 to 18 have special handling, with reviews removed and disabled. Universities, day care centres and swim schools are excluded.</li>
+<li><strong>Reinstated profiles.</strong> Reviews can be removed after a profile is reinstated.</li>
+</ul>
+<p>Notice what is <strong>not</strong> on the list: "because a competitor reported you" and "because you have too many five-star reviews". Google does not say either. Be careful with anyone, including us, who tells you they know the exact trigger for your profile.</p>
+
+<h2>What Google has said about pauses and spikes</h2>
+<p>Two public examples help you understand how Google talks about this.</p>
+<p><strong>September 2026: the "spike in spam reviews" email.</strong> Search Engine Roundtable reported that Google began sending Business Profile owners an email titled "Protecting your Business Profile from spam reviews". As summarised in that report, Google says it detected a spike in spam reviews, removed them so they do not affect the rating, and temporarily paused new ratings and reviews. It says the pause will be lifted once the risk is mitigated, typically within a few days. No owner action is required, and if you think real reviews were removed by mistake, you can request a review.</p>
+<p><strong>July 2026: reviews disappearing.</strong> When many owners reported falling review counts, a Google spokesperson said Google was investigating and would restore any reviews that were incorrectly removed. The same statement said that when systems detect suspicious reviews, Google takes actions such as removing reviews and temporarily pausing reviews on the profile. Search Engine Roundtable later added an update that Google said the issue was resolved and all missing reviews should be visible.</p>
+<p>The lesson from both: <strong>some problems are Google's bug, some are Google's protection system, and some are real removals.</strong> You cannot tell which one you have just by feeling worried. You need the two-minute check above.</p>
+
+<h2>What agencies report, and how far to trust it</h2>
+<p>Local SEO agencies have published their own observations. We think they are useful, but they are <strong>not Google statements</strong>, so read them as clues.</p>
+<p>One agency, Sterling Sky, wrote in September 2026 about "review blocks", where a profile cannot receive new reviews. In the cases it tracked over about 60 days, the block lasted the full 30 days, even after an appeal. It saw three patterns appear before blocks: reviews left inside the business, QR codes at the counter or checkout, and bursts of 10 or more reviews in a single day. The author notes that none of these is necessarily a problem alone, and that their combination over time seems to raise risk. The detailed numbers came from a single case, and the author labels some conclusions as an assumption. Their advice was to submit the appeal form anyway so the case is logged, and to avoid clustered review spikes.</p>
+<p>Our reading: this is a reasonable warning, not proof. It fits Google's own wording that it acts when it detects suspicious reviews, but nobody outside Google knows its exact rules.</p>
+
+<h2>The 72-hour plan</h2>
+<table>
+<tr><th>When</th><th>What to do</th></tr>
+<tr><td><strong>Hour 0 to 2</strong></td><td>Match your situation to the table. Take screenshots of your profile: rating, review count, the reviews tab, and any notice or email from Google. Save the date and time. Do not change your business name, category or address in a panic.</td></tr>
+<tr><td><strong>Hour 2 to 24</strong></td><td>Ask the customer who says they posted to send a screenshot of their own post and to update their Google Maps app. Do not ask them to delete and repost. Tell your team not to send any new review requests until you know the situation.</td></tr>
+<tr><td><strong>Day 2 to 3</strong></td><td>If the review is still not visible and the paused notice has not gone away, use Google's "contact support" option for missing reviews, once. Attach your evidence. If you were told a review was removed by mistake, use the request-a-review option from the notice. Meanwhile keep replying to the reviews that are visible.</td></tr>
+<tr><td><strong>Day 4 onward</strong></td><td>If it is still paused, remember that agencies have seen blocks that last about 30 days. Plan for a slow month: share your reviews on your website, keep replying, and fix your review habits (see below) before the pause ends.</td></tr>
+</table>
+
+<h2>Six mistakes that make it worse</h2>
+<ol>
+<li><strong>Asking everyone to post again, immediately.</strong> If the first review was only delayed, you now have duplicates and a sudden burst. If there is a spam filter running, a burst can look like a spike. Agency guidance we reviewed also says not to ask customers to repost during a bug or purge.</li>
+<li><strong>Buying reviews or "fixing" the count with a service.</strong> Incentives and fake reviews break Google's policy and can lead to removal or restrictions. Sellers who promise guaranteed review removal or instant reviews cannot control Google.</li>
+<li><strong>Filing many tickets.</strong> One well-documented request is clearer. Piles of repeated tickets give Google nothing new.</li>
+<li><strong>Offering rewards for the next review.</strong> Gifts, discounts and free items in exchange for reviews are not allowed.</li>
+<li><strong>Telling staff to hit a review target.</strong> Google's 2026 rules do not allow merchants to ask staff to solicit a certain number of reviews, or reviews with specific content such as a staff member's name.</li>
+<li><strong>Stopping all replies.</strong> A pause affects new reviews. Your existing reviews, your replies, your photos and your profile information are still yours to manage.</li>
+</ol>
+
+<h2>Why it happens to honest shops too: the review rhythm problem</h2>
+<p>Many Pakistani and Gulf businesses collect reviews in a very natural way, but one that creates a pattern. Think about:</p>
+<ul>
+<li>A sale day or Eid rush, after which the owner sends one WhatsApp message to the whole customer list.</li>
+<li>A wedding or event season where dozens of customers are served in the same week.</li>
+<li>A QR code stand at the counter that every customer is told to scan in the same hour.</li>
+</ul>
+<p>None of this is wrong in itself, and we are not saying any of it causes a pause. We are saying that it creates <strong>a sudden jump from a few reviews a month to many in a day</strong>, and spam systems look for jumps. A steadier habit is easier on you:</p>
+<ul>
+<li><strong>Ask every customer, every day,</strong> as part of normal service. Do not pick only the happy ones. Selecting only satisfied customers is something Google's rules warn against.</li>
+<li><strong>Use one short, neutral request.</strong> Do not suggest what to write.</li>
+<li><strong>Do not save up requests</strong> for one big weekly blast.</li>
+<li><strong>Do not pressure people</strong> to review while they stand at your counter.</li>
+</ul>
+<p>For a full beginner plan, see our guide on getting your first 10 reviews. For the rules on staff and wording, see our reply, report and fix guide (links below).</p>
+
+<h2>Keep an evidence log</h2>
+<p>Whether the problem is a bug, a block or a real removal, a simple log helps you and any support person who looks at your case. Copy this into a spreadsheet and update it once a week, and every time something changes.</p>
+<table>
+<tr><th>Date and time</th><th>Rating</th><th>Review count</th><th>What changed</th><th>Screenshot saved?</th><th>Action taken</th></tr>
+<tr><td>26 Dec, 10:30</td><td>4.6</td><td>212</td><td>Normal</td><td>Yes</td><td>None</td></tr>
+<tr><td>27 Dec, 10:30</td><td>4.6</td><td>205</td><td>Count dropped by 7</td><td>Yes</td><td>Checked reasons, no ticket yet</td></tr>
+</table>
+<p>The numbers above are an example only, not real data.</p>
+
+<h2>Copy-paste messages</h2>
+<p><strong>To your team (Roman Urdu):</strong></p>
+<p>"Aaj se naye review requests rok dein jab tak main na batoon. Kisi customer ko dobara review dene ko na kahein. Agar koi customer kahe ke review nazar nahi aa raha, uska naam aur screenshot mujhe bhej dein. Purane reviews ke replies normal tareeqe se dete rahein."</p>
+<p><strong>To a customer who says the review is not showing (Roman Urdu):</strong></p>
+<p>"Aap ka bohat shukriya. Google kabhi kabhi reviews check karne mein kuch din laga deta hai. Meherbani karke Google Maps app update kar lein aur apni post ka screenshot bhej dein. Hum dekhte hain."</p>
+<p><strong>To a customer who says the review is not showing (English):</strong></p>
+<p>"Thank you for taking the time. Google sometimes takes a few days to check reviews before they appear. Please make sure your Google Maps app is updated, and feel free to send us a screenshot of your post. We will keep an eye on it."</p>
+
+<h2>What about the new Google Reviews API?</h2>
+<p>In December 2026 Google released a new Business Profile Reviews API in alpha (v1alpha), as reported by Search Engine Roundtable. It is a tool for developers and software providers to list and reply to reviews. It does not change the rules above and does not give you a way to bring back removed reviews. If you only have one or two branches, you do not need it.</p>
+
+<h2>Your 30-day review health plan</h2>
+<table>
+<tr><th>Days</th><th>Action</th></tr>
+<tr><td>1 to 3</td><td>Identify delayed, missing or paused. Take screenshots. Start the evidence log.</td></tr>
+<tr><td>4 to 7</td><td>If needed, contact support once with evidence. Keep replying to visible reviews.</td></tr>
+<tr><td>8 to 14</td><td>Review your habits: any staff targets, rewards, counter-only QR rushes or one-day WhatsApp blasts? Fix them.</td></tr>
+<tr><td>15 to 21</td><td>Write a short, neutral review request and train staff to ask every customer, with no wording suggestions.</td></tr>
+<tr><td>22 to 30</td><td>When reviews are open again, restart slowly and steadily. Check your count weekly against your log.</td></tr>
+</table>
+
+<h2>Where we fit</h2>
+<p>Local SEO and Google Business Profile support are part of what Ratech Global does. We are a remote team based in Sahiwal, Punjab, working with businesses in Pakistan and the Gulf. We can help you set up an evidence log, prepare a clear support request and build a steady, policy-safe review routine. We do not work for Google, we cannot restore or remove reviews ourselves, and we do not guarantee review counts, ratings or rankings. Be careful of anyone who does.</p>
+<p><a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/10313341?hl=en" rel="noopener" target="_blank">Google Business Profile Help: About missing or delayed reviews</a></li>
+<li><a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener" target="_blank">Google Maps contribution policy: Prohibited and restricted content</a></li>
+<li><a href="https://www.seroundtable.com/google-business-profiles-spike-in-spam-reviews-42123.html" rel="noopener" target="_blank">Search Engine Roundtable: Google Business Profiles email, detected a spike in spam reviews</a></li>
+<li><a href="https://seroundtable.com/google-business-profile-reviews-vanish-41620.html" rel="noopener" target="_blank">Search Engine Roundtable: Google local reviews go missing for many businesses</a></li>
+<li><a href="https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html" rel="noopener" target="_blank">Search Engine Roundtable: New Google Business Profiles Reviews API (v1alpha)</a></li>
+<li><a href="https://www.sterlingsky.ca/review-posting-blocks-are-surging-heres-the-data-plus-the-patterns-behind-them/" rel="noopener" target="_blank">Sterling Sky: Review posting blocks are surging (agency observation, not a Google statement)</a></li>
+<li><a href="https://www.techwyse.com/news/platform-updates/google-business-profile-reviews-missing-investigation-2026" rel="noopener" target="_blank">Techwyse: Google confirms investigation into missing Business Profile reviews</a></li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/google-business-reviews-reply-report-fix-guide">Google Business Reviews: How to Reply, Report and Fix</a></li>
+<li><a href="/blog/first-10-google-reviews-pakistan-new-business-plan">First 10 Google Reviews in Pakistan</a></li>
+<li><a href="/blog/google-reviews-pakistan-staff-first-plan">Google Reviews in Pakistan: Staff-First Plan</a></li>
+</ul>
+`
+  },
+    {
     slug: "ai-search-visibility-test-is-your-business-cited",
     title: "AI Search Visibility Test: Is Your Business Cited?",
     excerpt: "Does ChatGPT, Gemini or Perplexity mention your business? A repeat-run AI search visibility test you can do yourself: the right questions, a score sheet, a source map, fixes backed by official guidance and a 30-day plan for Pakistan and Gulf businesses.",

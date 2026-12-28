@@ -1,4 +1,151 @@
 export const BLOG_POSTS = [
+{
+    slug: "snapchat-ads-saudi-arabia-small-business-guide",
+    title: "Snapchat Ads in Saudi Arabia: Small Business Guide",
+    excerpt: "Should a small business advertise on Snapchat in Saudi Arabia? Who it suits, what to check before spending (licences and Snap policies), how to set up a first campaign, a 14-day test plan and how to connect ads with Google Maps and reviews.",
+    category: "Social Media",
+    author: "Ratech Global Team",
+    date: "Dec 28, 2026",
+    readTime: "10 min",
+    image: "/images/blog-snapchat-ads-saudi-arabia-small-business-guide.png",
+    tags: ["Snapchat Ads","Saudi Arabia","Social Media Marketing","Small Business","Paid Ads","Gulf"],
+    content: `
+<p>Ask a business owner in Riyadh or Jeddah where their customers spend time, and Snapchat comes up again and again. Snap itself says Saudi Arabia is one of its most important markets. But "lots of people use it" is not a marketing plan. A small business can burn a month of budget on ads that nobody acts on, or run into advertising rules it did not know about.</p>
+<p>This guide is for owners and marketers who want to answer four questions before spending a riyal: <strong>Is Snapchat right for my business? What do I need to check first? How do I run a small, safe first test? And how do I know if it worked?</strong></p>
+<p><em>This is a marketing guide, not legal advice. Advertising rules in Saudi Arabia and Snapchat's policies change. Confirm the current rules with the regulator and with Snap before you spend.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Snapchat is big in Saudi Arabia, and young.</strong> Snap's own executives report more than 25 to 26 million monthly users in the Kingdom, and a Snap Saudi manager said 90 percent of the audience is aged 13 to 34.</li>
+<li><strong>Check the rules first.</strong> Snap reviews every ad, and Saudi Arabia has an advertising licence regime for influencers and paid social content. Know which one applies to you before you pay anyone.</li>
+<li><strong>Start small.</strong> Reports say Snapchat's minimum is about 5 US dollars a day, though Snap recommends more so the ad can learn. Plan a 14-day test, not a six-month commitment.</li>
+<li><strong>Send people somewhere that closes the sale:</strong> a WhatsApp chat, a phone call or a Google Maps listing with good reviews. A weak landing place wastes good ads.</li>
+<li><strong>Measure cost per enquiry,</strong> not impressions.</li>
+</ul>
+
+<h2>Why Snapchat in Saudi Arabia: the numbers, and who said them</h2>
+<p>Different sources give different figures, because they measure different things on different dates. Here is what we found, with the source of each:</p>
+<table>
+<tr><th>Claim</th><th>Who said it</th></tr>
+<tr><td>More than 26 million users in Saudi Arabia</td><td>Snap CEO Evan Spiegel, reported by Saudi Gazette in October 2025</td></tr>
+<tr><td>More than 25 million monthly active users, about 70 minutes a day on average</td><td>Snap Saudi Arabia's general manager, reported by Gulf News</td></tr>
+<tr><td>90 percent of the audience aged 13 to 34</td><td>Same Gulf News report</td></tr>
+<tr><td>Monthly addressable reach (people who can be reached by ads) of more than 22 million</td><td>Snap's regional business lead, in an Arab News interview</td></tr>
+<tr><td>About 24.7 million Saudi users in January 2025</td><td>DataReportal, as quoted by SocialPilot</td></tr>
+</table>
+<p>Notice that "users" and "reach by ads" are not the same number, and that most of these figures come from Snap itself. The safe reading is: <strong>a very large share of Saudi internet users are on Snapchat, mostly young, and your ads can reach millions of them.</strong> Do not copy a single percentage into your proposal without naming the source and date.</p>
+
+<h2>Is Snapchat right for your business?</h2>
+<table>
+<tr><th>Business type</th><th>Fit</th><th>Why</th></tr>
+<tr><td>Restaurant, cafe, dessert shop</td><td>Often good</td><td>Local, visual, young customers, quick decisions. Pair with Google Maps.</td></tr>
+<tr><td>Salon, spa, barber</td><td>Often good</td><td>Visual proof (before and after). Follow privacy rules and do not show clients without consent.</td></tr>
+<tr><td>Fashion, beauty, gifts, e-commerce</td><td>Often good</td><td>Young audience, product videos, easy link to a store. Check store registration rules.</td></tr>
+<tr><td>Events, entertainment, fitness</td><td>Often good</td><td>Short-term offers and local reach.</td></tr>
+<tr><td>Clinics and healthcare</td><td>Possible, with care</td><td>Snap's ad policy limits collecting health information, and Saudi health advertising has its own rules. Confirm first.</td></tr>
+<tr><td>Real estate, accountants, legal</td><td>Possible, with care</td><td>These are regulated. See our real estate and accountant guides, and confirm licence and advertising requirements with the regulator.</td></tr>
+<tr><td>B2B services with older decision makers</td><td>Test small or skip</td><td>The audience skews young. LinkedIn or Google search may fit better.</td></tr>
+</table>
+<p>"Often good" is our judgement from how the platform works, not a guarantee. Your own 14-day test is the real answer.</p>
+
+<h2>Before you spend: the rules checklist</h2>
+<h3>1. Snap's advertising policies</h3>
+<p>Snap says all ads are subject to its review and approval, and that ads must comply with applicable laws, industry codes and cultural sensitivities in each place where they run. Snap also reserves the right to ask for factual proof of claims, and for documents showing that you hold any licence your ad requires. Its policies restrict collecting sensitive data, including health information. Read the policy page before you write your first ad.</p>
+<h3>2. Saudi advertising licence rules</h3>
+<p>Saudi Arabia's media regulator (GCAM) introduced the "Mawthooq" licence in 2022 for people who publish advertising content on social media. Reports from Asharq Al-Awsat described the licence as costing 15,000 Saudi riyals and valid for three years, and said foreign residents must go through a licensed local agency or an investment licence. In 2024, Gulf News reported that the Ministry of Commerce warned businesses against promoting celebrities visiting the Kingdom unless they hold the licence.</p>
+<p><strong>What we could not confirm:</strong> whether a business that simply buys ads through its own Snapchat Ads Manager account needs its own licence. The coverage we found is about influencers and people publishing paid content. Do not assume yes or no. Ask the regulator or a Saudi legal adviser, and ask before you hire an influencer. Also check whether your online store needs to be registered, since reports mention the Maroof platform for stores promoted by influencers.</p>
+<h3>3. Your sector's rules</h3>
+<p>Clinics, real estate, accounting, finance and food all have sector rules. Our guides on those sectors list the regulator for each. If in doubt, leave out claims such as "best", "guaranteed" and "cheapest".</p>
+
+<h2>Your first campaign: a simple setup</h2>
+<h3>Instant Create or Advanced Create?</h3>
+<p>Guides to Snapchat's Ads Manager describe two paths. <strong>Instant Create</strong> builds a single ad quickly and suits beginners. <strong>Advanced Create</strong> gives more control over objectives, audiences, placements, budgets and schedules. For a first test, Instant Create is fine. Earlier versions of Instant Create included a "Promote Local Place" goal for driving visits to a storefront, but Snap's tools change, so check what your Ads Manager shows today.</p>
+<h3>Pick one goal</h3>
+<p>One reported list of Ads Manager objectives is: Awareness and Engagement, Traffic, Leads, App Promotion and Sales. For a local business, choose <strong>one</strong> action: a WhatsApp message, a phone call, a visit to your store, or a website visit.</p>
+<h3>Budget</h3>
+<p>Secondary sources, quoting Snap's pricing information, say the minimum spend is about 5 US dollars a day and that Snap recommends roughly 20 to 50 dollars a day for new ads to finish their learning phase. Treat these as reported figures and confirm them inside your own Ads Manager, because minimums and currencies can change. The practical point: <strong>a very small daily budget gives the system little to learn from, so run a short test at a budget you can afford to lose.</strong></p>
+<h3>Audience</h3>
+<p>Choose the city (Riyadh, Jeddah, Dammam, or the district you actually serve), the age range of your buyers and Arabic as the language. Do not target all of Saudi Arabia if you deliver in one city.</p>
+<h3>Creative</h3>
+<ul>
+<li>Use vertical video (9:16). Put the offer and the shop name in the first seconds.</li>
+<li>Write in natural Arabic that your customers actually use. Have a native speaker check it.</li>
+<li>One clear call to action per ad.</li>
+<li>Only show real products, real prices and real people who agreed to appear.</li>
+</ul>
+<table>
+<tr><th>Arabic call to action (examples)</th><th>Meaning</th></tr>
+<tr><td>احجز الآن</td><td>Book now</td></tr>
+<tr><td>تواصل معنا عبر واتساب</td><td>Contact us on WhatsApp</td></tr>
+<tr><td>اتصل الآن</td><td>Call now</td></tr>
+<tr><td>زورونا اليوم</td><td>Visit us today</td></tr>
+<tr><td>اطلب الآن</td><td>Order now</td></tr>
+</table>
+
+<h2>Where should the ad send people?</h2>
+<p>This is the step most generic guides skip. If your ad sends people to a weak page, the ad gets the blame.</p>
+<ul>
+<li><strong>Local shops:</strong> send people to WhatsApp or a call, and make sure your Google Business Profile is complete, with the right hours and a rating you are happy for new customers to see. Many people will check your Google Maps listing and reviews before they visit. See our guides on raising your rating and handling reviews.</li>
+<li><strong>Online stores:</strong> send people to the exact product page, not your home page.</li>
+<li><strong>Services:</strong> send people to a short enquiry form or WhatsApp with a pre-filled message.</li>
+</ul>
+<p>Snapchat has also tested a "Promoted Places" format that highlights businesses on Snap Map. When Snap announced it in October 2024, it was in closed testing with large brands, and we could not confirm that it is available to small advertisers in Saudi Arabia. Ask your Snap contact or check Ads Manager.</p>
+
+<h2>How to measure: cost per enquiry</h2>
+<p>Impressions look impressive and prove nothing. Track what you can count:</p>
+<p><strong>Cost per enquiry = money spent / number of enquiries</strong></p>
+<p>Example (invented numbers, only to show the method): if you spend 700 riyals over 14 days and receive 35 WhatsApp enquiries, your cost per enquiry is 20 riyals. If 7 of those become customers, your cost per customer is 100 riyals. Compare that with what a customer is worth to you.</p>
+<ul>
+<li>Ask every new customer "How did you find us?" and write it down.</li>
+<li>Use a separate WhatsApp number or a unique link for the ad, so you can count enquiries.</li>
+<li>If you have a website, install the Snap Pixel and set up events, or use another tracking method you trust.</li>
+</ul>
+
+<h2>A 14-day test plan</h2>
+<table>
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>Before day 1</td><td>Complete the rules checklist. Fix your Google Business Profile. Prepare a WhatsApp number or link just for the ad. Shoot two short vertical videos.</td></tr>
+<tr><td>1 to 3</td><td>Launch two ads with one goal and one audience. Do not change anything for 3 days.</td></tr>
+<tr><td>4 to 7</td><td>Check enquiries, not just clicks. Reply to every enquiry quickly. Note questions people ask.</td></tr>
+<tr><td>8 to 10</td><td>Pause the weaker ad. Try a new first 3 seconds on the stronger one.</td></tr>
+<tr><td>11 to 14</td><td>Calculate cost per enquiry and per customer. Decide: stop, repeat or scale slowly.</td></tr>
+</table>
+
+<h2>Mistakes to avoid</h2>
+<ol>
+<li><strong>Skipping the licence and policy check.</strong> A rejected ad or a regulator problem costs more than the ad.</li>
+<li><strong>Boosting with no goal.</strong> "Get more followers" is not a business goal.</li>
+<li><strong>Using translated English text.</strong> Write Arabic that sounds Saudi, not machine-made.</li>
+<li><strong>Slow replies.</strong> A Snapchat enquiry is impulsive. Reply in minutes, not days.</li>
+<li><strong>Promising results.</strong> No agency can honestly guarantee sales from ads.</li>
+<li><strong>Buying a bundle without reading it.</strong> Some partner offers require a minimum spend. Read the terms.</li>
+</ol>
+
+<h2>Where we fit</h2>
+<p>Social media and local search are part of what Ratech Global does. We are a remote team based in Sahiwal, Punjab, with no office in Saudi Arabia. We can plan your test, write the brief, review your Arabic with a native speaker, set up tracking and connect your ads to a strong Google Business Profile. We are not lawyers, we do not issue or replace advertising licences, and we do not guarantee sales or a fixed cost per lead. For licence questions, speak to the regulator or a Saudi legal adviser.</p>
+<p><a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://saudigazette.com.sa/article/656090/SAUDI-ARABIA/Snapchat-reaches-26-million-users-in-Saudi-Arabia-says-CEO-Evan-Spiegel-at-FII9" rel="noopener" target="_blank">Saudi Gazette: Snapchat reaches 26 million users in Saudi Arabia</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/snapchat-dominates-among-saudi-youth-with-90-of-users-aged-13-34-1.500043687" rel="noopener" target="_blank">Gulf News: Snapchat dominates among Saudi youth</a></li>
+<li><a href="https://www.arabnews.pk/node/2548521" rel="noopener" target="_blank">Arab News: If it is happening in the Kingdom, chances are it is on Snapchat</a></li>
+<li><a href="https://snap.com/ad-policies" rel="noopener" target="_blank">Snap Advertising Policies</a></li>
+<li><a href="https://english.aawsat.com/node/3793846" rel="noopener" target="_blank">Asharq Al-Awsat: Saudi Arabia requires social media influencers to obtain a licence</a></li>
+<li><a href="https://gulfnews.com/world/gulf/saudi/saudi-arabia-tightens-rules-on-influencer-ads-with-mandatory-licensing-1.1733131320843" rel="noopener" target="_blank">Gulf News: Saudi Arabia tightens rules on influencer ads</a></li>
+<li><a href="https://newsroom.snap.com/launching-sponsored-snaps-and-promoted-places" rel="noopener" target="_blank">Snap Newsroom: Launching Sponsored Snaps and Promoted Places</a></li>
+<li><a href="https://admiral.media/faq-items/can-small-businesses-advertise-on-snapchat/" rel="noopener" target="_blank">Admiral Media: Can small businesses advertise on Snapchat?</a> (third party, quoting Snap pricing)</li>
+<li><a href="https://www.socialmediaexaminer.com/snapchat-advertising-a-step-by-step-guide/" rel="noopener" target="_blank">Social Media Examiner: Snapchat advertising step-by-step guide</a> (2022, for comparison)</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/how-to-raise-google-rating-math-and-method">How to Raise Your Google Rating: Math and Method</a></li>
+<li><a href="/blog/restaurant-seo-saudi-arabia-maps-menus-orders">Restaurant SEO in Saudi Arabia</a></li>
+<li><a href="/blog/salon-spa-seo-saudi-arabia-privacy-first-guide">Salon and Spa SEO in Saudi Arabia</a></li>
+</ul>
+`
+  },
     {
     slug: "how-to-raise-google-rating-math-and-method",
     title: "How to Raise Your Google Rating: Math and Method",

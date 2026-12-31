@@ -1,4 +1,145 @@
 export const BLOG_POSTS = [
+    {
+    slug: "google-business-profile-year-end-checklist-2027",
+    title: "Google Business Profile Year-End Checklist for 2027",
+    excerpt: "A 30-minute Google Business Profile audit for the new year: name, category, hours, Ramadan and Eid hours, description, photos, posts, reviews and tracking. A scored checklist and a 30-day plan for Pakistan and Gulf businesses.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Dec 31, 2026",
+    readTime: "10 min",
+    image: "/images/blog-google-business-profile-year-end-checklist-2027.png",
+    tags: ["Google Business Profile","Local SEO Checklist","Ramadan Hours","Profile Audit","2027","Pakistan","Gulf"],
+    content: `
+<p>Most businesses set up their Google Business Profile once, and then forget it. A year later the phone number has changed, the Eid hours are wrong, the best photos are from 2023, and three reviews have never been answered. Customers do not blame Google for that. They blame <strong>you</strong>.</p>
+<p>The end of the year is a good time to fix this. This guide gives you a <strong>30-minute audit</strong> you can score yourself, a special section for <strong>Ramadan and Eid 2027</strong>, and a <strong>30-day plan</strong> for January. It is written for owners in Pakistan and the Gulf, but the checklist works anywhere.</p>
+<p><em>This is a marketing guide, not legal advice. Google changes its tools and rules, so confirm anything important on Google's help pages, which we link at the end.</em></p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Audit once, then fix in order:</strong> accuracy first (name, hours, phone, website), then content (photos, posts, services), then reviews, then tracking.</li>
+<li><strong>Ramadan 2027 is expected to start on 8 February in Saudi Arabia and the Gulf, and on 9 February in Pakistan.</strong> The date depends on moon sighting. Plan your hours now.</li>
+<li><strong>Do not stuff your business name with keywords.</strong> Use the name on your signboard.</li>
+<li><strong>Record your numbers on 1 January</strong> (rating, review count, calls, direction requests) so that you can prove progress in December 2027.</li>
+</ul>
+
+<h2>How to use this checklist</h2>
+<p>Open your profile on your phone and on a computer. For each item below, give yourself a score: <strong>0</strong> = wrong or missing, <strong>1</strong> = partly right, <strong>2</strong> = correct and current. Write the scores in a sheet. Anything with 0 is a job for this week. Anything with 1 is a job for this month.</p>
+
+<h2>Part 1: Accuracy (fix these first)</h2>
+<table>
+<tr><th>Check</th><th>What good looks like</th><th>Score</th></tr>
+<tr><td>You can log in</td><td>At least two trusted people have owner or manager access. Your recovery details are current. Do not share verification codes with anyone.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Business name</td><td>Matches the name on your signboard, bills and visiting cards. No keywords, no city names, no slogans added to the name.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Primary category</td><td>The one that best describes your main business. Check it against how your competitors in the top results are listed.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Address or service area</td><td>Correct and consistent with your website. If you are not open to walk-in customers, check Google's rules before showing an address.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Phone and website link</td><td>The number rings. The link opens a working page on mobile. Both match your website footer.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Regular hours</td><td>Match what a customer will find at your door today, including prayer-time breaks if you close for them.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Duplicate profiles</td><td>Search your business name and phone. One business location should have one profile.</td><td>0 / 1 / 2</td></tr>
+</table>
+<h3>A note on the business name</h3>
+<p>Google's guidelines say your name should reflect your real-world name. They also say that special characters or legal terms such as LLC, LTD or INC are not allowed in the name unless you can show real-world proof, such as signage, business cards or invoices, that consistently displays them. Adding "Best AC Repair Lahore" to a shop that is called "Ali Traders" is the kind of change that can get a profile suspended or edited.</p>
+
+<h2>Part 2: Hours, including Ramadan and Eid 2027</h2>
+<p>Google's help page explains two settings. Regular hours are for your normal weekly schedule. <strong>Special hours</strong> are for holidays or other temporary periods. Another Google page adds that special hours cover days when your business temporarily adjusts its hours or stays closed for six days in a row or fewer. Google also notes that on a public holiday, if you do not set special hours, it may warn users that your hours might differ from those shown.</p>
+<p>That matters in Ramadan and Eid, when many shops, clinics and restaurants change their timings.</p>
+<h3>Expected dates (not confirmed)</h3>
+<table>
+<tr><th>Event</th><th>Expected date</th><th>Source</th></tr>
+<tr><td>First day of Ramadan, Saudi Arabia, UAE and the Gulf</td><td>Monday 8 February 2027</td><td>Wego, using the Umm al-Qura calendar, and Gulf News</td></tr>
+<tr><td>First day of Ramadan, Pakistan</td><td>Tuesday 9 February 2027, depending on the Central Ruet-e-Hilal Committee</td><td>UrduPoint</td></tr>
+<tr><td>Eid al-Fitr, Saudi Arabia and the Gulf</td><td>Tuesday 9 March 2027</td><td>Wego</td></tr>
+<tr><td>Eid al-Fitr, Pakistan</td><td>Around 10 March 2027</td><td>UrduPoint and Daily Pakistan</td></tr>
+</table>
+<p>Every source calls these dates expected, because they depend on moon sighting. So plan to <strong>update your hours again</strong> once the official announcement is made.</p>
+<h3>A simple hours plan</h3>
+<ol>
+<li><strong>Now (January):</strong> decide your Ramadan timings. Write them down.</li>
+<li><strong>Early February:</strong> update your hours once the start date is announced. Google's help pages describe special hours for temporary periods, so check which setting your Business Profile offers for a whole month. If you change regular hours for Ramadan, set yourself a reminder to change them back after Eid.</li>
+<li><strong>Before Eid:</strong> set special hours for each Eid day, including days you are closed.</li>
+<li><strong>After Eid:</strong> return to normal hours and check them on your phone.</li>
+</ol>
+<p>You can also post a short update on your profile to tell customers the new timings.</p>
+<table>
+<tr><th>Language</th><th>Example line for a post or description</th></tr>
+<tr><td>English</td><td>Ramadan hours: open 10 AM to 4 PM and 8 PM to 1 AM.</td></tr>
+<tr><td>Arabic</td><td>ساعات العمل خلال شهر رمضان</td></tr>
+<tr><td>Urdu</td><td>رمضان کے اوقات</td></tr>
+</table>
+<p>Replace the timings with your own. The English times above are only an example.</p>
+
+<h2>Part 3: Content that customers see</h2>
+<table>
+<tr><th>Check</th><th>What good looks like</th><th>Score</th></tr>
+<tr><td>Description</td><td>Written in plain language, says what you do, where, and who you serve. Google's guidelines do not allow links in the description or price-and-discount style promotion there. Add Arabic or Urdu if your customers use it.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Services or products</td><td>Your main services are listed with a short, honest description. Prices only if they are accurate.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Photos</td><td>Recent photos of the shop front, inside, team (with permission) and your best work. Remove blurry or outdated ones. Do not use stock photos of a place that is not yours.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Posts</td><td>At least one post a month: an offer, an event, new hours, a new service. Google's own playbook suggests posting timely updates, offers or events.</td><td>0 / 1 / 2</td></tr>
+<tr><td>Booking, order or contact buttons</td><td>If customers can book or order, the link is visible and works. Google's playbooks list making it easy to book and order as a best practice.</td><td>0 / 1 / 2</td></tr>
+</table>
+<p>Google published a set of official Business Profile best-practice playbooks in 2026. A local SEO agency that reviewed them noted that the advice is very similar across industries. So there is no secret: the basics, done properly and kept current, are what Google itself recommends.</p>
+
+<h2>Part 4: Reviews</h2>
+<p>Do a year-end review of your reviews. It takes ten minutes.</p>
+<ol>
+<li><strong>Count your stars</strong> and calculate your true average. Our guide on raising your rating shows the formula.</li>
+<li><strong>Answer every unanswered review,</strong> positive or negative. Keep replies short, polite and free of private details.</li>
+<li><strong>List the top three complaints.</strong> If the same problem appears again and again, fix the cause.</li>
+<li><strong>Check your request habits.</strong> Ask every customer, offer no rewards, set no staff quotas and do not script the review. Google's policies prohibit incentives and selective soliciting.</li>
+<li><strong>Save the numbers:</strong> rating, review count, date.</li>
+</ol>
+
+<h2>Part 5: Tracking</h2>
+<p>You cannot improve what you do not measure. On 1 January, write down:</p>
+<table>
+<tr><th>Metric</th><th>Where to find it</th><th>1 Jan 2027</th></tr>
+<tr><td>Rating and review count</td><td>Your profile</td><td></td></tr>
+<tr><td>Calls</td><td>Profile performance</td><td></td></tr>
+<tr><td>Website clicks</td><td>Profile performance</td><td></td></tr>
+<tr><td>Direction requests</td><td>Profile performance</td><td></td></tr>
+<tr><td>Number of photos and posts</td><td>Your profile</td><td></td></tr>
+</table>
+<p>Check the same numbers on the first of every month. Ask new customers "How did you find us?" and write the answer down. These notes are better than any guess.</p>
+
+<h2>Your 30-day plan for January</h2>
+<table>
+<tr><th>Days</th><th>What to do</th></tr>
+<tr><td>1 to 3</td><td>Run the audit and score every item. Write the baseline numbers. Fix every 0 in Part 1.</td></tr>
+<tr><td>4 to 10</td><td>Fix hours and contact details. Write your Ramadan and Eid timings. Answer all unanswered reviews.</td></tr>
+<tr><td>11 to 17</td><td>Add new photos. Update the description and services. Remove duplicates or request fixes.</td></tr>
+<tr><td>18 to 24</td><td>Publish your first monthly post. Set up a simple review request that is the same for every customer.</td></tr>
+<tr><td>25 to 31</td><td>Re-score the audit. Compare the numbers. Plan the Ramadan update for early February.</td></tr>
+</table>
+
+<h2>What most checklists leave out</h2>
+<p>The audit and checklist pages we looked at, from software vendors and agencies, mostly cover name, address and phone consistency, categories, photos, posts and tracking. That is useful, but we found little on <strong>Ramadan and Eid hours</strong>, little on <strong>Arabic and Urdu profile text</strong>, and little on <strong>how the review habits of staff can break Google's rules</strong>. Those three matter a great deal for businesses in Pakistan and the Gulf, so we put them in the checklist above.</p>
+<p>We also do not repeat claims such as "Google's algorithm in 2026 rewards new attributes" that we could not trace to a Google statement. Treat ranking claims, from us or anyone else, as opinions unless Google says them.</p>
+
+<h2>Where we fit</h2>
+<p>Local SEO and Google Business Profile care are part of what Ratech Global does. We are a remote team based in Sahiwal, Punjab, working with businesses in Pakistan and the Gulf. We can run this audit with you, prepare your Ramadan and Eid timings, write Arabic or Urdu profile text with a native check, and set up your monthly tracking. We do not work for Google, we cannot change your ranking by request, and we do not guarantee rankings, calls or reviews.</p>
+<p><a href="/consultation">Book a free consultation</a> or see our <a href="/services">services</a>.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/10515606" rel="noopener" target="_blank">Google Business Profile Help: Edit your business hours</a></li>
+<li><a href="https://support.google.com/business/answer/10417060" rel="noopener" target="_blank">Google Business Profile Help: Special hours and More hours</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile guidelines: Representing your business on Google</a></li>
+<li><a href="https://services.google.com/fh/files/helpcenter/official_gbp_best_practices_playbook_2026.pdf" rel="noopener" target="_blank">Google Business Profile best practices playbook 2026</a></li>
+<li><a href="https://blog.wego.com/ramadan-2027/" rel="noopener" target="_blank">Wego: When is Ramadan 2027?</a></li>
+<li><a href="https://www.urdupoint.com/islam/ramadan.html" rel="noopener" target="_blank">UrduPoint: Ramadan 2027 start date for Pakistan</a></li>
+<li><a href="https://en.dailypakistan.com.pk/10-Dec-2026/ramadan-2027-expected-to-start-on-february-8-check-eidul-fitr-dates" rel="noopener" target="_blank">Daily Pakistan: Ramadan 2027 expected dates</a></li>
+<li><a href="https://gulfnews.com/uae/ramadan/when-does-ramadan-2027-begin-everything-you-need-to-know-1.500630523" rel="noopener" target="_blank">Gulf News: When does Ramadan 2027 begin?</a></li>
+<li><a href="https://whitespark.ca/blog/top-takeaways-from-the-new-google-business-profile-playbooks/" rel="noopener" target="_blank">Whitespark: Top takeaways from the new Google Business Profile playbooks</a></li>
+<li><a href="https://www.vendasta.com/blog/how-to-audit-google-business-profile/" rel="noopener" target="_blank">Vendasta: How do you audit a Google Business Profile?</a> (compared, vendor page)</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/how-to-raise-google-rating-math-and-method">How to Raise Your Google Rating: Math and Method</a></li>
+<li><a href="/blog/google-reviews-paused-or-missing-owner-fix-plan">Google Reviews Paused or Missing? Owner's Fix Plan</a></li>
+<li><a href="/blog/google-business-reviews-reply-report-fix-guide">Google Business Reviews: How to Reply, Report and Fix</a></li>
+</ul>
+`
+  },
 {
     slug: "snapchat-ads-saudi-arabia-small-business-guide",
     title: "Snapchat Ads in Saudi Arabia: Small Business Guide",

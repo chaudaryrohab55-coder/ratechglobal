@@ -1,5 +1,94 @@
 export const BLOG_POSTS = [
     {
+    slug: "7-google-maps-mistakes-that-send-customers-to-competitors",
+    title: "7 Google Maps Mistakes That Send Customers Elsewhere",
+    excerpt: "Wrong hours, a keyword-stuffed name, old photos, duplicate profiles: 7 Google Maps mistakes seen through your customer's eyes, with Google's own rules and a 5-minute self-test you can run today.",
+    category: "Local SEO",
+    author: "Ratech Global Team",
+    date: "Jan 2, 2027",
+    readTime: "9 min",
+    image: "/images/blog-7-google-maps-mistakes.png",
+    tags: ["Google Maps","Google Business Profile","Local SEO","Business Listing Mistakes","Saudi Arabia","UAE","Pakistan"],
+    content: `
+<p>Most owners check their Google Business Profile like an owner: "Is it verified? Is it live?" Your customer checks it differently. They are standing outside, or sitting in a car, with three competitors on the map and about ten seconds of patience. Whatever looks wrong, they tap the next one.</p>
+<p>This guide walks through seven mistakes <strong>from the customer's side of the screen</strong>. For each one you get what the customer sees, what Google's own help pages say, and a fix you can finish in about five minutes. At the end there is a self-test you can run on your phone today.</p>
+<p><em>Marketing guide only. Google's rules change and Google decides what is published or suspended. We cannot guarantee rankings or reinstatement.</em></p>
+
+<h2>Mistake 1: Hours that are wrong or stale</h2>
+<p><strong>What the customer sees:</strong> "Open" at 9 pm, drives over, and finds a locked shutter. Or "Closed" while you are actually open, so they never come.</p>
+<p><strong>What Google says:</strong> Google's help pages say that for holidays or other temporary periods you should set special hours, and that without them Google may warn users on public holidays. Regular customer-facing hours are also part of Google's representation guidelines.</p>
+<p><strong>Why it matters in the Gulf and Pakistan:</strong> Ramadan and Eid change timings for almost every shop. Ramadan 2027 is expected from about 8 February in Saudi Arabia and the Gulf and 9 February in Pakistan (expected dates, they depend on moon sighting). If your hours still show normal timings, customers will be misled.</p>
+<p><strong>Fix in 5 minutes:</strong> Open your profile, edit hours, add special hours for Eid and any change. Set a phone reminder to switch back.</p>
+
+<h2>Mistake 2: Keywords added to the business name</h2>
+<p><strong>What the customer sees:</strong> "Al Noor Dental Clinic Best Dentist Cheap Implants Riyadh". It looks like spam, and it is not the name on your signboard, so they doubt it.</p>
+<p><strong>What Google says:</strong> Your name should reflect your real-world name. Google's guidelines list taglines, store codes, hours, phone numbers, URLs and irrelevant legal terms as things to keep out, and say violations can lead to suspension.</p>
+<p><strong>Fix in 5 minutes:</strong> Compare your profile name with your signboard, invoice and website. Make them the same. Put the services in the description and categories instead.</p>
+
+<h2>Mistake 3: Photos that do not match reality</h2>
+<p><strong>What the customer sees:</strong> No photos, one blurry logo, or a shop that looks different from the photos. They cannot recognise your place when they arrive.</p>
+<p><strong>What Google says:</strong> Photos should be in focus, well lit, and not heavily filtered, so the image represents reality. Google's tips suggest at least three exterior photos so customers can recognise your business, plus interior, product and team photos. Files are JPG or PNG, between 10 KB and 5 MB, and new photos can take 24 to 48 hours to appear.</p>
+<p><strong>Note:</strong> Some blogs claim an old photo "hurts your ranking". We could not find that in Google's help pages, so we do not claim it. The real cost is simpler: a customer who cannot recognise your shop leaves.</p>
+<p><strong>Fix in 5 minutes:</strong> Take three exterior photos from the direction customers arrive, in daylight. Upload them today.</p>
+
+<h2>Mistake 4: The pin or address is slightly off</h2>
+<p><strong>What the customer sees:</strong> The map sends them to the next street, or to a building behind yours. In our experience this is a common reason for "I could not find you" calls.</p>
+<p><strong>What Google says:</strong> Enter the complete and exact address and check the pin location. If you do not serve customers at your address, Google says to leave the address blank and use a service area. P.O. boxes and virtual offices are not eligible.</p>
+<p><strong>Also know:</strong> Google may update your profile from other sources or from user suggestions. Its help page says that if you do not respond to certain suggested edits within four days, Google may publish them automatically when supported by public information. So check your profile now and then, because someone else may have changed it.</p>
+<p><strong>Fix in 5 minutes:</strong> Open Maps, search your name, tap "Directions" from a friend's location, and see where it lands.</p>
+
+<h2>Mistake 5: A duplicate profile</h2>
+<p><strong>What the customer sees:</strong> Two listings for the same shop. One shows an old phone number or old hours. They call the wrong one.</p>
+<p><strong>What Google says:</strong> Duplicates can be reported with "Suggest an edit" in Maps, or you can ask support to merge them. Merging needs the same business at the same location. Removing a duplicate removes its content and managers, so if you own both, keep the verified one.</p>
+<p><strong>Fix in 5 minutes:</strong> Search your business name and your old name in Maps. If two appear, note both links and start the duplicate report. Do not delete anything before you read the help page.</p>
+
+<h2>Mistake 6: Broken phone or website link</h2>
+<p><strong>What the customer sees:</strong> The call button rings out, or the website button opens an error page. (This one is our observation from audits, not a Google statement.)</p>
+<p><strong>What Google says:</strong> The phone number should connect to your individual location and be under your control. The description should not contain links, promotions or prices.</p>
+<p><strong>Fix in 5 minutes:</strong> Tap your own call and website buttons from a phone on mobile data. Test WhatsApp if you list it on your website.</p>
+
+<h2>Mistake 7: Too many or wrong categories</h2>
+<p><strong>What the customer sees:</strong> A "Restaurant" that also says "Travel agency". Confusing, and not the result they searched for.</p>
+<p><strong>What Google says:</strong> Use as few categories as possible to describe what the business IS, not what it sells.</p>
+<p><strong>Fix in 5 minutes:</strong> Choose one primary category that matches the main reason people visit. Add secondary ones only if they are truly part of the business.</p>
+
+<h2>The 5-minute customer self-test</h2>
+<ol>
+<li>Search your business on your phone, as a stranger would, with Wi-Fi off.</li>
+<li>Does the name match your signboard exactly?</li>
+<li>Are today's hours right? Check the next holiday too.</li>
+<li>Are there exterior photos you would recognise from the road?</li>
+<li>Tap Directions. Does it land at your door?</li>
+<li>Tap Call and Website. Do both work?</li>
+<li>Is there only one listing? Read the latest reviews: have you replied to any?</li>
+</ol>
+<p>Score one point for each yes. Below 6 of 7? Fix the lowest first.</p>
+
+<h2>Also watch out: edits can trigger review</h2>
+<p>Google says edits that significantly change a business may be rejected, and that it may review changes for quality before publishing. So make edits one at a time, and keep a record of what you changed and when.</p>
+
+<h2>Where we fit</h2>
+<p>Ratech Global is a remote team based in Sahiwal, Pakistan. We have no office in Saudi Arabia, the UAE or Qatar. We are not lawyers or Google employees. We can audit a profile, prepare the fixes and the content, but Google makes the final decision on what shows.</p>
+
+<h2>Sources we reviewed</h2>
+<ul>
+<li>Google Business Profile guidelines for representing your business (support.google.com/business/answer/3038177)</li>
+<li>Google help: special hours, duplicate profiles, photos and videos, edit your profile, how Google updates profile information</li>
+<li>Agency articles from Entrepreneur, BrightLocal and Search Engine Land on common suspension reasons (industry observations, not Google statements)</li>
+<li>Ramadan 2027 expected dates from Wego, UrduPoint and Gulf News</li>
+</ul>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="/blog/google-business-profile-year-end-checklist-2027">Google Business Profile Year-End Checklist for 2027</a></li>
+<li><a href="/blog/how-to-raise-google-rating-math-and-method">How to Raise Your Google Rating: Math and Method</a></li>
+<li><a href="/blog/google-reviews-paused-or-missing-owner-fix-plan">Google Reviews Paused or Missing? Owner's Fix Plan</a></li>
+</ul>
+
+<p><strong>Want a profile audit?</strong> <a href="/contact">Book a free consultation</a> and we will check your profile against this list.</p>
+`
+  },
+    {
     slug: "which-niches-will-need-marketing-2027-evidence-guide",
     title: "2027 Niches: Which Businesses Will Need Marketing?",
     excerpt: "Which niches will have the most demand in 2027 in Saudi Arabia, the UAE and Pakistan? Sourced forecasts read as ranges, a niche-by-niche evidence table, and a 5-test scorecard to pick a niche without guessing.",
